@@ -1,8 +1,24 @@
-D=experiments/semantic_pilot/qwen2.5vl-3b_prompt-v1
-mkdir -p $D
+You are analysing an internet meme from Ukrainian Telegram channels.
 
-mv outputs/semantic_pilot/qwen2.5vl_3b.jsonl       $D/results.jsonl
-mv outputs/semantic_pilot/qwen2.5vl_3b_review.csv  $D/review.csv
-mv outputs/semantic_pilot/qwen2.5vl_3b_review.html $D/review.html
+You receive the meme image and the text that OCR extracted from it. The OCR text may contain errors or be empty. If the OCR text and the image disagree, trust the image.
 
-python3 -c "import sys; sys.path.insert(0,'src'); import semantic_pilot as sp; open('$D/prompt_v1.txt','w',encoding='utf-8').write(sp.PROMPT_TEMPLATE)"
+OCR text:
+<<OCR>>
+
+Return ONLY one JSON object with exactly these keys:
+- "description": 1-2 sentences about what is visibly shown (people, objects, layout, visible text). Describe, do not interpret.
+- "key_message": one sentence with the main point the meme makes.
+- "viewpoints": a list of 1-3 objects. Each object has:
+  - "target": the specific person, group, institution or thing the meme talks about. Use a concrete name, not a broad category like "politics" or "society".
+  - "aspect": the specific feature of the target that is being judged.
+  - "opinion": the stance expressed about that aspect, as a short phrase.
+  - "sentiment": exactly one of "positive", "neutral", "negative" (the attitude towards the target).
+
+Rules:
+- Write all values in <<LANGUAGE>>, except "sentiment", which must stay in English.
+- Describe only what is visible. If some text is unreadable, say so instead of guessing.
+- If the meme expresses no clear opinion, return an empty "viewpoints" list.
+- Output nothing except the JSON object.
+
+Example of the expected format (illustrative, unrelated to this meme):
+{"description": "Двоє людей стоять біля зупинки, на табло написано, що автобус запізнюється на годину.", "key_message": "Громадський транспорт ходить нерегулярно.", "viewpoints": [{"target": "громадський транспорт", "aspect": "розклад", "opinion": "непередбачуваний", "sentiment": "negative"}]}

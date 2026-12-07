@@ -60,3 +60,5 @@ htmlcov/
 
 __pycache__/
 *.pyc
+# Colab upload bundle (src/make_colab_bundle.py)
+colab_bundle.zip

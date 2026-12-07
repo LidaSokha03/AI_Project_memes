@@ -10,8 +10,8 @@ fairly. Results are appended to a JSONL file after each meme, so a stopped run
 can be resumed.
 
 Usage (from the project root):
-    python src/semantic_pilot.py --model qwen2.5vl:7b --n 20
-    python src/semantic_pilot.py --model llava:7b --n 20
+    python src/semantic_pilot.py --model qwen2.5vl:7b --prompt v2 --n 20
+    python src/semantic_pilot.py --model qwen2.5vl:7b --prompt v1 --n 20
 """
 
 from pathlib import Path
@@ -47,7 +47,7 @@ OUTPUT_LANGUAGE = "Ukrainian"
 SENTIMENTS = {"positive", "neutral", "negative"}
 
 # Plain placeholders instead of str.format, because the prompt contains JSON braces.
-PROMPT_TEMPLATE = """You are analysing an internet meme from Ukrainian Telegram channels.
+PROMPT_V1 = """You are analysing an internet meme from Ukrainian Telegram channels.
 
 You receive the meme image and the text that OCR extracted from it. The OCR text may contain errors or be empty. If the OCR text and the image disagree, trust the image.
 
@@ -74,10 +74,61 @@ Example of the expected format (illustrative, unrelated to this meme):
 """
 
 
-def build_prompt(ocr_text):
+# Prompt v2 changes compared to v1:
+#  - a viewpoint is always required (v1 allowed an empty list, which large models used a lot);
+#  - two different examples instead of one, with an explicit "do not reuse the wording" rule
+#    (in v1 the word from the single example leaked into many answers);
+#  - real people are named only if the name is written in the meme text;
+#  - the OCR text is cleaned from links and watermarks before it is sent (see clean_ocr).
+PROMPT_V2 = """You are analysing an internet meme from Ukrainian Telegram channels.
+
+You receive the meme image and the text that OCR extracted from it. The OCR text may contain errors or be empty. If the OCR text and the image disagree, trust the image.
+
+OCR text:
+<<OCR>>
+
+Return ONLY one JSON object with exactly these keys:
+- "description": 1-2 sentences about what is visibly shown (people, objects, layout, visible text). Describe, do not interpret.
+- "key_message": one sentence with the main point or joke of the meme.
+- "viewpoints": a list of 1-3 objects. Each object has:
+  - "target": who or what the meme is about and judges: a specific person, group, institution, product or phenomenon. Never use vague words such as "people", "society", "a man".
+  - "aspect": the specific feature or behaviour of the target that is being judged.
+  - "opinion": the stance expressed about that aspect, as a short phrase in your own words.
+  - "sentiment": exactly one of "positive", "neutral", "negative" (the attitude towards the target).
+
+Rules:
+- Write all values in <<LANGUAGE>>, even if the meme text is in Russian or English. Keep proper names as they are written in the meme. "sentiment" stays in English.
+- Always return at least one viewpoint, never an empty list. For a humorous meme without an explicit stance, name the subject of the joke as the target, what the joke is about as the aspect, and the attitude it conveys as the opinion.
+- Name a real person only if the name is written in the meme text. Do not identify people by their faces.
+- Describe only what is visible. If some text is unreadable, say so instead of guessing.
+- The examples below only show the format. Do not reuse their wording or topics.
+- Output nothing except the JSON object.
+
+Example 1:
+{"description": "Студент із запухлими очима тримає чашку кави, а годинник на стіні показує четверту ранку.", "key_message": "Підготовка до іспиту в останню ніч виснажує.", "viewpoints": [{"target": "студенти під час сесії", "aspect": "звичка вчити все в останню ніч", "opinion": "самоіронічно визнають, що це шкодить їм", "sentiment": "negative"}]}
+
+Example 2:
+{"description": "Кіт у костюмі сидить за столом перед тарілкою пирога й дивиться в камеру з гордим виглядом.", "key_message": "Домашня випічка приносить радість і гордість.", "viewpoints": [{"target": "домашня випічка", "aspect": "результат власноруч приготованої страви", "opinion": "викликає радість і гордість", "sentiment": "positive"}]}
+"""
+
+PROMPTS = {"v1": PROMPT_V1, "v2": PROMPT_V2}
+PROMPT_TEMPLATE = PROMPT_V1  # kept so older commands that import this name still work
+
+
+def clean_ocr(text):
+    """Remove links, Telegram handles and watermarks from the OCR text (used by prompt v2)."""
+    text = re.sub(r"t\.me/\S+", " ", text, flags=re.IGNORECASE)
+    text = re.sub(r"https?://\S+|www\.\S+", " ", text, flags=re.IGNORECASE)
+    text = re.sub(r"@\w+", " ", text)
+    return " ".join(text.split())
+
+
+def build_prompt(ocr_text, version):
     ocr_text = "" if pd.isna(ocr_text) else " ".join(str(ocr_text).split())
+    if version == "v2":
+        ocr_text = clean_ocr(ocr_text)
     ocr_text = ocr_text[:MAX_OCR_CHARS] or "(no text detected)"
-    return (PROMPT_TEMPLATE
+    return (PROMPTS[version]
             .replace("<<OCR>>", ocr_text)
             .replace("<<LANGUAGE>>", OUTPUT_LANGUAGE))
 
@@ -155,9 +206,9 @@ def validate(data):
     }, None
 
 
-def extract_one(model, row, max_side, timeout):
+def extract_one(model, row, max_side, timeout, prompt_version):
     start = time.time()
-    record = {"meme_id": row["meme_id"], "model": model, "ok": False,
+    record = {"meme_id": row["meme_id"], "model": model, "prompt": prompt_version, "ok": False,
               "attempts": 0, "seconds": None, "parsed": None,
               "error": None, "raw_response": None}
     try:
@@ -166,7 +217,7 @@ def extract_one(model, row, max_side, timeout):
         record["error"] = f"cannot read image: {error}"
         return record
 
-    prompt = build_prompt(row.get("ocr_raw"))
+    prompt = build_prompt(row.get("ocr_raw"), prompt_version)
     for attempt in range(1, MAX_ATTEMPTS + 1):
         record["attempts"] = attempt
         try:
@@ -260,14 +311,15 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default=DEFAULT_MODEL, help="Ollama model tag")
     parser.add_argument("--n", type=int, default=DEFAULT_N, help="number of memes in the pilot")
+    parser.add_argument("--prompt", choices=sorted(PROMPTS), default="v2", help="prompt version")
     parser.add_argument("--max-side", type=int, default=MAX_IMAGE_SIDE, help="downscale images so the longer side is at most this many pixels")
     parser.add_argument("--timeout", type=int, default=REQUEST_TIMEOUT, help="seconds to wait for one answer")
     args = parser.parse_args()
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     safe_name = re.sub(r"[^A-Za-z0-9._-]+", "_", args.model)
-    jsonl_path = OUTPUT_DIR / f"{safe_name}.jsonl"
-    review_path = OUTPUT_DIR / f"{safe_name}_review.csv"
+    jsonl_path = OUTPUT_DIR / f"{safe_name}_{args.prompt}.jsonl"
+    review_path = OUTPUT_DIR / f"{safe_name}_{args.prompt}_review.csv"
 
     sample = select_memes(args.n)
     sample_ids = set(sample["meme_id"])
@@ -288,14 +340,14 @@ def main():
         for _, row in tqdm(sample.iterrows(), total=len(sample), desc=f"Extracting with {args.model}"):
             if row["meme_id"] in done_ids:
                 continue
-            record = extract_one(args.model, row, args.max_side, args.timeout)
+            record = extract_one(args.model, row, args.max_side, args.timeout, args.prompt)
             tqdm.write(f"{record['meme_id']}: ok={record['ok']}, {record['seconds']} s, {record['error'] or ''}")
             records.append(record)
             file.write(json.dumps(record, ensure_ascii=False) + "\n")
             file.flush()
 
     records = [r for r in records if r["meme_id"] in sample_ids]
-    summarize(records, args.model)
+    summarize(records, f"{args.model}, prompt {args.prompt}")
     write_review_csv(records, sample, review_path)
     print(f"\nRaw results: {jsonl_path}")
     print(f"Sheet for manual review: {review_path}")
