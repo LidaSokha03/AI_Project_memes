@@ -19,7 +19,7 @@ Usage (from the project root):
     python src/semantic_review.py --jsonl experiments/semantic_pilot/qwen2.5vl-3b_prompt-v1/qwen2.5vl_3b.jsonl
 
     # for a fresh pilot run in outputs/semantic_pilot
-    python src/semantic_review.py --model qwen2.5vl:3b
+    python src/semantic_review.py --model qwen2.5vl:7b --prompt v2
 """
 
 from pathlib import Path
@@ -351,14 +351,15 @@ def build_html(model, records, meta, csv_name):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--jsonl", help="path to a results .jsonl file; the HTML is saved next to it")
-    parser.add_argument("--model", help="model tag; reads outputs/semantic_pilot/<model>.jsonl")
+    parser.add_argument("--model", help="model tag; reads outputs/semantic_pilot/<model>_<prompt>.jsonl")
+    parser.add_argument("--prompt", default="v2", help="prompt version used together with --model")
     args = parser.parse_args()
 
     if args.jsonl:
         jsonl_path = Path(args.jsonl)
     elif args.model:
         safe_name = re.sub(r"[^A-Za-z0-9._-]+", "_", args.model)
-        jsonl_path = OUTPUT_DIR / f"{safe_name}.jsonl"
+        jsonl_path = OUTPUT_DIR / f"{safe_name}_{args.prompt}.jsonl"
     else:
         parser.error("provide --jsonl or --model")
 
