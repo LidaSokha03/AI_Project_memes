@@ -1,0 +1,40 @@
+Memes: 4000; with a specific (non-generic) viewpoint: 2994
+Settings: {'min_target_memes': 5, 'attach_sim': 0.93, 'aspect_threshold': 0.15, 'tail_threshold': 0.0, 'min_leaf_memes': 3}
+Topics (level 1): 89, covering 40% of specific viewpoints
+Leaves: 296 = 208 target narratives + 0 mixed-target + 88 residual
+Memes in a narrative cluster: 19%; in any cluster (incl. residual): 32%
+Memes in more than one cluster: 148
+Leaf size (memes): median 4, max 42
+Silhouette (cosine, viewpoint space, outliers excluded): -0.07501208037137985
+
+Largest narrative clusters (memes, ukr/rus):
+    25  (24/1)  путін / політична ситуація в Україні / negative
+    19  (18/1)  росія / політична ситуація / negative
+    12  (12/0)  путін / політична позиція і поведінка / negative
+    11  (11/0)  росія / представлена реакцією України на її загрозу / negative
+    10  (10/0)  російська влада / політична ситуація / negative
+    10  (9/1)  україна / політична ситуація / negative
+     9  (9/0)  нато / політична позиція щодо Росії / negative
+     8  (2/6)  собака / вигляд і поведінка / neutral
+     8  (8/0)  україна / зміцніння і стійкість / positive
+     8  (4/4)  кіт / поведінка / neutral
+     8  (7/1)  російська армія / дії та результати / negative
+     8  (8/0)  росія / відступ з Сирії / negative
+     7  (6/1)  путін / погляди на мир і війну / negative
+     7  (7/0)  сша / політичні наміри відносно України / negative
+     6  (6/0)  путін / репутація та дії щодо Алеппо / negative
+     6  (6/0)  політичний лідер / партнерство з військовими / negative
+     6  (6/0)  зеленський / політична позиція / negative
+     5  (3/2)  кіт / реакція на макарони / neutral
+     5  (3/2)  кіт / модний образ і стиль / positive
+     5  (4/1)  коти / вираження обличчя / neutral
+     5  (5/0)  українці / способи захисту / positive
+     5  (5/0)  росіяни / неспокійність через відмову підтримати Росію / negative
+     5  (5/0)  українська влада / політика експорту технологій / negative
+     5  (5/0)  сша / політична конкуренція з Росією / positive
+     5  (5/0)  політичний лідер / вплив на суспільство / negative
+     5  (2/3)  собака / вигляд і відповідність до тексту / positive
+     5  (5/0)  путін / реакція на руйнування мосту Керченський / negative
+     5  (5/0)  трамп / поведінка і відповідь на запитання солдатів / negative
+     5  (5/0)  україна та росія / взаємовідносини та співпраця / mixed
+     5  (5/0)  військові / політична ігра з військовими символами / neutral
