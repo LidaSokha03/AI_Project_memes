@@ -1,5 +1,5 @@
 """
-Pack everything the Colab VLM run needs into colab_bundle.zip.
+Pack everything the Colab or Kaggle VLM run needs into colab_bundle.zip.
 
 The archive keeps the project layout, so after unzipping on Colab the scripts
 run from the project root exactly as they do locally:
@@ -9,8 +9,11 @@ run from the project root exactly as they do locally:
 
 Usage (from the project root):
     python src/make_colab_bundle.py
-Then upload colab_bundle.zip to Google Drive (memes_colab/) and follow
-notebooks/03_vlm_extraction_colab.ipynb.
+Then either
+  - Colab: upload colab_bundle.zip to Google Drive (memes_colab/) and follow
+    notebooks/03_vlm_extraction_colab.ipynb;
+  - Kaggle (2x T4, fits ~30B models): upload it as a Kaggle Dataset and follow
+    notebooks/04_vlm_extraction_kaggle.ipynb.
 """
 
 from pathlib import Path
