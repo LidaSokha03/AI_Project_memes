@@ -414,7 +414,9 @@ def write_review_csv(records, sample, path):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default=DEFAULT_MODEL, help="Ollama model tag")
-    parser.add_argument("--n", type=int, default=DEFAULT_N, help="number of memes in the pilot (0 = all selected memes)")
+    parser.add_argument("--n", type=int, default=None,
+                        help=f"number of memes in the pilot (0 = all selected memes; default {DEFAULT_N}, "
+                             "or all memes of --ids)")
     parser.add_argument("--dataset", choices=["all", "ukr", "rus"], default="all", help="only memes from this dataset")
     parser.add_argument("--ids", help="csv with a meme_id column: run only these memes (for example the benchmark set)")
     parser.add_argument("--shard", help="part i of N of the selected memes, for example 1/2 (split a run over two accounts)")
@@ -432,6 +434,9 @@ def main():
     jsonl_path = OUTPUT_DIR / f"{stem}.jsonl"
     review_path = OUTPUT_DIR / f"{stem}_review.csv"
 
+    if args.n is None:
+        # An ids file is the selection itself (the benchmark set), so it is never cut to DEFAULT_N.
+        args.n = 0 if args.ids else DEFAULT_N
     sample = select_memes(args.n, args.dataset, args.ids, args.shard)
     sample_ids = set(sample["meme_id"])
     figures = load_figures(args.face_min_score) if args.prompt == "v3" else {}

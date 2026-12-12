@@ -79,7 +79,10 @@ GENERIC_HEADS = {
 
 
 def normalize(text):
-    text = str(text).lower()
+    # Prompt v3 lists faces as "лавров (Sergey Lavrov)", and the model sometimes copies the
+    # English name in brackets into the target; drop it so the form merges with "лавров".
+    text = re.sub(r"\s*\([A-Za-z .'\-]+\)", " ", str(text))
+    text = text.lower()
     text = text.replace("’", "'").replace("ʼ", "'").replace("`", "'").replace("ё", "е")
     text = re.sub(r"[«»\"“”„()\[\]{}.,!?:;*]", " ", text)
     return " ".join(text.split())
