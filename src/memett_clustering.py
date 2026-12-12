@@ -44,7 +44,10 @@ Outputs (outputs/memett/):
   - metrics.csv and summary.txt.
 
 Usage (from the project root):
-    python src/memett_clustering.py
+    python src/memett_clustering.py                  # all 4,000 memes -> outputs/memett/
+    python src/memett_clustering.py --dataset ukr    # Ukrainian memes only -> outputs/memett_ukr/
+    python src/memett_clustering.py --dataset ukr --viewpoints data/processed/07_viewpoints_faces.csv --tag faces
+                                                     # with face names -> outputs/memett_ukr_faces/
 """
 
 from collections import Counter
@@ -245,12 +248,23 @@ def main():
     parser.add_argument("--aspect-threshold", type=float, default=ASPECT_THRESHOLD)
     parser.add_argument("--tail-threshold", type=float, default=TAIL_THRESHOLD)
     parser.add_argument("--min-leaf-memes", type=int, default=MIN_LEAF_MEMES)
+    parser.add_argument("--dataset", choices=["all", "ukr", "rus"], default="all",
+                        help="cluster only memes from this dataset; output goes to outputs/memett_<dataset>")
+    parser.add_argument("--viewpoints", type=Path, default=VIEWPOINTS_PATH,
+                        help="viewpoints table, e.g. data/processed/07_viewpoints_faces.csv (with face names)")
+    parser.add_argument("--tag", default="", help="suffix of the output folder, e.g. faces -> outputs/memett_ukr_faces")
     args = parser.parse_args()
 
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    run_name = "memett" if args.dataset == "all" else f"memett_{args.dataset}"
+    run_name += f"_{args.tag}" if args.tag else ""
+    output_dir = OUTPUT_DIR.with_name(run_name)
+    output_dir.mkdir(parents=True, exist_ok=True)
     metadata = pd.read_csv(METADATA_PATH)
+    if args.dataset != "all":
+        metadata = metadata[metadata["dataset"] == args.dataset].reset_index(drop=True)
     datasets = dict(zip(metadata["meme_id"], metadata["dataset"]))
-    all_viewpoints = pd.read_csv(VIEWPOINTS_PATH)
+    all_viewpoints = pd.read_csv(args.viewpoints)
+    all_viewpoints = all_viewpoints[all_viewpoints["meme_id"].isin(datasets)]
     viewpoints = all_viewpoints[~all_viewpoints["target_is_generic"]].reset_index(drop=True)
     encode = Encoder(MODEL_NAME)
 
@@ -261,9 +275,9 @@ def main():
 
     leaf_ids = leaves.set_index("leaf_key")["cluster_id"]
     viewpoints["cluster_id"] = viewpoints["leaf"].map(leaf_ids).fillna(-1).astype(int)
-    viewpoints.drop(columns=["leaf"]).to_csv(OUTPUT_DIR / "viewpoint_assignments.csv", index=False)
-    leaves.drop(columns=["leaf_key"]).to_csv(OUTPUT_DIR / "leaves.csv", index=False)
-    clusters.to_csv(OUTPUT_DIR / "clusters.csv", index=False)
+    viewpoints.drop(columns=["leaf"]).to_csv(output_dir / "viewpoint_assignments.csv", index=False)
+    leaves.drop(columns=["leaf_key"]).to_csv(output_dir / "leaves.csv", index=False)
+    clusters.to_csv(output_dir / "clusters.csv", index=False)
 
     # Label-free metrics in the space of the VLM viewpoint text (memes with viewpoints).
     embeddings, mask = meme_text_embeddings(viewpoints, clusters, encode)
@@ -273,7 +287,7 @@ def main():
     non_residual = set(leaves.loc[~leaves["is_residual"], "cluster_id"])
     n_memes = len(clusters)
     extra = {
-        "approach": "memett_adapted",
+        "approach": run_name.replace("memett", "memett_adapted", 1),
         "embedding_space": "vlm_viewpoints_e5",
         **{k.replace("-", "_"): v for k, v in vars(args).items()},
         "coverage_any_cluster": float((clusters["cluster_id"] != -1).mean()),
@@ -283,7 +297,7 @@ def main():
         "n_mixed_target_clusters": int(leaves["is_mixed_target"].sum()),
         "memes_without_specific_viewpoint": int(n_memes - viewpoints["meme_id"].nunique()),
     }
-    pd.DataFrame([{**extra, **metrics}]).to_csv(OUTPUT_DIR / "metrics.csv", index=False)
+    pd.DataFrame([{**extra, **metrics}]).to_csv(output_dir / "metrics.csv", index=False)
 
     topics = viewpoints["topic"].dropna()
     lines = [
@@ -303,9 +317,9 @@ def main():
     for _, row in leaves[~leaves["is_residual"]].head(30).iterrows():
         lines.append(f"  {row['n_memes']:4d}  ({row['n_ukr']}/{row['n_rus']})  {row['label']}")
     text = "\n".join(lines)
-    (OUTPUT_DIR / "summary.txt").write_text(text + "\n", encoding="utf-8")
+    (output_dir / "summary.txt").write_text(text + "\n", encoding="utf-8")
     print(text)
-    print(f"\nSaved to {OUTPUT_DIR}")
+    print(f"\nSaved to {output_dir}")
 
 
 if __name__ == "__main__":

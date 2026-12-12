@@ -23,11 +23,14 @@ memett_no_residual (the "<target> / other" bags set to -1) and memett_targets_on
 (level 1 only: memes grouped by the target topic of their primary leaf).
 
 Usage (from the project root):
-    python src/compare_approaches.py
+    python src/compare_approaches.py                  # all memes -> outputs/comparison/
+    python src/compare_approaches.py --dataset ukr    # Ukrainian memes only -> outputs/comparison/ukr/
+    python src/compare_approaches.py --dataset ukr --extra-memett faces   # + the run with face names
 """
 
 from itertools import combinations
 from pathlib import Path
+import argparse
 import json
 import sys
 
@@ -44,6 +47,7 @@ PROJECT_ROOT = Path.cwd()
 OUTPUTS = PROJECT_ROOT / "outputs"
 OUTPUT_DIR = OUTPUTS / "comparison"
 SEMANTIC_PATH = PROJECT_ROOT / "data" / "processed" / "04_semantic.jsonl"
+METADATA_PATH = PROJECT_ROOT / "data" / "processed" / "03_metadata_ocr.csv"
 E5_MODEL_NAME = "intfloat/multilingual-e5-base"
 
 APPROACHES = {
@@ -76,20 +80,41 @@ def load_key_message_space():
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--dataset", choices=["all", "ukr", "rus"], default="all",
+                        help="score only memes of this dataset (MemeTT is read from outputs/memett_<dataset>)")
+    parser.add_argument("--extra-memett", nargs="*", default=[],
+                        help="more MemeTT runs to compare, by tag: faces -> outputs/memett_<dataset>_faces")
+    args = parser.parse_args()
+
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    result_dir = OUTPUT_DIR if args.dataset == "all" else OUTPUT_DIR / args.dataset
+    result_dir.mkdir(parents=True, exist_ok=True)
+    memett_folder = "memett" if args.dataset == "all" else f"memett_{args.dataset}"
+    metadata = pd.read_csv(METADATA_PATH, usecols=["meme_id", "dataset"])
+    keep = set(metadata["meme_id"] if args.dataset == "all"
+               else metadata.loc[metadata["dataset"] == args.dataset, "meme_id"])
+
     spaces = {
         "image": load_space_from_baseline("image_only", "image_embeddings.npy"),
         "ocr_text": load_space_from_baseline("text_only", "text_embeddings.npy"),
         "vlm_key_message": load_key_message_space(),
     }
+    folders = {**APPROACHES, "memett_adapted": memett_folder}
     labels = {name: pd.read_csv(OUTPUTS / folder / "clusters.csv", usecols=["meme_id", "cluster_id"])
-              .set_index("meme_id")["cluster_id"] for name, folder in APPROACHES.items()}
+              .set_index("meme_id")["cluster_id"] for name, folder in folders.items()}
 
     # MemeTT variants: which level of the hierarchy is coherent?
-    memett = pd.read_csv(OUTPUTS / "memett" / "clusters.csv").set_index("meme_id")
-    labels["memett_no_residual"] = memett["cluster_id"].where(~memett["is_residual"], -1)
-    topic_ids = {t: i for i, t in enumerate(sorted(memett["topic"].dropna().unique()))}
-    labels["memett_targets_only"] = memett["topic"].map(topic_ids).fillna(-1).astype(int)
+    runs = {"memett": memett_folder, **{f"memett_{tag}": f"{memett_folder}_{tag}" for tag in args.extra_memett}}
+    for prefix, folder in runs.items():
+        memett = pd.read_csv(OUTPUTS / folder / "clusters.csv").set_index("meme_id")
+        if prefix != "memett":
+            labels[f"{prefix}_adapted"] = memett["cluster_id"]
+        labels[f"{prefix}_no_residual"] = memett["cluster_id"].where(~memett["is_residual"], -1)
+        topic_ids = {t: i for i, t in enumerate(sorted(memett["topic"].dropna().unique()))}
+        labels[f"{prefix}_targets_only"] = memett["topic"].map(topic_ids).fillna(-1).astype(int)
+    # Baselines were clustered on all 4,000 memes; here their labels are scored on the subset only.
+    labels = {name: series[series.index.isin(keep)] for name, series in labels.items()}
 
     rows = []
     for approach, series in labels.items():
@@ -102,7 +127,7 @@ def main():
             rows.append({"approach": approach, "space": space,
                          "coverage": float((values != -1).mean()), **metrics})
     table = pd.DataFrame(rows)
-    table.to_csv(OUTPUT_DIR / "metrics_by_space.csv", index=False)
+    table.to_csv(result_dir / "metrics_by_space.csv", index=False)
 
     agreement = []
     for a, b in combinations(labels, 2):
@@ -113,17 +138,18 @@ def main():
                           "ari": adjusted_rand_score(x[both], y[both]),
                           "nmi": normalized_mutual_info_score(x[both], y[both])})
     agreement = pd.DataFrame(agreement)
-    agreement.to_csv(OUTPUT_DIR / "agreement.csv", index=False)
+    agreement.to_csv(result_dir / "agreement.csv", index=False)
 
     view = table.pivot(index="approach", columns="space", values="silhouette_original_cosine")
     counts = table.drop_duplicates("approach").set_index("approach")[["n_clusters"]]
     coverage = table[table["space"] == "image"].set_index("approach")["coverage"].rename("coverage")
     pd.set_option("display.width", 160)
+    print(f"Memes scored: {len(keep)} ({args.dataset})")
     print("Silhouette (cosine, outliers excluded) of each approach's clusters in each space:")
     print(pd.concat([counts, coverage, view], axis=1).round(3).to_string())
     print("\nAgreement between approaches (memes clustered by both):")
     print(agreement.round(3).to_string(index=False))
-    print(f"\nSaved to {OUTPUT_DIR}")
+    print(f"\nSaved to {result_dir}")
 
 
 if __name__ == "__main__":

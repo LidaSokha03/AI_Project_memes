@@ -1,0 +1,109 @@
+"""
+Put the names of recognized public figures into the VLM viewpoints.
+
+Prompt v2 does not let the VLM name people by their face, so many viewpoints have a
+generic target ("чоловік в костюмі", "старший чоловік"), which the clustering drops.
+recognize_faces.py found who is actually in the picture. Here, in every meme, the generic
+person targets are replaced by the recognized names:
+  - generic viewpoints (in their original order) are paired with recognized figures
+    (largest face first); each figure is used once;
+  - the gender must fit: "жінка ..." only takes a woman, "чоловік ..." only a man;
+    neutral words ("людина", "персонаж") take anyone; group words ("люди", "чоловіки")
+    are never replaced, since they mean several people;
+  - generic targets left without a figure stay generic; targets the VLM already named
+    are not touched.
+A replaced viewpoint keeps its aspect, opinion and sentiment: only the target changes.
+
+Output: data/processed/07_viewpoints_faces.csv, same columns as 05_viewpoints_canonical.csv
+plus target_vlm (the original target) and target_source ("vlm" or "face").
+
+Usage (from the project root, after recognize_faces.py):
+    python src/apply_face_names.py
+    python src/apply_face_names.py --min-score 0.45   # only confident face matches
+"""
+
+from pathlib import Path
+import argparse
+
+import pandas as pd
+
+
+PROJECT_ROOT = Path.cwd()
+VIEWPOINTS_PATH = PROJECT_ROOT / "data" / "processed" / "05_viewpoints_canonical.csv"
+FACES_PATH = PROJECT_ROOT / "data" / "processed" / "06_faces.csv"
+FIGURES_PATH = PROJECT_ROOT / "data" / "reference" / "public_figures.csv"
+OUTPUT_PATH = PROJECT_ROOT / "data" / "processed" / "07_viewpoints_faces.csv"
+
+FEMALE_FIGURES = {
+    "Yulia Tymoshenko", "Yulia Svyrydenko", "Iryna Vereshchuk", "Mariana Bezuhla",
+    "Maria Zakharova", "Margarita Simonyan", "Valentina Matviyenko", "Kamala Harris",
+    "Angela Merkel", "Giorgia Meloni", "Ursula von der Leyen", "Kaja Kallas",
+}
+FEMALE_HEADS = {"жінка", "женщина", "дівчина", "дівчинка", "молода", "інша", "одна", "старша"}
+MALE_HEADS = {"чоловік", "чоловіка", "мужчина", "хлопець", "хлопчик",
+              "старший", "старий", "молодий", "інший", "один"}
+
+
+# Group words ("люди на вулиці") describe several people, not one figure: never replaced.
+PLURAL_HEADS = {"люди", "людей", "чоловіки", "жінки", "діти", "дівчата", "хлопці", "персонажі",
+                "двоє", "два", "інші", "старші", "молоді"}
+
+
+def fits(target, figure, female):
+    head = str(target).split()[0] if str(target).split() else ""
+    if head in PLURAL_HEADS:
+        return False
+    if head in FEMALE_HEADS:
+        return figure in female
+    if head in MALE_HEADS:
+        return figure not in female
+    return True
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--min-score", type=float, default=0.0,
+                        help="use only faces matched with at least this score (default: all named faces)")
+    args = parser.parse_args()
+
+    viewpoints = pd.read_csv(VIEWPOINTS_PATH)
+    faces = pd.read_csv(FACES_PATH)
+    figures = pd.read_csv(FIGURES_PATH)
+    female = set(figures.loc[figures["name_en"].isin(FEMALE_FIGURES), "name_uk"])
+
+    faces = faces[faces["name"].notna() & (faces["name"] != "") & (faces["best_score"] >= args.min_score)]
+    faces = faces.sort_values(["meme_id", "face_area"], ascending=[True, False])
+    names_per_meme = faces.groupby("meme_id")["name"].agg(lambda s: list(dict.fromkeys(s)))
+
+    viewpoints["target_vlm"] = viewpoints["target_canonical"]
+    viewpoints["target_source"] = "vlm"
+    for meme_id, names in names_per_meme.items():
+        rows = viewpoints.index[(viewpoints["meme_id"] == meme_id)]
+        already = set(viewpoints.loc[rows, "target_canonical"])
+        free = [n for n in names if n not in already]
+        for row in viewpoints.loc[rows].sort_values("viewpoint_index").index:
+            if not viewpoints.at[row, "target_is_generic"]:
+                continue
+            match = next((n for n in free if fits(viewpoints.at[row, "target_canonical"], n, female)), None)
+            if match is None:
+                continue
+            free.remove(match)
+            viewpoints.loc[row, ["target_canonical", "target_is_proper", "target_is_generic", "target_source"]] = \
+                [match, True, False, "face"]
+
+    viewpoints.to_csv(OUTPUT_PATH, index=False)
+    replaced = viewpoints[viewpoints["target_source"] == "face"]
+    print(f"Memes with recognized figures: {len(names_per_meme)} (min score {args.min_score})")
+    print(f"Generic viewpoints replaced by a name: {len(replaced)} in {replaced['meme_id'].nunique()} memes")
+    print(f"Generic viewpoints left: {int(viewpoints['target_is_generic'].sum())} "
+          f"(was {int((viewpoints['target_source'] == 'face').sum() + viewpoints['target_is_generic'].sum())})")
+    print("Most common replacements: " + ", ".join(
+        f"{n} ({c})" for n, c in replaced["target_canonical"].value_counts().head(12).items()))
+    print("Examples:")
+    for _, row in replaced.sample(min(8, len(replaced)), random_state=0).iterrows():
+        print(f"  {row['meme_id']}: {row['target_vlm']} -> {row['target_canonical']} | {row['aspect']}")
+    print(f"Saved: {OUTPUT_PATH}")
+
+
+if __name__ == "__main__":
+    main()
