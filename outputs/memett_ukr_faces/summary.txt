@@ -1,0 +1,40 @@
+Memes: 2390; with a specific (non-generic) viewpoint: 2051
+Settings: {'min_target_memes': 5, 'attach_sim': 0.93, 'aspect_threshold': 0.15, 'tail_threshold': 0.0, 'min_leaf_memes': 3, 'dataset': 'ukr', 'viewpoints': PosixPath('data/processed/07_viewpoints_faces.csv'), 'tag': 'faces'}
+Topics (level 1): 62, covering 47% of specific viewpoints
+Leaves: 236 = 174 target narratives + 0 mixed-target + 62 residual
+Memes in a narrative cluster: 27%; in any cluster (incl. residual): 44%
+Memes in more than one cluster: 138
+Leaf size (memes): median 3, max 55
+Silhouette (cosine, viewpoint space, outliers excluded): -0.09835249930620193
+
+Largest narrative clusters (memes, ukr/rus):
+    34  (34/0)  путін / політична ситуація в Україні / negative
+    16  (16/0)  росія / політична ситуація / negative
+    11  (11/0)  росія / представлена реакцією України на її загрозу / negative
+    10  (10/0)  російська влада / політична ситуація / negative
+    10  (10/0)  путін / поведінка під час інтерв'ю / negative
+     9  (9/0)  нато / політична позиція щодо Росії / negative
+     9  (9/0)  україна / політична ситуація / negative
+     8  (8/0)  путін / погляди на мир і війну / negative
+     8  (8/0)  україна / зміцніння і стійкість / positive
+     8  (8/0)  росія / відступ з Сирії / negative
+     7  (7/0)  сша / політичні наміри відносно України / negative
+     6  (6/0)  путін / реакція на руйнування мосту Керченський / negative
+     6  (6/0)  путін / вигляд та зміни за два роки / neutral
+     6  (6/0)  байден / поведінка під час зустрічі з українським лідером / mixed
+     6  (6/0)  зеленський / поведінка в окружені / negative
+     6  (6/0)  російська армія / дії та результати / negative
+     6  (6/0)  зеленський / політична позиція / negative
+     6  (6/0)  росія / реакція на відомості про незалежність регіонів / negative
+     5  (5/0)  путін / політична позиція / neutral
+     5  (5/0)  лавров / емоції і вираз обличчя / mixed
+     5  (5/0)  собака / незвичний вигляд з кілограмами на голові / mixed
+     5  (5/0)  українці / способи захисту / positive
+     5  (5/0)  росіяни / неспокійність через відмову підтримати Росію / negative
+     5  (5/0)  українська влада / політика експорту технологій / negative
+     5  (5/0)  сша / політична конкуренція з Росією / positive
+     5  (5/0)  політичний лідер / вплив на суспільство / negative
+     5  (5/0)  медведєв / поведінка в ситуації з руйнуванням військової техніки / negative
+     5  (5/0)  кіт / поведінка / neutral
+     5  (5/0)  путін / поведінка і вигляд / negative
+     5  (5/0)  україна та росія / взаємовідносини та співпраця / mixed
