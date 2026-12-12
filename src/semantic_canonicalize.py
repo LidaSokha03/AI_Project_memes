@@ -186,6 +186,8 @@ def main():
     parser.add_argument("--report-dir", required=True, help="where to save group tables and the summary")
     parser.add_argument("--target-threshold", type=float, default=TARGET_THRESHOLD)
     parser.add_argument("--aspect-threshold", type=float, default=ASPECT_THRESHOLD)
+    parser.add_argument("--output", type=Path, default=OUTPUT_PATH,
+                        help="canonical viewpoint table, e.g. data/processed/05_viewpoints_canonical_v3.csv")
     args = parser.parse_args()
 
     report_dir = Path(args.report_dir)
@@ -204,8 +206,8 @@ def main():
     table["target_group"] = table["target_canonical"].map(dict(zip(targets["canonical"], targets["group"])))
     table["aspect_group"] = table["aspect_canonical"].map(dict(zip(aspects["canonical"], aspects["group"])))
 
-    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    table.to_csv(OUTPUT_PATH, index=False)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    table.to_csv(args.output, index=False)
     targets.to_csv(report_dir / "target_groups.csv", index=False)
     aspects.to_csv(report_dir / "aspect_groups.csv", index=False)
 
@@ -234,7 +236,7 @@ def main():
     (report_dir / "canonicalization_summary.txt").write_text(text + "\n", encoding="utf-8")
 
     print(text)
-    print(f"\nSaved: {OUTPUT_PATH}")
+    print(f"\nSaved: {args.output}")
     print(f"Saved: {report_dir / 'target_groups.csv'}, {report_dir / 'aspect_groups.csv'}")
     print(f"Specific (non-generic) viewpoints left for clustering: {len(specific)}")
 

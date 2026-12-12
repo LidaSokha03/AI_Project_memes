@@ -20,6 +20,9 @@ plus target_vlm (the original target) and target_source ("vlm" or "face").
 Usage (from the project root, after recognize_faces.py):
     python src/apply_face_names.py
     python src/apply_face_names.py --min-score 0.45   # only confident face matches
+    # after the prompt v3 rerun
+    python src/apply_face_names.py --viewpoints data/processed/05_viewpoints_canonical_v3.csv \
+        --output data/processed/07_viewpoints_faces_v3.csv
 """
 
 from pathlib import Path
@@ -62,11 +65,13 @@ def fits(target, figure, female):
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--viewpoints", type=Path, default=VIEWPOINTS_PATH, help="canonical viewpoint table")
+    parser.add_argument("--output", type=Path, default=OUTPUT_PATH)
     parser.add_argument("--min-score", type=float, default=0.0,
                         help="use only faces matched with at least this score (default: all named faces)")
     args = parser.parse_args()
 
-    viewpoints = pd.read_csv(VIEWPOINTS_PATH)
+    viewpoints = pd.read_csv(args.viewpoints)
     faces = pd.read_csv(FACES_PATH)
     figures = pd.read_csv(FIGURES_PATH)
     female = set(figures.loc[figures["name_en"].isin(FEMALE_FIGURES), "name_uk"])
@@ -91,7 +96,7 @@ def main():
             viewpoints.loc[row, ["target_canonical", "target_is_proper", "target_is_generic", "target_source"]] = \
                 [match, True, False, "face"]
 
-    viewpoints.to_csv(OUTPUT_PATH, index=False)
+    viewpoints.to_csv(args.output, index=False)
     replaced = viewpoints[viewpoints["target_source"] == "face"]
     print(f"Memes with recognized figures: {len(names_per_meme)} (min score {args.min_score})")
     print(f"Generic viewpoints replaced by a name: {len(replaced)} in {replaced['meme_id'].nunique()} memes")
@@ -102,7 +107,7 @@ def main():
     print("Examples:")
     for _, row in replaced.sample(min(8, len(replaced)), random_state=0).iterrows():
         print(f"  {row['meme_id']}: {row['target_vlm']} -> {row['target_canonical']} | {row['aspect']}")
-    print(f"Saved: {OUTPUT_PATH}")
+    print(f"Saved: {args.output}")
 
 
 if __name__ == "__main__":
