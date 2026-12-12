@@ -129,8 +129,8 @@ def weak_check(table, metadata):
     """Memes whose OCR mentions exactly one gallery person: is that person recognized?"""
     figures = pd.read_csv(REFERENCE_DIR / "public_figures.csv")
     # Longest word of the name; a 5-letter prefix covers inflection and ukr/rus spelling
-    # (путін / путина). Short names must match as whole words, otherwise "ин" from
-    # "кім чен ин" or "маск" would match ordinary words.
+    # (путін / путина, Putin in Ukrainian / in Russian). Short names must match as whole words, otherwise "ин" from
+    # "кім чен ин" (Kim Jong Un) or "маск" (Musk) would match ordinary words.
     patterns = {}
     for name in figures["name_uk"]:
         word = normalize_name(max(name.split(), key=len))

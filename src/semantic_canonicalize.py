@@ -2,22 +2,22 @@
 Canonicalization of VLM targets and aspects (step before MemeTT clustering).
 
 The VLM writes the same target in many ways ("Путін", "Володимир Путін",
-"В.В. Путін", "Путин"), so grouping memes by the raw target string splits one
+"В.В. Путін", "Путин": all Putin), so grouping memes by the raw target string splits one
 narrative into many tiny groups. This script maps every target (and aspect) to a
 canonical form:
 
   1. normalize the string (lower case, quotes, apostrophes, punctuation);
   2. names only: "<first name / initials> <Surname>" is mapped to "<Surname>" when
-     that surname also occurs alone (Дональд Трамп -> трамп, В. Путін -> путін);
+     that surname also occurs alone (Дональд Трамп -> трамп, i.e. Donald Trump -> Trump; В. Путін -> путін);
   3. embed the unique forms with multilingual-e5 and merge near-identical ones with
      agglomerative clustering (cosine, average linkage, a strict distance threshold).
      Proper names and common nouns are clustered separately, so "медведь" (a bear)
-     is never merged with "Медведєв". A form counts as a proper name when most of
+     is never merged with "Медведєв" (Medvedev). A form counts as a proper name when most of
      its occurrences start with a capital letter;
   4. the most frequent form of a group becomes its canonical name.
 
-Targets that only describe who is in the picture ("чоловік в костюмі", "жінка",
-"люди") are flagged as generic: they are not narrative targets and the clustering
+Targets that only describe who is in the picture ("чоловік в костюмі" = a man in a
+suit, "жінка" = a woman, "люди" = people) are flagged as generic: they are not narrative targets and the clustering
 step can down-weight or skip them.
 
 Optional manual fixes: data/processed/target_aliases.csv with columns
@@ -53,18 +53,21 @@ ALIASES_PATH = PROJECT_ROOT / "data" / "processed" / "target_aliases.csv"
 
 MODEL_NAME = "intfloat/multilingual-e5-base"
 # Cosine distance below which two forms are merged. e5 similarities are high for any
-# pair of short phrases (Росія / Україна = 0.90), so the threshold has to be strict:
-# 0.08 merges spelling and inflection variants (Путін / Путин, кіт / коти) but keeps
-# Росія, Україна and українці apart. 0.10 already merges Ukrainian and Russian army.
+# pair of short phrases (Росія / Україна, Russia / Ukraine = 0.90), so the threshold has
+# to be strict: 0.08 merges spelling and inflection variants (Путін / Путин; кіт / коти,
+# cat / cats) but keeps Russia, Ukraine and Ukrainians apart. 0.10 already merges Ukrainian and Russian army.
 TARGET_THRESHOLD = 0.08
 # Aspects are longer phrases that differ in one word ("підтримка України" /
-# "підтримка російських військових"), and at 0.08 such opposites get merged, so
+# "підтримка російських військових": support for Ukraine / for the Russian military),
+# and at 0.08 such opposites get merged, so
 # aspects use a stricter threshold. Some entity swaps still remain (about 10 groups
-# mix "щодо України" / "щодо Росії"), so aspect_canonical is for overview only:
+# mix "щодо України" / "щодо Росії", about Ukraine / about Russia), so aspect_canonical is for overview only:
 # the clustering step should embed the aspect text itself.
 ASPECT_THRESHOLD = 0.05
 
-# Words that describe who is in the picture rather than what the meme is about.
+# Ukrainian (and a few Russian) words that describe who is in the picture rather than
+# what the meme is about: man, woman, person, people, child, girl, boy, character, figure,
+# user, one, two, other, older, young, image...
 GENERIC_HEADS = {
     "чоловік", "чоловіки", "чоловіка", "мужчина", "жінка", "жінки", "женщина",
     "людина", "люди", "людей", "людини", "человек", "дитина", "діти", "дитини",
@@ -102,7 +105,7 @@ def merge_name_variants(originals, normalized, counts, is_proper):
         if not is_proper.get(form, False) or not 2 <= len(tokens) <= 3:
             continue
         original_tokens = re.sub(r"[.,]", ". ", str(original_by_form[form])).split()
-        # An acronym at the end is an organization, not a surname: "Армія США" is not "США".
+        # An acronym at the end is an organization, not a surname: "Армія США" (US Army) is not "США" (USA).
         if original_tokens[-1].isupper() and len(original_tokens[-1]) > 1:
             continue
         if tokens[-1] in single and all(is_name_token(t) for t in original_tokens):
