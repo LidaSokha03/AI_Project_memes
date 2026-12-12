@@ -1,0 +1,39 @@
+Viewpoints: 4972, memes: 3989
+Thresholds (cosine distance): target 0.08, aspect 0.05
+Targets: 3193 raw -> 3172 normalized -> 2087 canonical
+Top-10 / top-50 canonical targets cover 18% / 37% of viewpoints (raw: 13% / 25%)
+Canonical targets used by a single viewpoint: 1509
+Generic targets (who is in the picture, not what the meme is about): 27% of viewpoints; memes with only generic targets: 995
+Aspects: 4434 raw -> 3806 canonical
+
+Top 30 specific canonical targets (viewpoints, number of merged forms):
+   165  путін  (6 forms)
+    87  кіт  (4 forms)
+    76  росія  (3 forms)
+    61  україна  (1 forms)
+    59  військові  (18 forms)
+    57  українці  (6 forms)
+    50  трамп  (4 forms)
+    45  собака  (4 forms)
+    36  політичний лідер  (19 forms)
+    34  українські військові  (9 forms)
+    33  російська армія  (16 forms)
+    26  росіяни  (10 forms)
+    25  лікар  (5 forms)
+    24  нато  (2 forms)
+    23  сша  (1 forms)
+    22  зеленський  (4 forms)
+    22  батько  (4 forms)
+    21  мама  (3 forms)
+    20  коти  (3 forms)
+    18  російська влада  (4 forms)
+    18  лукашенко  (2 forms)
+    16  поліцейський  (8 forms)
+    15  сім'я  (2 forms)
+    15  українська влада  (5 forms)
+    11  путін і кім чен ин  (10 forms)
+    10  автомобіль  (3 forms)
+    10  життя  (1 forms)
+    10  зсу  (2 forms)
+    10  учні  (8 forms)
+    10  байден  (3 forms)

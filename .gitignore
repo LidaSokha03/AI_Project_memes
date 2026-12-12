@@ -60,3 +60,8 @@ htmlcov/
 
 __pycache__/
 *.pyc
+# Colab upload bundle (src/make_colab_bundle.py)
+colab_bundle.zip
+
+# Face gallery thumbnails from Wikimedia Commons (rebuilt by src/build_face_gallery.py)
+data/reference/gallery/

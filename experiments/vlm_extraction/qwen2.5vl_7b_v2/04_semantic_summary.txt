@@ -1,38 +1,44 @@
 Model / prompt: qwen2.5vl:7b / v2
-Memes: 2492, valid: 2492 (100.0%), failed: 0
-Time per meme: median 9.0 s, mean 9.5 s (the first meme of each session includes model loading)
-Viewpoints per meme: mean 1.25; 1: 1971, 2: 427, 3: 86, 4: 7, 5: 1
+Memes: 4000, valid: 3989 (99.7%), failed: 11
+Failure reasons: answer is not a JSON object (7); request failed: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat (3); request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180) (1)
+Time per meme: median 8.8 s, mean 9.6 s (the first meme of each session includes model loading)
+Viewpoints per meme: mean 1.25; 1: 3169, 2: 667, 3: 144, 4: 8, 5: 1
 Memes with no viewpoints: 0
-Sentiment (share of viewpoints): negative 50%, neutral 30%, positive 20%
-Viewpoints: 3116, unique targets: 2123 (68% of viewpoints), top-10 targets cover 13%
+Sentiment (share of viewpoints): negative 49%, neutral 30%, positive 20%
+Viewpoints: 4972, unique targets: 3173 (64% of viewpoints), top-10 targets cover 13%
 Top 30 targets:
-    82  путін
-    55  кіт
-    42  чоловік
-    41  росія
-    40  україна
-    34  українці
-    33  чоловік в костюмі
-    31  жінка
-    28  люди
-    27  собака
-    25  трамп
-    16  сша
-    16  володимир путін
-    15  дитина
-    13  нато
-    13  військові
-    13  діти
-    12  російська влада
-    12  лукашенко
-    11  лікар
-    10  батько
-    10  українські військові
-    10  чоловік на фото
-     9  жінки
-     9  росіяни
-     9  зеленський
-     8  українська армія
-     8  старший чоловік
-     8  людина
-     8  дональд трамп
+   132  путін
+    83  кіт
+    75  росія
+    69  чоловік
+    61  україна
+    57  чоловік в костюмі
+    52  українці
+    46  жінка
+    44  люди
+    39  собака
+    35  трамп
+    27  військові
+    24  володимир путін
+    23  нато
+    23  сша
+    21  чоловік на фото
+    20  людина
+    19  дитина
+    17  лікар
+    16  жінки
+    16  старший чоловік
+    16  діти
+    16  російська влада
+    16  лукашенко
+    15  росіяни
+    14  сім'я
+    14  українські військові
+    13  батько
+    13  військовий
+    13  дональд трамп
+By dataset:
+  rus: 1604 memes, 1885 viewpoints; sentiment negative 48%, neutral 32%, positive 20%
+    top targets: кіт (45), чоловік (43), люди (28), жінка (28), собака (23), дитина (14), чоловік на фото (14), лікар (13), чоловік в костюмі (12), людина (12)
+  ukr: 2385 memes, 3087 viewpoints; sentiment negative 50%, neutral 29%, positive 20%
+    top targets: путін (129), росія (73), україна (60), українці (52), чоловік в костюмі (45), кіт (38), трамп (35), чоловік (26), військові (26), володимир путін (24)

@@ -19,7 +19,7 @@ Usage (from the project root):
     python src/semantic_review.py --jsonl experiments/semantic_pilot/qwen2.5vl-3b_prompt-v1/qwen2.5vl_3b.jsonl
 
     # for a fresh pilot run in outputs/semantic_pilot
-    python src/semantic_review.py --model qwen2.5vl:3b
+    python src/semantic_review.py --model qwen2.5vl:7b --prompt v2
 """
 
 from pathlib import Path
@@ -41,7 +41,7 @@ OUTPUT_DIR = PROJECT_ROOT / "outputs" / "semantic_pilot"
 
 THUMB_SIDE = 700  # embedded images are downscaled to keep the file small
 
-RATING_FIELDS = [("d", "Опис"), ("k", "Key message"), ("v", "Viewpoints")]
+RATING_FIELDS = [("d", "Description"), ("k", "Key message"), ("v", "Viewpoints")]
 RATING_BUTTONS = [("1", "✓ 1", "v1"), ("0.5", "~ 0.5", "v05"), ("0", "✗ 0", "v0")]
 
 CSS = """
@@ -88,14 +88,14 @@ th { background: #f6f8fa; font-weight: 600; }
 
 RUBRIC = """
 <details>
-<summary>Критерії оцінювання</summary>
+<summary>Rating criteria</summary>
 <table>
 <tr><th></th><th>✓ 1</th><th>~ 0.5</th><th>✗ 0</th></tr>
-<tr><td>Опис</td><td>відповідає картинці, без вигадок</td><td>здебільшого правильний, помилки в деталях</td><td>вигадані об’єкти чи дії</td></tr>
-<tr><td>Key message</td><td>передає суть мему</td><td>вловлює тему, але не суть (наприклад, лише буквальний переказ)</td><td>хибний або безглуздий</td></tr>
-<tr><td>Viewpoints</td><td>target, aspect, opinion, sentiment осмислені</td><td>частина полів доречна</td><td>загальні або вигадані поля</td></tr>
+<tr><td>Description</td><td>matches the image, nothing invented</td><td>mostly right, errors in details</td><td>invented objects or actions</td></tr>
+<tr><td>Key message</td><td>conveys the point of the meme</td><td>gets the topic but not the point (for example, only a literal retelling)</td><td>wrong or meaningless</td></tr>
+<tr><td>Viewpoints</td><td>target, aspect, opinion and sentiment make sense</td><td>some fields fit</td><td>generic or invented fields</td></tr>
 </table>
-<p>Повторне натискання на вибрану оцінку знімає її. Оцінки зберігаються в браузері автоматично; після завершення натисни «Експортувати CSV» і заміни ним файл <code>*_review.csv</code>.</p>
+<p>Clicking a selected rating again clears it. Ratings are saved in the browser automatically; when you are done, click "Export CSV" and replace the <code>*_review.csv</code> file with the export.</p>
 </details>
 """
 
@@ -154,7 +154,7 @@ function refresh() {
     b.classList.toggle("active", m[b.dataset.field] === parseFloat(b.dataset.value));
   });
   const s = summarize();
-  document.getElementById("progress").textContent = "Оцінено повністю: " + s.done + " з " + s.total;
+  document.getElementById("progress").textContent = "Fully rated: " + s.done + " of " + s.total;
   FIELDS.forEach(function (f) {
     const c = s.counts[f];
     document.getElementById("sum-" + f).textContent = "✓ " + c[0] + " · ~ " + c[1] + " · ✗ " + c[2];
@@ -204,7 +204,7 @@ document.getElementById("export").addEventListener("click", function () {
 });
 
 document.getElementById("reset").addEventListener("click", function () {
-  if (!confirm("Очистити всі оцінки й нотатки на цій сторінці?")) return;
+  if (!confirm("Clear all ratings and notes on this page?")) return;
   marks = {};
   document.querySelectorAll(".note").forEach(function (el) { el.value = ""; });
   persist();
@@ -263,7 +263,7 @@ def render_rating(meme_id):
         rows += f'<div class="rrow"><span class="rlabel">{label}</span>{buttons}</div>'
     return (f'<div class="rate">{rows}'
             f'<input class="note" type="text" data-id="{esc(meme_id)}" '
-            'placeholder="Нотатка: чому така оцінка"></div>')
+            'placeholder="Note: why this rating"></div>')
 
 
 def render_card(number, record, meta_row):
@@ -327,22 +327,22 @@ def build_html(model, records, meta, csv_name):
               .replace("__DATA__", data)
               .replace("__CSV_NAME__", json.dumps(csv_name)))
     return (
-        '<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8">'
+        '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
         f'<title>Semantic extraction review: {esc(model)}</title><style>{CSS}</style></head><body>'
         '<div class="bar">'
         '<strong id="progress"></strong>'
-        '<div class="sums">Опис: <span id="sum-d"></span> &nbsp;|&nbsp; '
+        '<div class="sums">Description: <span id="sum-d"></span> &nbsp;|&nbsp; '
         'Key message: <span id="sum-k"></span> &nbsp;|&nbsp; '
         'Viewpoints: <span id="sum-v"></span></div>'
         '<div class="actions">'
-        '<button type="button" id="reset">Очистити</button>'
-        '<button type="button" id="export" class="primary">Експортувати CSV</button>'
+        '<button type="button" id="reset">Clear</button>'
+        '<button type="button" id="export" class="primary">Export CSV</button>'
         '</div></div>'
         f'<h1>Semantic extraction review: {esc(model)}</h1>'
         f'<div class="summary">{len(records)} memes · valid JSON: {ok} ({ok / max(len(records), 1):.0%})</div>'
-        '<div class="warn" id="warn">Автозбереження в браузері недоступне. '
-        'Регулярно натискай «Експортувати CSV».</div>'
+        '<div class="warn" id="warn">Saving in the browser is not available. '
+        'Click "Export CSV" regularly.</div>'
         f'{RUBRIC}'
         f'{cards}'
         f'<script>{script}</script></body></html>')
@@ -351,14 +351,15 @@ def build_html(model, records, meta, csv_name):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--jsonl", help="path to a results .jsonl file; the HTML is saved next to it")
-    parser.add_argument("--model", help="model tag; reads outputs/semantic_pilot/<model>.jsonl")
+    parser.add_argument("--model", help="model tag; reads outputs/semantic_pilot/<model>_<prompt>.jsonl")
+    parser.add_argument("--prompt", default="v2", help="prompt version used together with --model")
     args = parser.parse_args()
 
     if args.jsonl:
         jsonl_path = Path(args.jsonl)
     elif args.model:
         safe_name = re.sub(r"[^A-Za-z0-9._-]+", "_", args.model)
-        jsonl_path = OUTPUT_DIR / f"{safe_name}.jsonl"
+        jsonl_path = OUTPUT_DIR / f"{safe_name}_{args.prompt}.jsonl"
     else:
         parser.error("provide --jsonl or --model")
 
