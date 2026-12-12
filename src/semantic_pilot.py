@@ -56,6 +56,8 @@ MAX_ATTEMPTS = 2        # one retry if the answer is not valid JSON
 # the VLM would be repeated as a fact.
 FACE_MIN_SCORE = 0.45
 REQUEST_TIMEOUT = 300   # seconds per request (override with --timeout)
+# The memes are Ukrainian, so the model answers in Ukrainian and the examples inside
+# the prompt are Ukrainian too; everything else in the prompt is English.
 OUTPUT_LANGUAGE = "Ukrainian"
 
 SENTIMENTS = {"positive", "neutral", "negative"}
@@ -127,12 +129,13 @@ Example 2:
 
 # Prompt v3 changes compared to v2:
 #  - the public figures recognized by face recognition are listed, and the VLM may name them
-#    (v2 forbade naming people by face, which produced targets like "чоловік в костюмі");
+#    (v2 forbade naming people by face, which produced targets like "чоловік в костюмі", a man in a suit);
 #    names are given in the same Ukrainian form the face pipeline and the clustering use;
-#  - an unidentified person is described by role or group ("російський військовий"),
+#  - an unidentified person is described by role or group ("російський військовий",
+#    a Russian soldier),
 #    never by appearance;
 #  - the opinion must state the claim or judgement: in v2 the most common opinion was just
-#    "негативна" (175 times), i.e. the sentiment repeated.
+#    "негативна" ("negative", 175 times), i.e. the sentiment repeated.
 PROMPT_V3 = """You are analysing an internet meme from Ukrainian Telegram channels.
 
 You receive the meme image and the text that OCR extracted from it. The OCR text may contain errors or be empty. If the OCR text and the image disagree, trust the image.

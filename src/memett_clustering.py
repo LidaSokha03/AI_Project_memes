@@ -8,8 +8,8 @@ Hierarchy:
   Level 1, target topic. Canonical targets that occur in at least
       --min-target-memes memes are topics. A rarer target joins the most similar
       topic only if the cosine similarity of the target names is at least
-      --attach-sim (e5 similarities of short names are noisy: американці / українці
-      = 0.93, so this is strict).
+      --attach-sim (e5 similarities of short names are noisy: американці / українці,
+      Americans / Ukrainians = 0.93, so this is strict).
   Level 2, aspect. Inside each topic the aspect phrases are clustered (agglomerative,
       complete linkage, cosine distance --aspect-threshold). Complete linkage is used
       because average linkage chains almost all aspects of a target into one cluster.
@@ -25,13 +25,14 @@ Hierarchy:
   ("target; aspect; opinion", complete linkage) and clusters with at least
   --min-leaf-memes memes become mixed-target leaves. This is off because with e5 the
   resulting groups were incoherent at every threshold tried (0.15: a 73-meme cluster
-  of unrelated memes; 0.08 and 0.10: groups like "атеїсти, єжак, наливання водки").
+  of unrelated memes; 0.08 and 0.10: groups like "атеїсти, єжак, наливання водки", i.e. atheists,
+  hedgehog, pouring vodka).
 
 Opinions are not clustered: the VLM opinions are mostly short and vague
-("негативна", "негативно ставиться"), so they carry little signal. They are kept in
+("негативна", "негативно ставиться": just "negative"), so they carry little signal. They are kept in
 the leaf summaries for the narrative-generation step.
 
-Generic targets (who is in the picture, e.g. "чоловік в костюмі") are skipped.
+Generic targets (who is in the picture, e.g. "чоловік в костюмі", a man in a suit) are skipped.
 
 Every meme gets one primary cluster for comparison with the baselines: the largest
 non-residual leaf among its viewpoints, else its residual leaf, else -1.

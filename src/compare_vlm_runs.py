@@ -11,11 +11,11 @@ Automatic indicators per run (all on the benchmark memes):
   - valid: share of memes with valid JSON;
   - s_per_meme: median seconds per meme and the estimated GPU-hours for all 2,390 Ukrainian
     memes (the v2 baseline was timed on a different GPU, so compare speed only between new runs);
-  - generic_targets: share of targets that describe appearance ("чоловік в костюмі");
+  - generic_targets: share of targets that describe appearance ("чоловік в костюмі", a man in a suit);
   - named_figure_recall: memes with a recognized face (score >= 0.45) where one of the
     recognized people is a target;
   - vague_opinions: opinions that only repeat the sentiment or an emotion ("негативна",
-    "негативне ставлення до цього", "смішно").
+    "негативне ставлення до цього", "смішно": negative, a negative attitude to this, funny).
 These are proxies: the decision is made by reading the side-by-side page and filling in
 the marking sheet (target correct? opinion specific? which run is best for this meme?).
 
@@ -53,8 +53,12 @@ OUT_DIR = PROJECT_ROOT / "experiments" / "vlm_benchmark"
 N_UKR_MEMES = 2390
 FACE_MIN_SCORE = 0.45
 # An opinion is "vague" when every word of it only repeats the sentiment or an emotion:
-# "негативна" (the most common v2 opinion, 175 times), "негативне ставлення до цього",
-# "негативно відчувається", "смішно". Such opinions say nothing about the claim.
+# "негативна" (negative; the most common v2 opinion, 175 times), "негативне ставлення до
+# цього" (a negative attitude to this), "негативно відчувається" (feels negative), "смішно"
+# (funny). Such opinions say nothing about the claim.
+# Stems of: negative, positive, neutral, attitude, feel, relate, show, mood, funny, irony,
+# humour, joke, sarcasm, comic, mockery, laughter, plus filler words (this, to, situation,
+# him, her, them, his, actions, self, very, causes, reflects, emotion, reaction, and).
 VAGUE_STEMS = ("негатив", "позитив", "нейтрал", "ставлен", "відчува", "відноси", "показу", "настр",
                "смішн", "іроні", "гумор", "жарт", "сарказ", "кумедн", "насміш", "сміх", "це", "до",
                "цього", "ситуац", "нього", "неї", "них", "його", "її", "дій", "себе", "дуже", "викликає",

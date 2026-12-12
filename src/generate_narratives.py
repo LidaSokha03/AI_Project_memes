@@ -1,7 +1,7 @@
 """
 Generate one narrative per cluster: keyword cluster -> claims -> narratives.
 
-Follows the team's "Narratives мєтадічка" framework: a VLM looks at a few representative memes
+Follows the team's "Narratives methodology" framework (keyword clusters -> claims -> narratives): a VLM looks at a few representative memes
 of a cluster (images + OCR + recognized public figures + the cluster's label) and writes
 1-3 claims (what the memes assert), each turned into a narrative of one of two types:
   - action:    Actor -> Action -> Target Actor -> Explainer
@@ -66,6 +66,8 @@ MAX_IMAGE_SIDE = 512
 REQUEST_TIMEOUT = 600
 MAX_ATTEMPTS = 2
 RANDOM_STATE = 42
+# The memes are Ukrainian, so the model answers in Ukrainian and the examples inside
+# the prompt are Ukrainian too; everything else in the prompt is English.
 OUTPUT_LANGUAGE = "Ukrainian"
 TYPES = {"action", "attribute"}
 
@@ -113,7 +115,7 @@ def load_clusters(approach):
         labels = {}
         for cluster_id, group in viewpoints.groupby("cluster_id"):
             leaf = leaves.set_index("cluster_id").loc[cluster_id]
-            # Opinions that only repeat the sentiment ("негативна") tell the VLM nothing.
+            # Opinions that only repeat the sentiment ("негативна", negative) tell the VLM nothing.
             opinions = group.loc[~group["opinion"].map(is_vague), "opinion"].value_counts().head(5).index
             labels[cluster_id] = (f"Cluster label (target / aspect / sentiment): {leaf['label']}\n"
                                   f"Most common opinions in the cluster: {'; '.join(opinions)}\n")

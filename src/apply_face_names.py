@@ -2,14 +2,14 @@
 Put the names of recognized public figures into the VLM viewpoints.
 
 Prompt v2 does not let the VLM name people by their face, so many viewpoints have a
-generic target ("чоловік в костюмі", "старший чоловік"), which the clustering drops.
+generic target ("чоловік в костюмі", "старший чоловік": a man in a suit, an older man), which the clustering drops.
 recognize_faces.py found who is actually in the picture. Here, in every meme, the generic
 person targets are replaced by the recognized names:
   - generic viewpoints (in their original order) are paired with recognized figures
     (largest face first); each figure is used once;
-  - the gender must fit: "жінка ..." only takes a woman, "чоловік ..." only a man;
-    neutral words ("людина", "персонаж") take anyone; group words ("люди", "чоловіки")
-    are never replaced, since they mean several people;
+  - the gender must fit: "жінка ..." (a woman ...) only takes a woman, "чоловік ..."
+    (a man ...) only a man; neutral words ("людина" person, "персонаж" character) take
+    anyone; group words ("люди" people, "чоловіки" men) are never replaced, since they mean several people;
   - generic targets left without a figure stay generic; targets the VLM already named
     are not touched.
 A replaced viewpoint keeps its aspect, opinion and sentiment: only the target changes.
@@ -42,12 +42,16 @@ FEMALE_FIGURES = {
     "Maria Zakharova", "Margarita Simonyan", "Valentina Matviyenko", "Kamala Harris",
     "Angela Merkel", "Giorgia Meloni", "Ursula von der Leyen", "Kaja Kallas",
 }
+# First words of a generic target, in Ukrainian (and a few Russian): woman, girl, young,
+# other, one, older (feminine forms) / man, guy, boy, old, young, other, one (masculine).
 FEMALE_HEADS = {"жінка", "женщина", "дівчина", "дівчинка", "молода", "інша", "одна", "старша"}
 MALE_HEADS = {"чоловік", "чоловіка", "мужчина", "хлопець", "хлопчик",
               "старший", "старий", "молодий", "інший", "один"}
 
 
-# Group words ("люди на вулиці") describe several people, not one figure: never replaced.
+# Group words ("люди на вулиці", people in the street) describe several people, not one
+# figure: never replaced. Plural forms of people, men, women, children, girls, boys,
+# characters, two, others, older, young.
 PLURAL_HEADS = {"люди", "людей", "чоловіки", "жінки", "діти", "дівчата", "хлопці", "персонажі",
                 "двоє", "два", "інші", "старші", "молоді"}
 
