@@ -54,7 +54,7 @@ if FUSION == "mean" and TEXT_ENCODER != "clip":
     raise ValueError("FUSION='mean' requires TEXT_ENCODER='clip' (vectors must have equal dimensionality)")
 
 # A separate output folder per configuration makes ablation runs easy to compare.
-OUTPUT_DIR = PROJECT_ROOT / "outputs" / f"multimodal"
+OUTPUT_DIR = PROJECT_ROOT / "outputs" / f"multimodal_ukr"
 
 
 def clean_text(text):
@@ -80,6 +80,7 @@ def has_meaningful_text(text):
 
 def load_data():
     df = pd.read_csv(DATA_PATH)
+    df = df[df["dataset"] == "ukr"]
     df["image_path_abs"] = df["image_path"].apply(lambda p: Path(p) if Path(p).is_absolute() else PROJECT_ROOT / p)
     df = df[df["image_path_abs"].apply(lambda p: p.is_file())].copy().reset_index(drop=True)
     df["ocr_text"] = df["ocr_raw"].apply(clean_text)
