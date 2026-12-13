@@ -13,7 +13,7 @@ from cluster_metrics import evaluate, save_metrics, print_summary
 PROJECT_ROOT = Path.cwd()
 
 DATA_PATH = PROJECT_ROOT / "data" / "processed" / "03_metadata_ocr.csv"
-OUTPUT_DIR = (PROJECT_ROOT / "outputs" / "text_only")
+OUTPUT_DIR = (PROJECT_ROOT / "outputs" / "text_only_ukr")
 
 
 MODEL_NAME = "intfloat/multilingual-e5-base"
@@ -42,6 +42,7 @@ def has_meaningful_text(text):
 
 def load_data():
     df = pd.read_csv(DATA_PATH)
+    df = df[df["dataset"] == "ukr"]
     df["ocr_text"] = (df["ocr_raw"].apply(clean_text))
     df["has_text"] = (df["ocr_text"] .apply(has_meaningful_text))
     total = len(df)

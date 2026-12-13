@@ -16,7 +16,7 @@ from cluster_metrics import evaluate, save_metrics, print_summary
 
 PROJECT_ROOT = Path.cwd()
 DATA_PATH = PROJECT_ROOT / "data" / "processed" / "03_metadata_ocr.csv"
-OUTPUT_DIR = PROJECT_ROOT / "outputs" / "image_only"
+OUTPUT_DIR = PROJECT_ROOT / "outputs" / "image_only_ukr"
 
 MODEL_NAME = "openai/clip-vit-base-patch32"
 BATCH_SIZE = 32
@@ -24,6 +24,7 @@ BATCH_SIZE = 32
 
 def load_data():
     df = pd.read_csv(DATA_PATH)
+    df = df[df["dataset"] == "ukr"]
     df["image_path_abs"] = df["image_path"].apply(lambda p: Path(p) if Path(p).is_absolute() else PROJECT_ROOT / p)
     df = df[df["image_path_abs"].apply(lambda p: p.is_file())].copy().reset_index(drop=True)
     print(f"Existing images: {len(df)}")
