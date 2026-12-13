@@ -24,12 +24,12 @@ Clusters are read from outputs/<approach>/:
   - other approaches (clusters.csv only): a cluster = cluster_id >= 0, no label.
 
 Usage (from the project root):
-    # all narrative clusters of the MemeTT + faces run
-    python src/generate_narratives.py prepare --approach memett_ukr_faces
+    # all narrative clusters of the MemeTT run on the v3 extraction
+    python src/generate_narratives.py prepare --approach memett_ukr_v3
     # 12 random clusters with >= 5 memes, for the human evaluation of another approach
     python src/generate_narratives.py prepare --approach image_only_ukr --sample 12
     # GPU step (normally in the Kaggle notebook)
-    python src/generate_narratives.py run --jobs data/narratives/jobs_memett_ukr_faces.jsonl --model qwen2.5vl:7b
+    python src/generate_narratives.py run --jobs data/narratives/jobs_memett_ukr_v3.jsonl --model qwen3-vl:30b-a3b-instruct
 """
 
 from pathlib import Path
