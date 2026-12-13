@@ -1,0 +1,371 @@
+cluster_id,cluster_size,meme_id,image_path,ocr_text,representative_similarity
+0,24,meme_012671,data/raw/ukr/1cnBJev9DBKu8cWs4yGOPbwYuqhmJSRv9.jpeg,,0.8808450102806091
+0,24,meme_009160,data/raw/ukr/1GjPV5f9MWc7gqTnitn47Cp9jp07MiugL.jpeg,,0.8761664628982544
+0,24,meme_008911,data/raw/ukr/1F4GVhmPvYULz4EgxCjf86VYS4O_93pTr.jpeg,,0.870978832244873
+0,24,meme_007825,data/raw/ukr/17m0PRotMZNmWxI9gLuxVERDKp2mPVYa5.jpeg,,0.8683387041091919
+0,24,meme_013093,data/raw/ukr/1fXBzU1X-ET7QGfcpVqKUIh7B9jzHoHsh.jpeg,,0.8557096719741821
+0,24,meme_012723,data/raw/ukr/1d7MfjV6lnQOpRKJac5Pwn8ZFiRNHej6v.jpeg,,0.8469478487968445
+0,24,meme_009486,data/raw/ukr/1IwKuaMK5SGF-TVGkqwIDWLS4x3om0mAE.jpeg,24.02.22 7.08.24,0.8414733409881592
+0,24,meme_007922,data/raw/ukr/18OPWR2csNFxWjTGa7nSZ1oQfz1Z-lurf.jpeg,,0.8386749625205994
+0,24,meme_009069,data/raw/ukr/1G5IKcLIMNzZA8GebH2Zh2IMJzWYvprDq.jpeg,,0.838419497013092
+0,24,meme_007904,data/raw/ukr/18FhuBB56gRgexoEQUp1nUFHTgaT3GrWm.jpeg,,0.8160005211830139
+1,32,meme_015433,data/raw/ukr/1ubTqxT8xCkOghD-X-8jW-dgloIU4m05W.jpeg,5,0.8884717226028442
+1,32,meme_010905,data/raw/ukr/1SJl_kQ8s6qUiFEmpWn0QN5aN0oNpNMKq.jpeg,,0.8849998712539673
+1,32,meme_008664,data/raw/ukr/1DWWfJYApLxkfVmCbN2HfJnDZK3sIYsXm.jpeg,1,0.8703669905662537
+1,32,meme_010807,data/raw/ukr/1RgQJM6nVJBPKp4DcYzHpcjwIln-hLDga.jpeg,,0.8670552372932434
+1,32,meme_012017,data/raw/ukr/1Z_1bKgYNPGpxXHKL8PN79m_IildA54yf.jpeg,p1,0.8550379276275635
+1,32,meme_008118,data/raw/ukr/19tP9YcvKzWhqyg5hrWwbVY-9s-Nwq_3Z.png,I,0.8480224609375
+1,32,meme_011791,data/raw/ukr/1YAitcDWM1wh6slHrnNF00qRT6LXj9YHG.jpeg,,0.836810827255249
+1,32,meme_011851,data/raw/ukr/1YWdu8-iEfNBEmFXVNlIQDkF5chM0bDXX.jpeg,,0.8307027816772461
+1,32,meme_010288,data/raw/ukr/1O7xs4r7Gij8_ASk6pa71vF1tiMhc94gO.jpeg,,0.8208885192871094
+1,32,meme_008360,data/raw/ukr/1BRs0xS2V5eGc3V0h8bi6UBwiJ_Feo5Sh.jpeg,,0.8204568028450012
+2,46,meme_010141,data/raw/ukr/1NApHRMIAvNuDxbyaJJBPzPU6dIhLs3va.jpeg,,0.8538206219673157
+2,46,meme_015365,data/raw/ukr/1uDOzZtkwLSw5ohJpqlvGiilQ5f8UiYV9.jpeg,,0.8472499847412109
+2,46,meme_007476,data/raw/ukr/15UpeaQdElip0NKe3OfIiAu285JWuBcrA.jpeg,,0.8344836235046387
+2,46,meme_012073,data/raw/ukr/1_0a9kHhvC9_Qjw5pG4qdQ5pu-DrFOF5S.jpeg,4 i,0.8225226402282715
+2,46,meme_009630,data/raw/ukr/1JuIXM30LKnCa7cmDuoMCMjQ9qfhZ6xfv.jpeg,,0.8196426033973694
+2,46,meme_007982,data/raw/ukr/18llO1NOJQ5_0wS7NGEKkbn9cjGPCap9N.jpeg,2022 2023,0.8191147446632385
+2,46,meme_007601,data/raw/ukr/16KUdTGz61f7BsGtRbCtgMsczChnStQqi.jpeg,,0.8162678480148315
+2,46,meme_006673,data/raw/ukr/10J0iCb8Q264FxJj1LCsDhsfDHYOge7VR.jpeg,,0.8127392530441284
+2,46,meme_009330,data/raw/ukr/1HpYZ5-zB3TITvYtzv4gcXB7aZdIFgnR8.jpeg,,0.8100886940956116
+2,46,meme_009331,data/raw/ukr/1Hpod4BqLBbtMgrz0VU9YaW5onliSRzj3.jpeg,11 000 955,0.807759702205658
+3,66,meme_013173,data/raw/ukr/1fsacI52LthfTj9liJ4goub99t046HBnj.jpeg,R,0.8344135284423828
+3,66,meme_008982,data/raw/ukr/1FXFQnBi6X2iT5UG3r74DwM5e6-h0H9eL.jpeg,,0.8213979601860046
+3,66,meme_008780,data/raw/ukr/1EFAbvTWUL8m_Pm0jXoho1chTHAOPxKYF.jpeg,,0.8208836913108826
+3,66,meme_010183,data/raw/ukr/1NPcZv-5RETkATGiUX1IIo2rkjTObSIqQ.jpeg,,0.8162072896957397
+3,66,meme_015770,data/raw/ukr/1ws-2pJFTKgqrw4gbuuPsczJ9QIKx7a8b.jpeg,є,0.8141549229621887
+3,66,meme_012724,data/raw/ukr/1d7Pkn_BtM_a8e_QAk06hJxXEz2rt5p65.jpeg,,0.8117652535438538
+3,66,meme_010292,data/raw/ukr/1O8uXOV0DIo2IrMH43uVDmzyRXTpinKdO.jpeg,,0.8048028945922852
+3,66,meme_014632,data/raw/ukr/1pXW4thqVLJ387oKA71_E8Ta3te82v9_k.jpeg,,0.7962847352027893
+3,66,meme_014097,data/raw/ukr/1lqxNa7P6LTytX_8-TzYoG-mZIxROBvLI.jpeg,,0.7950273156166077
+3,66,meme_008095,data/raw/ukr/19icGuTqn_gIruKsxfpd4C_2jqgW52ND3.jpeg,,0.7945394515991211
+4,20,meme_008595,data/raw/ukr/1Czxi5I7VNYTHZBbhG2i7adNnPHkhy_LN.jpeg,Ми впоралися! Кимсит за вами! Зрозумили! Приняли!,0.9346240758895874
+4,20,meme_008254,data/raw/ukr/1AhZli-wIjT-WkcWwO5F-iPtL-7jy0I6g.jpeg,"Александр Лукашенко предупредил ПyтiHa, ЧТО ВОЗМОЖНО опоздает na парад в Мockвe, HO постарается успеть вовремя",0.9342420697212219
+4,20,meme_014760,data/raw/ukr/1qNlXkUlC6ZZfpH2_tsd4gHaAOZfyTilQ.jpeg,ТИПЫ РОССИЯН В ЭТОМ ГОДУ В ПАНИЧЕСКУЮ BATAKY B AKTAY ATAKY,0.9294744729995728
+4,20,meme_013535,data/raw/ukr/1iAQCg0nzsNNwRaqXZVpTgVMllCUyUpka.jpeg,"Сделаю Америку великой, а потом.... Переговоры? Переговоры? Когда уже переговоры будут?",0.9217491149902344
+4,20,meme_011842,data/raw/ukr/1YSYKbtUN8dHO1oqpJwYGf1bQx4zz6Fvv.jpeg,"HЕ СТРАШНО РЖАЛВЕСЬ ФИЛЬМ ""Хезболлах"" осудила теракт в Подмосковье. D 41",0.9214354753494263
+4,20,meme_008736,data/raw/ukr/1DzBsM4mCPGekn_ht0bD8yBQKKewfEITb.jpeg,"Сделаю Америку великой, а потом... Договорнячок? Договорнячок? Когда уже договорнячок будет?",0.919174313545227
+4,20,meme_007445,data/raw/ukr/15IEa15aqwoP3ufFPlfWk28JWvc7BWWCH.jpeg,ЯКВОHИ TYAИ потрапили Росия розпочала головування в Ради Безпеки ООН,0.9179368019104004
+4,20,meme_013599,data/raw/ukr/1idAPfqSeIT8p4ucsKgV1fFtziP4hYkgU.jpeg,"Мобилизуйся 3HOB нарешті, НАЖЕРЛОСЯ єблан Жалюгидно! Так i не в'єбали ПO нараду в мацкве!",0.9160685539245605
+4,20,meme_014031,data/raw/ukr/1lNpWKFDsdhGPz9Yf5YiREMVAtpxDRgz6.jpeg,"ТОЩОХЛОПЦИ, ГОТОВИ ПОМСТИТИСЯЗА МАКДОНАЛЬДС? 13A PЙНOК! 13A ГАРАЖІ!",0.9142489433288574
+4,20,meme_010509,data/raw/ukr/1PgXXUy0ILBgJVgLjlPPsicdkcnzvfpAn.jpeg,"Вопросики обкашляем, 3a *У3Hb побазарим A ПОТОМ договорнячок? Договорнячок? Акогда договорнячок?",0.9116055965423584
+5,54,meme_010144,data/raw/ukr/1NCIiEJp_TEsHQjrAY3WGKNZ0frVpTLN8.jpeg,"Що, знову? Чорнобаївка? Чорнобаївка Йой, най буде",0.9552065134048462
+5,54,meme_010385,data/raw/ukr/1OmeS0IIb4WauT-XZbRXyqsoC4Qr3GEKO.jpeg,"КОЛИ ПРОКИНУВСЯ О ТРЕТИЙ НОЧІ ВИД того що дали свитло i намагаєшся зрозумІти чи варто Воно того щоб вставати і заряджати все, чи до биса",0.9505339860916138
+5,54,meme_008263,data/raw/ukr/1AnKgKog5n-g1zraG2-fM9v893he8gzYQ.jpeg,ЙОБАНА БЛЯТЬ PYCHA треба задонатити Ha 3Cy,0.950114369392395
+5,54,meme_015754,data/raw/ukr/1wk-S8s6HU7JF0btK_hqPOSYA10A59VaZ.jpeg,МИРОВОЕ СООБЩЕСТВО YКPАИHА MEMS БЕЛОРУССКИЕ ПОЛИТЗАКЛЮЧЁННЫЕ,0.947479784488678
+5,54,meme_015010,data/raw/ukr/1rqvfbrCkuwKFwcn1v6G5TwmD4_2Zm68s.jpeg,"Так що там, повісили г гиркина в камерi і чи ні? Поки ще непонятненько...",0.9457486867904663
+5,54,meme_014038,data/raw/ukr/1lS2iLUp-9sGnfV82IEWVqh9m5zD8IaaV.jpeg,A ПОМНИШЬ минские соглашения И первый Стамбул? Мы тебя cHOBa nа-ду-ем Тытолько приезжай mi an Хотьиногда,0.9439523220062256
+5,54,meme_013476,data/raw/ukr/1hrPNStMhOpMfeV3w4_uMmHg_Sf0WmlJM.jpeg,КУПИМЧТО-НИБУДЬ ПОЕХАЛИ В БЕЛАРУСЬ BZARA И iSTORE ИБИГМАК? ИБИГМАК!,0.9413909912109375
+5,54,meme_012224,data/raw/ukr/1a0iRbDFgCx5Bg3WyyybigYQLUX1Xjs10.jpeg,"wО ти,спиш? *наспивуе «Горила сосна,палала»> требатерминово робити меми у тві прокидайся,українцю! Tam Кримський міст горить! чесно - палає! навить видео є",0.9395227432250977
+5,54,meme_015639,data/raw/ukr/1vvS0uAtWewjyFBzCVnWFx0ZQ-RFc6Gnl.jpeg,"УКРАЇНА БЕЛГОРОД БРЯНСЬК, КУPCbК БРЯНСЬК, КУPCbК БРЯНСЬК, КУPСbК",0.9389204382896423
+5,54,meme_011954,data/raw/ukr/1ZCRZlRSJBnVJtDzQ_f5QSml3nCabe7KC.jpeg,Укропьі! Когда вернусь в строй - разбегайся кто куда Похоронь 12.00 B,0.9381729364395142
+6,22,meme_015838,data/raw/ukr/1xGwy0voytZvD9YLEABPmQfmpzMNlbkpT.jpeg,"Твоє обличчя, коли прокидаєшся, і ніби все в твоему житті норм. Але немае новин, ЩО BHOЧі B кацапурдії рорило вибухало.. щось Ta будуть котики",0.9635136723518372
+6,22,meme_013886,data/raw/ukr/1kQzaf-cVDjRLCZk7OI1lJOjp9084g3kl.jpeg,"З'ЯВИЛИСЬ ФОТО, ЯK ""TIK-ТOK ВOЄНИ"" АХМАТ ПОСПИШАЮТЬ ВТРИМУВАТИ KOРДОН ВИД ПРОРИВУ 3CY Cyджa",0.9436731338500977
+6,22,meme_010320,data/raw/ukr/1ONRmco9QkrDaThVPdpCWcQDe-Jc-jNDp.jpeg,"Коли сидити без свитла, а тут ТИ вже 3BИK цілу добу na 1/2 ЙОГО дали це що take ми все зарядили, все попрали стае тривожно ВИРУБАЙТЕ",0.9407971501350403
+6,22,meme_007079,data/raw/ukr/12yixnFSXQSpVcf-2O5eWvBwfhg4dFjaG.jpeg,"DR. MORRIS ЩО ВАС ТУРБУЕ ОКРИМ ТРИВОГИ? КОМПЛЕКСИ nD MnDOe КОМПЛЕКСИ НЕПОВНОЦІННОСТІ, ЗЕНИТНО РАКЕТНИ КОМПЛЕКСИ МЕНШОВАРТОСТИ? C 400",0.9318864345550537
+6,22,meme_011963,data/raw/ukr/1ZFFPD7fl-cPFw5teOJX5G1Qkz0XoP1Fp.jpeg,"Боже,які кончені.. Pyciшe пропаганден НЕТ!-СКАЗАЛИ МЫ ФАШИСТАМ, НЕ ЗАХОЧЕТ НАШ НАРОД, ЧТОБЫ РУССКИЙ КОТ ПУШИСТЫЙ НАЗЫВАЛСЯ СЛОВОМ КИТ!",0.9257013201713562
+6,22,meme_013355,data/raw/ukr/1h44Z4uFOHcs1C1dSXj72X_c_U4Fr-1iV.jpeg,"-Понеділок: обстрил -Вивторок: революция -Середа: обіцяють покращення КОЛИСЬ. Вирим» G -Четвер: повстання Al 10,4ТИс. -П'ятниця: нOвий нан капітуляції від умовного ""експерта"" 90 -Субота: повстання антихриста -Неділя: поставити 7103 прання, БИПИТИ нива timka.kit Стежити",0.923552930355072
+6,22,meme_006665,data/raw/ukr/10Em9dKchPZ8AJuctiB6sueEPuXLqfzSU.jpeg,"Ти, який надивився відосів в ютубі ""Як правильно розмовляти з тцк"" Також ти, через годину писля розмови 3 ТЦК ідеш в потязі на Десну",0.9226398468017578
+6,22,meme_012483,data/raw/ukr/1bh98nurVZJYixo0csarojyPJOMJY4_7_.jpeg,"5 0 5 9 HACPAB OPKAM В ТАНК 5 РУСЬКИЙ ВОСННИЙ КОРАБЛЬ, ИДИ НАХУЙИ Снава Україні!",0.9225921034812927
+6,22,meme_011290,data/raw/ukr/1UuqKW7i8EmW40zkj3_NWvebTgy-mwOcI.jpeg,ПОЛИТИКА СПОЛУЧЕНИ ШТАТИ АМЕРИКИ CШA Пивденна a Корея закликали Ta КНДР війська з Росії вивести Анастасия Шепелева 27 Xв. Тому net V0,0.9224521517753601
+6,22,meme_008539,data/raw/ukr/1Cc0QEQsn1yivxw5qlN3QEJqGVOYLfB6F.png,STALKER2 DIGITAL PHYSICAL NEWS SUPPORT GAME WORLD HEART CHORNOBYL Загальні виправлення Лихтарик гравця тепер відкидае тіні на об'єкти. ГАРАЗД А КОЛИ ЛИХТАРИК ВИДКИДАТИМЕ СВІТЛО НА ОБ'ЕКТИ?,0.9222431778907776
+7,44,meme_012425,data/raw/ukr/1bPuIg4da6C1goh-8fk-RvzBW8i4pwcDT.jpeg,"ОЛЕКСИЙ ФОЛОБУЦЬКИЙ C ШОЙГУ, ГДЕ РАИСИ?",0.9528148174285889
+7,44,meme_015802,data/raw/ukr/1x59fwP2dFyL5rRtoBXfu86_LqyQDTfxu.jpeg,"ОЛЕКСИЙ рОЛОБУЦЬКИЙ Путин, где Alenno?",0.9507068395614624
+7,44,meme_015629,data/raw/ukr/1vqYeR2Zh_xjdpvhuK13Bug0mB5FG4s5L.jpeg,"ШАЙҐУ, ҐЕРАСІМОВ ҐДЕ Я?",0.9497923254966736
+7,44,meme_010598,data/raw/ukr/1QFwSYdT2dN0JAj0nCYVS3rak-M7WVr1o.jpeg,"ОЛЕКСИЙ рОЛОБУЦЬКИЙ © Шойгу, Терасимов, где,6лд6, пейджеры?",0.9490792155265808
+7,44,meme_012278,data/raw/ukr/1aQ0OsodizFCd1UptTt9y-GpWfmfeG6kg.jpeg,"Шойгу, Герасимов суки! Где я?!",0.9454094171524048
+7,44,meme_015832,data/raw/ukr/1xEphN3Egi1QgDQnFogMxK-g3xDuyiWgo.jpeg,"ЗАЛУЖНЫЙ, ДАЙ БОЕПРИПАСЫ",0.9434746503829956
+7,44,meme_008944,data/raw/ukr/1FIGKfh18pgNULDtkkdDyKW6NEufg4dp6.jpeg,"оОлексийГолобуцький JOHA P ШОЙГУ, ГДЕШТАБ 1D1520 ЧОРНОМОРСКОГО ФЛОТА?",0.9367274045944214
+7,44,meme_011312,data/raw/ukr/1V4aHZ80Azt56TkyXLMaUAC5oqm3EXLBo.jpeg,"ОЛЕКСИЙ ФОЛОБУЦЬКИЙ C ШОЙГУ, КУДА, БЛЯДЬ, ПОСТОЯННО ПРОПАДАЮТ А-50?",0.9352458715438843
+7,44,meme_015371,data/raw/ukr/1uH0N1YqZCI_2_PxVZgM6dQyQ5myhag8l.jpeg,КАЖДЫЙ ВЕЧЕР ВЕЧЕР НАСТУПАЕТ ВДРУГ,0.9315674901008606
+7,44,meme_007657,data/raw/ukr/16h7B1RmkHCByNISifUzfui2fTdHLOVor.jpeg,Шото я не понял! Я же сразу требовалубрать шойгу!? Нахрена меня завалилі?,0.9302763342857361
+8,46,meme_011113,data/raw/ukr/1Th4R9T6b30G1VQTKBjXCA4bmSmTcDKb6.jpeg,XTO TYT ЩЄ HE ЦІКАВИТЬСЯ ПОЛИТИКОЮ? Bilmdan,0.9487390518188477
+8,46,meme_010846,data/raw/ukr/1RzUHjBH0Nf2bsD_j4GIBPeQ17HmSrm7o.jpeg,НАХХЙ НЕ НУЖОН!,0.9431455731391907
+8,46,meme_008813,data/raw/ukr/1ET3JbIfBnUL7Fu3wqlzVN7_o6Uhy9w9X.jpeg,"INFORMNAPALM шойгу, ГЕРАСИМОВ! ДАЙТЕ СНАРЯДОВ БPЯHCКОMУ ПВО!",0.9413350224494934
+8,46,meme_014729,data/raw/ukr/1q8h9AHAUGLjwgugCW4aZWkZIW-UcPZla.jpeg,"Никогда такого не было, И ВОТ ОПЯТЬ...",0.9381554126739502
+8,46,meme_012104,data/raw/ukr/1_Du4XFDXjHe5Ts5AUJfgRBrbbXm1QVtN.jpeg,Видверто кажучи далекувато B це забайкалля їхать...Наступного буду pa3y шукать ближче щось до МОСКВИ,0.9358919858932495
+8,46,meme_006602,data/raw/ukr/1-oSxuWtIF-6STjFNac9QoJFVzhtFfEl_.jpeg,MAXAR ТОРОПЕЦЬ... KРОCИBОЄ...,0.9336092472076416
+8,46,meme_013579,data/raw/ukr/1iY3cKqcMFsEwkh6pNofx_dSicd0Kn4-V.jpeg,ПАЛИННЯ ВБИВАЄ net,0.9285306930541992
+8,46,meme_007064,data/raw/ukr/12pBnC-lf4u5Ef2gDKZWDH9_uFIrgS_wr.jpeg,НПЗ на Комсомольську-на-Амурі! Я вже з2зся! 3V Терпи! Роботи ще багато,0.9253600239753723
+8,46,meme_009027,data/raw/ukr/1FrHMazuX_SbsczXfRnJsPV_xWNTS7vhe.jpeg,"Hy наконец-то ОТКлЮЧілі МИ бeндeрам раз! ДЕБИЛЫ, б *** D",0.9246230721473694
+8,46,meme_007975,data/raw/ukr/18i4Y8Rj24G6QJ2eTdL2zEsEmX9xphE1Y.jpeg,Z ПАКУПАЙТЕ ГАЗ! НЕДОРАГА!,0.9161255955696106
+9,21,meme_009744,data/raw/ukr/1KgsPG3sM8X3gNZgphubGKsp7Yu4ziWhn.jpeg,"МЕНИ НРАВИТЬСЯ ЯК ВОНО ГОРИТЬ Таганрог сегодня ночью, по предварительным данным, был атакован ""Паляница"" ракетами-дронами",0.9473159313201904
+9,21,meme_006632,data/raw/ukr/10-jkbmVv07rFoGJS21g2z3YKX4Om_LKq.jpeg,"HAIFFIGHT YOU'LNFOR Українці,коливзахидняцькому шутері дрониз вибухівкою незбалансованітабез ОПТОВОЛОКОННОГО кабелю",0.9333450794219971
+9,21,meme_012383,data/raw/ukr/1b52XVWkxLr6BAmYTms4MgU3FsAdIVYTS.jpeg,СЛУЖБА АЙ-ЯЙ-ЯЙ-ЯЙ-Я-А-А СЛУЖБА BЕ3ПЕКИ УКРАЇНИ A КТО ЭТО СДЕЛАЛ!? рускоe пво,0.9236085414886475
+9,21,meme_012479,data/raw/ukr/1beeAXt2tkRC5CcdeoYjiV4_cjGCLseju.jpeg,RiCK MAV Армія США у фільмі Армія США в реальному житті,0.9225828647613525
+9,21,meme_008952,data/raw/ukr/1FKn6h83BI51LqW21FA6JocHd-afKn3Mc.jpeg,"15 СЕНТЯБРЯ: В Госдуме предложили взорвать ядерную бомбу на территории РФ ТЕКСТ: ОЛЕНА КАЧУРОВСЬКА. 15 СЕНТЯБРЯ 2024, 05:56 17СЕНТЯБРЯ, ТОРОПЕЦ: ВИЗОВИТЬ ХТОНЕБУДЬ ПОЖАРКУ ЖДЁМ НОВЫХ ПРЕДЛОЖЕНИЙ ОТ ГОСДУМЫ!",0.9131364822387695
+9,21,meme_010414,data/raw/ukr/1Oxe2DcARM9B25Hj5gn8i7z7YjW1JzL5k.jpeg,"Мивиддалисвою ядернузброю Росиї, розраховуючина гарантиї безпекиз 6окуCША! STOD Ebat vu lohi",0.9108439087867737
+9,21,meme_008975,data/raw/ukr/1FVCjDnOzzU5xawAPTHcUYa5ozRPN2-y6.jpeg,Опять курилі в неположєном аеродроме Морозовск МECTE Ha,0.9072768688201904
+9,21,meme_014275,data/raw/ukr/1n3n23qar3mfEUPH0yKLdbMqabIJs8saU.jpeg,"""Вибух корабля"" I.Айвазовський, 1900 ""Десантнийкорабель ""Новочеркасск""поспишаена зуcтрич з крейcерoм ""Моcква 3CY,2023",0.9047108292579651
+9,21,meme_009038,data/raw/ukr/1FwKuVT3jP_utI-z8uGR8z3uoVplNb7N2.jpeg,"Fighterbomber y дороги тишь да гладь, Русская равнинa. На пороге дома мать смотрит на ладу калину INOP 0",0.90339195728302
+9,21,meme_014548,data/raw/ukr/1ou6HGrHJYM7xmPAFarOqifJ3O8f_8wnk.jpeg,Ничєго не подумайте плохого.Опять фрєдліфаєр 27.02.2024 (10.00) ЗНИЩЕНО: винищувач-бомбардувальник Су-34 4 Повитряні htps:// Сили,0.9028801918029785
+10,40,meme_011840,data/raw/ukr/1YRxeAZvJvtJhmem8ux5yL3dpoPhliPeo.jpeg,"- Изя, как ты думаешь, удастся им присоединить Херсон к РФ? -Наполовину, Сёма. -Как это? - Хер они присоединят.",0.9434061050415039
+10,40,meme_009053,data/raw/ukr/1G-OVYYa4dAHTe1fT5wLZeMxYQ0l5NtxR.jpeg,"Господи, а разговоров-то было KAHAΛ TEAEГPAM 5ОΛОТО BATHOE",0.9371558427810669
+10,40,meme_009051,data/raw/ukr/1FznG_LT7MXnUONU8yMp2BGzOAcLRvid6.jpeg,"АТрамп сказав... Боже,мамо, припинить. Бачте Сирожі й так зле.",0.9351658225059509
+10,40,meme_014464,data/raw/ukr/1oHPsGILcT-mFXQJjs4dzLaasn8i_C5bM.jpeg,"Що, навить pyсню? Любить один одного. Ви шо, na приколи? їбаште. PYсHO",0.9341115951538086
+10,40,meme_009542,data/raw/ukr/1JICbV2lbz-VCX0PC4HEQ-1xVc9XxG40h.jpeg,ПРОМЕТЕЙ ДАРУЄ ВОГОНЬ УКРАЇНЦЯМ Авоно на 300 км б'є?,0.933089554309845
+10,40,meme_009396,data/raw/ukr/1IKBbc7iJmvIGJ3rJh01LhAjeEuw44Q-i.jpeg,"ДРОНИ УКРАЇНИ МАЮТЬ ПРАВО ВЗЯТИ УЧАСТЬ В„ПАРАДЕ ПАБЕДИ""!",0.9311918020248413
+10,40,meme_009698,data/raw/ukr/1KLsbiOHCXLVyxanX3p1oZ9Bt_XI5sUSB.jpeg,ось. дивться чого я ДОСЯГ НА АЛЯСЦ!! РЕШТА СВИТУ ТРАМП ТАК ЦЕ Ж НІХУЯ!,0.9311569333076477
+10,40,meme_013983,data/raw/ukr/1l10UUDWftINm_sobhqLrSYVL8oMpLwWm.jpeg,"Галя, стій, нe треба Це не РПЦ, це УПЦ, без МП ФСБ",0.9298309087753296
+10,40,meme_012745,data/raw/ukr/1dGIukw2iUT3ym9vV3_RpQg6KQLKES_V9.jpeg,"MEMOMET APP ВСИДУМАЮТЬ, ЩО НА 7 ДЕНЬ Я ВИДПОЧИВАВ А НАСПРАВДІ, ЯСТВОРЮВАВ M142 HIMARS",0.9267144799232483
+10,40,meme_015666,data/raw/ukr/1w4eezzsd1502boRIZv7HUTgZTEWc6QVZ.jpeg,"Увасвообщеесть КОСТЮМ? Вычто, неуважаетестиль?",0.9255427122116089
+11,24,meme_007641,data/raw/ukr/16b2WjHjpUBkbal2gDOLGRNR9WSSLutxF.jpeg,"а потим те, чого наші військові навчать нативських вийськових стане стандартами нато INCE і нам, щоб вступити в нато, потрибно буде довести нато, що ми відповидаємо цим стандартам HaTO",0.946556031703949
+11,24,meme_013095,data/raw/ukr/1fXnM1JdL9A_56vICEHgXOb2Nw_-PGEqG.jpeg,"росиянці: погасили, відремон- тували та запустили афипський нпз, який був атакований на початку мисяця украйнськи далекобійні дрони: INOS -ХОЧЕТЕ ПРІКОЛ?",0.9463645815849304
+11,24,meme_013038,data/raw/ukr/1fE6fnCqQvdxdHZNCIA7dleEvw5qYFyp-.jpeg,"дирекция вайлдбериз, ТИХ ЩО ще ЛИШИЛИСЯ, питають B працивникив ЧИ вийдуть ВОНИ B нічну зMіну СЬОГОДНИ INO",0.9393781423568726
+11,24,meme_007158,data/raw/ukr/13TrhXVU8QkkD71kY3JIHOGxW6XAe2-kV.jpeg,"росиянці: писля майже тижня надзусиль,нарешти погасили пожежу в порту усть-луга 3cy: INOP -ХОЧЕТЕ ПРІКОЛ?",0.9347312450408936
+11,24,meme_010063,data/raw/ukr/1MhZIIj31EFgFLfUlmPz3mfYFouLXmctK.jpeg,"Трамп заявив, що морськихд дронив- e nе iснyc камікадзе половина росийського чорноморського флоту, яка вже почала обростати ракушками на дни чорного моря: INO",0.9303932189941406
+11,24,meme_008516,data/raw/ukr/1CRhGrTaHKeLiuXuL0rK5N7Hd1spYxA-C.jpeg,"ГЕНЕРАЛЬНА ПРОКУГКГУРА УКРАИНИ Твоє обличчя, коли довидався,що у твойх пидлеглих прокурорах інвалідність I рпупи LB live А у тебе, як в лоха, тильки и III -я",0.9295654296875
+11,24,meme_012617,data/raw/ukr/1cU0t30coYmrzfZ6xkcnOtEInbHWIDPaX.jpeg,"Украйна CШA пидписали Ta намир меморандум прo укласти корисні угоду прo копалини ТЕТЯНА ОЛИЙНИК - ЧЕТВЕР, 17 КВИТНЯ 2025, 23:48 будапешті B INO 0",0.9260926246643066
+11,24,meme_008494,data/raw/ukr/1CJJGQV_S-D-3DYH3O8obbhQtbEWpBmGx.jpeg,"Миленіали,які пережили розпад СРСР,кри3и -9Ох-ООх помаранчевута революцию гідності, пандемію, повномасштабне, і зараз є свідками третьої світовой . І це все до 4О-річчя",0.9242920875549316
+11,24,meme_013861,data/raw/ukr/1kIYhszqlwaTjcnMB9Bp89h9bpbtFbhgf.jpeg,"«Ну, я сказав ц фигурально, це і я сказав перебильшення», це ЯК - Трамп про обицянку СВОЮ закінчити війну перший день президенства INO напиздив exexex Я найбав розумиєш напиздюнькав . ПОЙМИ блять 1 збрехав R нахуй R сказав неправду",0.9229281544685364
+11,24,meme_009878,data/raw/ukr/1LTTwjIK54b-DK0OA9HrRYPLP6AaVEO6J.jpeg,"C NEWS YKPAЇHA B Фоновна Вийна з Росиєю Історий Видео Книга року ВВС Подкасти Розвідка СшА підтвердила, що ЗСУ не були в оточенні на Курщині. і. Трамп не повірив було там не оточення мeні ліЧЬно пипа це сказав. БN ЩО йому INO ne вирите?",0.9220361113548279
+12,31,meme_009319,data/raw/ukr/1Hh87x9tBF0pe-Iic1FkzljlLL96Lq1EE.jpeg,HAM ЭТОТ ГЕНЕПАЛ нахуй не нужон!,0.9411431550979614
+12,31,meme_014532,data/raw/ukr/1olkBj1qf-kX4FoII0NwzOP_3eUSOjRMa.jpeg,РОСТОВЧАНАМ HEH HYЖHbI НАХЛЕБНИКИ ИЗСИРИИ,0.9379160404205322
+12,31,meme_012649,data/raw/ukr/1ceiY5BhoFAxLT6BUWCE3EyQE-p_ocNtg.jpeg,ОЛЕКСИЙ ФОЛОБУЦЬКИЙ C Боярышник Орешник,0.9336875081062317
+12,31,meme_008420,data/raw/ukr/1BrdIPQB2NK93DL6x3OKAoba6CrXrLd1i.jpeg,ВООБЩЕ НЕ ХОЧУ УЕЗЖАТЬ ИЗ КРЕМЛЯ,0.9329332709312439
+12,31,meme_012833,data/raw/ukr/1dn9QRXHssKdJdcBxtboPX7WoQmgtLns3.jpeg,Коли русским відключили Старлинк ОЛЕКСИЙ гОлОБуцЬкий © STARLINK,0.9277440309524536
+12,31,meme_012371,data/raw/ukr/1b-Hg62zonhxA4FsxP0jXn0MOtFCSkt7d.jpeg,RONG 145 РОСТОВСКОЕ ПЭВЭО КАЖДЫЕ 15МИНУТ,0.9274360537528992
+12,31,meme_013083,data/raw/ukr/1fRJc1ldaV8bIz2Mdw5WwfeakAx2FCnbr.jpeg,УЕХАТЬ ИЗ РОССИИ ЭТО НЕ ЭММИГРАЦИЯ. ЭТО ЭВАКУАЦИЯ,0.9183124303817749
+12,31,meme_011059,data/raw/ukr/1TNxyqo7UwTVQYuTljLQ4aFKj3hucXlDz.jpeg,НЕРЕД ТЕМ КАКУСТУПИТЬ МЕСТО БАБУШКЕ T0N додукты 91404 СПРОСИ ЕЕ ЧЕЙ КРЫМ,0.9169903993606567
+12,31,meme_007086,data/raw/ukr/13290gn2RZOKGfA9y9ujFTF_8OqL100Xl.jpeg,#ЯПАТРИОТ POCCИИ #ZАМИР #ZAPOCCИIO #ZАПРЕЗИДЕНТА Санкции ваши вообще не чувствую!,0.9156631231307983
+12,31,meme_006910,data/raw/ukr/11qu-URfOF5M0iesx9vJHm4pdtR4qbpg6.jpeg,061254648 Я вирішив виспатись Шахеди Кинджали Калибри Фепбери Крилаті ППО Енергосистема ракети Украйни,0.9135321378707886
+13,23,meme_011983,data/raw/ukr/1ZLeMApQ0vqAJ2MF7ZdSpBT-NrdAhZhRV.jpeg,Я УЖЕ ЗА**ЛАСЬ ОТОВСЮДУ УЕЗЖАТЬ,0.96629399061203
+13,23,meme_015352,data/raw/ukr/1u8Wfg0YHRKmSwnjsEaSpUJWrCmVI-pho.jpeg,"Только Tеtкино B обустроилась, тебе! И Ha",0.9575023055076599
+13,23,meme_016005,data/raw/ukr/1yPm7gpNpiP68eKYJAPGb2xqTINwj0-1O.jpeg,НЕПРИКАЯННАЯ -Пол года живу в машине..,0.9464647769927979
+13,23,meme_013794,data/raw/ukr/1jsGu8Ufhkh4oB8dgRNlgzSKxRI5KGj9m.jpeg,Совесті увac Heтy! !Куда теперь из Татарстана ехать!?,0.9386389255523682
+13,23,meme_009153,data/raw/ukr/1GiBYOtOVwzYqbI7wMz06tSQAQR1B8s1S.jpeg,5ИЛГОРОД 5ЕЛФОП задолбалась ужеездить Думская,0.9363094568252563
+13,23,meme_010811,data/raw/ukr/1Ritf-j-ZKZVofPMIBsYWIGdmzQBEVJ6H.jpeg,ОЛЕКСИЙ ФОЛОБУЦЬКИЙ ВООБЩЕ НЕ ХОЧУ УХОДИТЬ С СЕВАСТОПОЛЬСКОГО ПЛЯЖА!,0.936109721660614
+13,23,meme_011999,data/raw/ukr/1ZTEVnTqNX4Yi3Yh6pxBZ0TMrEKvgoDai.jpeg,"АHДЖЕЛИНА ДЖОЛО TELLUGNGJAVELI Я, ДИВЛЮСЬ ФОТКИ ДОХЛОЇРУСНИ",0.934222936630249
+13,23,meme_006570,data/raw/ukr/1-VLBEi1vUUhs61htmT-6gt7Fn-PAVAIc.jpeg,Так не хочу уезжать из Москвы,0.9337871074676514
+13,23,meme_014417,data/raw/ukr/1o1GDSyoCw7kbOe__hfEmWst5fSDbTr1h.jpeg,He хочу уезжать Рoстoва! И3 BadSpeaker Телеграм Канал Як ти мене заїб вже нa,0.9285715818405151
+13,23,meme_015461,data/raw/ukr/1ujINosmZ1zHtIGZHqi-5aHpCEyLbC5fd.jpeg,ПОВИТРЯНА ТРИВОГА R,0.9277576804161072
+14,38,meme_014209,data/raw/ukr/1mboYc5ul4xzquM8E1_rcyT-crAMj9htb.jpeg,МЫ ВСЕРЬЕЗ-ТО EЩE НИЧЕГО НЕ НАЧИНАЛИ,0.9468996524810791
+14,38,meme_011975,data/raw/ukr/1ZJaSTm7Do0-7ljqyyKuqgakD3T6mEQBz.jpeg,ПОРХАЙКАКБАБОЧКА ЖАЛЬЧТОТВОЯЧАСТЬ СГОРЕЛА,0.9423598051071167
+14,38,meme_006713,data/raw/ukr/10XuAAjZZrYsQuJmJSUzFfHlidlrpi8e7.jpeg,УЛУЧШЕННАЯ МОДЕЛЬ РОССИЙСКОГО ТАНКА Prevoe Gereshchenko «УБИЙЦАЛЕОПАРДА»,0.9412768483161926
+14,38,meme_008094,data/raw/ukr/19iJMx-jeRbMBOf1WIIz1QquOqx1lXdVj.jpeg,"POCOKR RUSSLA ZR Украина - неваш дом, Украина - вашамогила!!!",0.934105396270752
+14,38,meme_007822,data/raw/ukr/17lxnAqLu7FQ2X8Cw6Rr8-AlUPaGdjRJp.jpeg,BEPBA б'€ n ІЩЕ НАСТУПНОЇ НЕДИЛ БУДУ 5НТН,0.9338415861129761
+14,38,meme_009799,data/raw/ukr/1L1JFlkiZ52fZOv5PH7Cq-RYQfgzRrUu4.jpeg,"BMECTE Mb НЕПОБЕДИМЫ МЫ БРАТЬЯСЛАВЯНЕ!!! россия, Китай, КНДР. - это и есть святая русь",0.930675745010376
+14,38,meme_007697,data/raw/ukr/16z8Nz5OGEMQEB27onWvkdNRhrPSVBx16.jpeg,AKE ВИДРИЗНИТИ УКРАЇНСЬКИЙ TAHK BID РОСИЙСЬКОГО? ЕЛЕМЕНТАРНО!,0.9304569959640503
+14,38,meme_010084,data/raw/ukr/1MrIz8GghM2um1u603tgv1k0MmFtVy9k6.jpeg,Поверніть 3HaK Ha місце XАРКИВСЬКА ОБЛАСТЬ m CWA,0.9210776686668396
+14,38,meme_013771,data/raw/ukr/1jiGoD81Cz837e57vzdKdJ04IVESxa926.jpeg,R ПРОСТО ПОХЛОПАЮ,0.9198064208030701
+14,38,meme_007521,data/raw/ukr/15ljB6scEZfii9U7pDoeSns3-PE1zh4eH.jpeg,"ХолдингУкрЦиганСпиздингТрансзапевняє, що повнистю готовий забезпечити фермерив та усих селян необхидною техникою до посивної 2022",0.915244996547699
+15,24,meme_014550,data/raw/ukr/1oue3FgdE3Pwk1I3PRRftAEtPnkk7XArR.jpeg,Z БЫЛИ МОБИКАМИ СТАНУТ ГРОБИКАМИ,0.9477699995040894
+15,24,meme_011902,data/raw/ukr/1YuZewrY5c0-HqC0G_kHeD171BbY_cxRX.jpeg,"OD3CCKUA WYXEP ГЛАВНОЕ HE ПОБЕДА, A УЧАСТИЕ",0.9439294338226318
+15,24,meme_007277,data/raw/ukr/149gEtJi0mq5kG29rwHDA0SD0ysDtAmkq.jpeg,ДЕНЬГИ НАМ — ГРОБЫ ВАМ! 483,0.935184121131897
+15,24,meme_015016,data/raw/ukr/1rsyHS5ahtRXig0WHKJ7fycmMAc_VGBpo.jpeg,"НОВАЯ КОЛЛЕКЦИЯ НУ,ЖЕНИХ",0.9316253662109375
+15,24,meme_014816,data/raw/ukr/1qmFIjwgA3CQNyX5rfaF0ogfqolFfxiwE.jpeg,HИKTO HE СПРЯЧЕТСЯ OT ДВИЖУХИ. POССИЯ ВЕЧНАЯ ПАМЯТЬ U ПАМЯТК 14 ВЕЧНАЯ,0.9270375967025757
+15,24,meme_008493,data/raw/ukr/1CIF_Ki18uiq0I0WS5BPoELQb9dHCmMJ3.jpeg,ДНО пробито? кажется да!,0.9214482307434082
+15,24,meme_009694,data/raw/ukr/1KLHKmSx5UKdXw1QD0OAsWVKvQTyrLVaI.jpeg,АВДИЇВКА FS,0.9205746650695801
+15,24,meme_008455,data/raw/ukr/1C4s4uH7i6rnQulkluwY9_EwDxjhQGNe1.jpeg,POCCNA,0.9154945611953735
+15,24,meme_006742,data/raw/ukr/10mTrlYvAaBagQHnjZNVw8fO8Bnco2JYP.jpeg,ВТОРАЯ АРМИЯ МИРА D,0.9136743545532227
+15,24,meme_008397,data/raw/ukr/1BgoHxeg9bwK2HP59B2M4vEeRWDZr1qYw.jpeg,дHa na Один род: CYДЖA - 3 ПОВЕРНЕННЯМ УКРАЇНА ЦЕ РIДНУ ГАВАНЬ! B,0.9113806486129761
+16,56,meme_011907,data/raw/ukr/1YxGSFlLj6AKzTkX0V39L25A1OyqNPPQR.jpeg,"POCCИЯ АПРИЗОВЕТЗОО ТbСЯЧ РЕЗЕРВИСТОВ. МОБИЛИЗАЦИ- ОННЫЙ PECYPC ЖE СРЕЧЬ ПРО TEX, KTO B ЗАПАСЕЭ СОСТАВЛЯЕТ ПОЧТИ 25 МИЛЛИОНОВ ГОТОВЫ,ЕЩЁ 300 ТbЩ 25ЛЯМОВ HA ПОДХОДЕ",0.9539318084716797
+16,56,meme_008026,data/raw/ukr/19C7QcXVbeelXL4b18L2vVLB40GFG7dvv.jpeg,"BCE HOPМAЛЬHO XEPCOH МОСТСТОИТ ЭТО РОССИЯ ВОРОНЕЖ НЕБОМБЯТ, МOCKBYHE МЫ ДЕРЖИМСЯ ОТДАДИМ, ПОБЕДИМ",0.9471735954284668
+16,56,meme_007050,data/raw/ukr/12iAzRXuN_NkgfoKz7fRNW8sbIUTt446Z.jpeg,"У НАС ДОСТАТОЧНО МИКРОЧИПОВ ДЛЯ ВЫСОКОТОЧНОгО ОРУЖИЯ, HET ЧТОБЫ ВЫИГРАТЬ ВОйнУ? И ЧТО МОЖЕТ НАМ ПОМОЧЬ? СТИРАЛЬНЫЕ МАШИНЫ",0.9430949687957764
+16,56,meme_015045,data/raw/ukr/1s2---o-rnvOBARFSP1H2ybl27jOq7YmR.jpeg,"КОЛИ B ЛICИ холодно BCI ГОВОРЯТЬ: ""ТРЕБА ЩОСь РОЗВЕСТИ"", ЛИБЕРАЛ НИТАЄ “БАГАТТЯ?"" A ПАТРИОТ ННТАЄ ""ПИНДОСИВ?”",0.942807674407959
+16,56,meme_016140,data/raw/ukr/1zMa1mKPzapz_vuX07HhEAmehzPMyx9gB.jpeg,"ХУЙСНИМ C ЛУГАНСКОМ СЕЛОМ ЕБАНЫМ БЕЛГОРОДОМ МОСКВОЙ Roссieй Atrueon Hoво-Огарево ВОРОНЕЖ ВaгHera HO БЕЛГОРОД HE TPOГАЙТЕ, ххлы!",0.9418635368347168
+16,56,meme_013260,data/raw/ukr/1gQEZlA0kLuDqnIcQBRWTv_5Nug8WcaJS.jpeg,ВИ ХОЧА Б РОЗУМИЕТЕ Тимчасомпоки в госдумі пробують заборонити теорию Дарвина СКІЛЬКИМИЖГАЛАКТИЧНИХЗАКОНІВ ВИ ПОРУШИЛИ?,0.9408413767814636
+16,56,meme_012781,data/raw/ukr/1dWmGx7LXCbExMj9HBADBaMOg7qsTTa8P.jpeg,"ВЛАДИМВЛАДИМЫЧ! 7 BEPHИTE МАЛЬЧИКОВДОМОЙ, ИМ НУЖнО ПОМЕНЯТЬ TPУCИКИ ЧЕГО БY3NТЕ-ТО? ЗНАЕТЕ ЖЕ ЧТО ПРОГЛОТИТЕ...",0.9399694204330444
+16,56,meme_014196,data/raw/ukr/1mVU3YFxOZAO7yGZonE5YJCmLQpYSZYSU.jpeg,"Хлопці, хапайте йОГО B mene € ідея Ядерку A na ТИ ТОЧНО BеHc? MOCKBY Hа3ви CBiй питання 3 Арктикою улюблений виришено диван",0.9389348030090332
+16,56,meme_015861,data/raw/ukr/1xPi2SXXnisE7SH8kvVlzyIjxoYTUgIvp.jpeg,БЛЯХТО ХТОСЬ УМИЕ ПИВОРАЗЛИ В ДИБЕРЦИГРАТЬ? НЕДАВАЙТЕ ХЛІБНИЙ ДАРЛУЧЕ -ЯАТВІЧАЮЯЙОМУ ЩАЇБАЛОНАБ'Ю T (X),0.9381047487258911
+16,56,meme_009283,data/raw/ukr/1HWGrnK2Ez6QqP9x7c-XFnWG0IEEiGWAE.jpeg,"Румуния передасть Украйні Patriot - СВОЮ систему Ради оборони ришення МАРИЯ ЄМЕЦЬ, СТАНИСЛАВ ПОГОРИЛОВ- ЧЕТВЕР, 20 ЧЕРВНЯ 2024,15:07 Все залежить Який нан Ha від того чи е завтрішню Словаччини рpу? Patriot?",0.9338833093643188
+17,51,meme_007624,data/raw/ukr/16VBeBZTrORCf68kxZVt0Sgh3eolRx4ff.jpeg,"СБУ ЗАОЧНО ПОВИДОМИЛА ПРО ПИДОЗРУ РОСИЙСЬКОМУ ГЕНЕРАЛУ, яКИЙ НАКАЗАВ ЗАСТОСОВУВАТИ XIМІЧНУ ЗБРОЮ ПРОТИ CИЛ ОБОРОНИ УКРАЇНИ справу закрито 3B'я3Kу i3 несподиваною смертю підозрюваного",0.951359748840332
+17,51,meme_014934,data/raw/ukr/1rSz0esnaUomefvTHzIOQ7YU2xGww7UiE.jpeg,"-ЛЮБИМАЯ, НУЧТО ТАМ ПРИДУМАЛА КАК МЕНЯ ВЫТАЩИТЬ? ДА, МЫС НАЧАЛИ АКЦИЮ С НАКЛЕЙКАМИ НА МАШИНАХ MHE П#3DA",0.9448089599609375
+17,51,meme_009004,data/raw/ukr/1FfPAEnzeZlvZ0T47Jb34CJHCzLU07ILG.jpeg,"-ВЫ ЧУВСТВУЕТЕ,ЧТО НЕТ. ВЫОККУПАНТ? -КАК ЭТО? ГДЕ ВАСВ -В Курской ПЛЕН ВЗЯЛИ? ОБЛАСТИ. IVNCERE d",0.94411700963974
+17,51,meme_012683,data/raw/ukr/1ctXnnMATz2G0KmhyVDLR9zn8w2oORfy4.jpeg,"-ВЫЧУВСТВУЕТЕ,ЧТО HET. ВЫ ОККУПАНТ? IVNCER MALUM -КАКЭТО?ГДЕВАСВ B Курской ПЛЕН ВЗЯЛИ? ОБЛАСТИ. IVNCERE d РДК: Курск это Украина. ВЫЧУВСТВУЕТЕ,ЧТО aaaaa ВЫОККУПАНТ? VNCER MALUM",0.9421494603157043
+17,51,meme_015627,data/raw/ukr/1vpa0wTGLUgmyksRTYTD85nE7HD3YxPZL.jpeg,"ГЛАВА MBC P КОЛОКОЛЬЦЕВ ПОВИДОМИВ ВСКPbТИ ячейки 0 ПРАВОГО CEKTOPA"" ПО КЛАСИКЕ 5 ПОШЛИ НАPОЖEНМАОН Ярош Дмитро Анатолийович CЕKТОP ПРАВИЙ тел. +38 (068) 897-43-62 E-mail: praviysektor .com",0.9355111122131348
+17,51,meme_014397,data/raw/ukr/1nu64hsDFZ4t-MzEFy9tQEQgt6m8RS_cZ.jpeg,КУРВАМАТЬ!ГОЛОВНОКОМАНДУВАЧ НАКАЗАВ HAM BCIM HE 3АСТОСОВУВАТИ ДОПОЛОНЕНИХ ОPКIBТОPТYPИ! ТАЯКIТОРТУРИ ...Я СПИТАВ ЧИХОЧЕ ХТОСЬ 3 HИX НИТКИ. A ВОНИВСП ПОВСИРАЛИСЯ,0.9354809522628784
+17,51,meme_013080,data/raw/ukr/1fR0OnczNzgCxad1EWfyd7P4HwQqja_pg.jpeg,"АБИ 3НАЛИ, ЩО.. У ВАЛЕРИЯ ФЕДОРОВИЧА ЗАЛУЖНОГО БУВАЄ ЛИШЕ ДВА НАСТРОЙ РИЗАТИ РОСИЯН РI3АТИ PОСИЯH",0.9338568449020386
+17,51,meme_012639,data/raw/ukr/1ccgBAc7xsQl5Ig3DZER23SWxm5sexE-P.jpeg,"A ЧТО случилось? УКРАЇН РОЛЬ БЕ3ПЕКИ PIl' TA упобудови БИКЛИКИ TACC Вокзалы на станциях Суджа, Коренево, Псел временно закрыты для пассажиров. Об этом сообщили ТАСС в пресс-службе Московской железной дороги.",0.9332686066627502
+17,51,meme_007795,data/raw/ukr/17eG95aFBrFfQ9gmAWnimucjKJCXvVS1g.jpeg,"АМЕРИКАНЕЦ РЕБЯТ, ЖИВОЙ АМЕРИКАНЕЦ В МОСКВЕ, ОН В ТЕАТР СХОДИЛ, ОН ЧАЙ ПОПИЛАМЕРИКАНЕЦ ВЫ СЛЫШАЛИ ИНОСТРАНЕЦ ЧУЖЕЗЕМЕЦ В РОССИИ ЗАМОРСКИЙ ГОСТЬ",0.9319154024124146
+17,51,meme_012341,data/raw/ukr/1amziPPwJw5ci-vZ6GGiRA8sr2GdYBVjk.jpeg,"У РФ ліквідовано підполковника омон, причетного до воєнних злочинів' у Київський області РОЗВIДKА O УKРАЇНИ ГЕРОИ ЯКА СУМНА НОВИНА!!!",0.9307848215103149
+18,50,meme_014909,data/raw/ukr/1rJv9Y-7PwpBKYjmGTvaxk7qbY-vBIutc.jpeg,Мы отвели войска от Киева потому что.. © ПОЛУЧИЛИ НИЗДЫ!,0.9505593776702881
+18,50,meme_012484,data/raw/ukr/1bhHa845evzgMCuH8bCgS5ZzN-huGEDqa.jpeg,"ТАНКИДАВАЙ, ТИ.БЛЯДЬ ШНИЦЕЛЬЛИСИЙ БУДЬ ЛАСКА, НЕЇЖМЕНЕ",0.9483587741851807
+18,50,meme_014941,data/raw/ukr/1rVLNw3Mr1Nn74YpA7FZXbKFa51sn5jBg.jpeg,"ЩО, ВБИСА, НЕ ТАКЗМОЗКОМ ДОНАЛЬДА ТРАМПА?",0.9481031894683838
+18,50,meme_011199,data/raw/ukr/1UIcVtJxZzirxgSGPXjFN6gQi3ti72Usv.jpeg,"Вoba, ПОМОГИ, Hac ебут 37 Hac тоже",0.9456617832183838
+18,50,meme_010376,data/raw/ukr/1OjqCfNOWw-yHJhPX9_pKLInJ4GJR_R-i.jpeg,Tрамп писля Г «прекрасної розмови 3 Мелания путиним»,0.9420034289360046
+18,50,meme_010649,data/raw/ukr/1QYTRemalwStoFCVph6a9BEA2UaoeHnCu.jpeg,"Нобеливська Дозвил бошиТь премия р**ню тупо всим, що net",0.9413397312164307
+18,50,meme_012014,data/raw/ukr/1ZYFQiU7jclf7W-rejrC5iHeY_LWAt7Ks.jpeg,Триває вже третя родина переговорів pφ 3 Можна Ще годинка R вже додому пиду? перейдуть ДО половців,0.9377885460853577
+18,50,meme_006854,data/raw/ukr/11RUaVxdNA8Xxtc2DOK0md4Ru7NAfJyIc.jpeg,"Зеленський видреагував на слова Макрона про “братни народи"" блять aло ТИ",0.9347286224365234
+18,50,meme_009815,data/raw/ukr/1L62ESp8VqCK0nrNU7zB8N9UQU0tlgSy9.jpeg,"ОЛЕКСИЙ ФОЛОБУЦЬКИЙ C Я К КОБЗОНУ НА КОНЦЕРТ, ДЕБИЛЫ БЛ.",0.9325920343399048
+18,50,meme_009316,data/raw/ukr/1HfrlECp7EKEz90ptPXO7Szf5NzyVt9VE.jpeg,"Банкетный, ОЛЕКСИЙ ГОЛОБУЦЬКИЙ C вернешься в Москву, передай Путину, что так не делается!",0.9322903156280518
+19,27,meme_014012,data/raw/ukr/1lEnZjL4F2uvx1q2eHg9Zx6415aylzrGN.jpeg,ДЕБАТЫЛVЕ РУСКА ОПОЗИЦИЯ ТОДИ РУСКА ОПОЗИЦИЯ ЗАРАЗ,0.9467077851295471
+19,27,meme_013735,data/raw/ukr/1jWEJudD8x6V2YE1IBlvFtAbPTIJJsabF.jpeg,"КОГДА Я ПРИКАЗАЛ УБРАТЬ «ЭТУ ЛЫСУЮ ЗАЛУПУ», ТО Я НЕ ПРИЛЕПИНА ИМЕЛ В ВИДУ, БЛЯТЬ..",0.9451115131378174
+19,27,meme_015515,data/raw/ukr/1v3wLKobectlsHe18ITPMM73u-lN3RQIJ.jpeg,"ПОЛИТИЧН CuΛA ЦАЛИСТИЧ Ну ти Льоха, вообще красавчик! Столько правди расказал. Скоро будешь?! Жду. До встречи. Жду.",0.944378137588501
+19,27,meme_008856,data/raw/ukr/1Eh0yJjnRzEgsXztrEM1hNWObMt6Y1He8.jpeg,"Koзepir якщо ви усмихаєтесь, це ще не означае, щO вам смишно 6YAAHOB",0.944307804107666
+19,27,meme_008711,data/raw/ukr/1DmiyWhH6Zf6KHinRcMEtMVrITcxw7FQA.jpeg,Вообще не хачю уzжать! HКОЛИ HE ЗДАВАЙСЯ Не уiдеш,0.9409249424934387
+19,27,meme_006746,data/raw/ukr/10nOYamSDFzDEMPEtuJL14OzjXZqhEIxS.jpeg,"Я на месте)в Стамбуле) 19:43 Это ты? 19:44 Да,я)19:44 Я не приду 19:44",0.9383429288864136
+19,27,meme_011449,data/raw/ukr/1VtDaMf6KPFi1QHdY4qKeQRgwOQbXyRU3.jpeg,ШΛЯ ВИБИРАЙТЕ КАТЕГОРИЮ ТАЄМНИЦІ ЛЮДСТВА ХТО В АВТОМОБІЛІ?,0.9353731870651245
+19,27,meme_012450,data/raw/ukr/1bUzkUahgQMCQxgwZWGOmXlNL9fdj7yGc.jpeg,"Стрелков Гиркин PyHOB Был обменян, Остается B Отправился ведет канал тюрьме náCBO из-за рубежа",0.9312385320663452
+19,27,meme_012100,data/raw/ukr/1_BKqWsQIVxbR3QNt0sRMzE8xAPUN3I5y.jpeg,"Я молодая афроамериканка и я буду голосовать за Трампа, т.к. он способен остановить Третью мировую войну. КИБЕРАЛИЗМ",0.9198316335678101
+19,27,meme_014466,data/raw/ukr/1oIU3_UZ6B3mJAap_o2sP0Tk6sguevZa7.jpeg,gumor_satyra Фyмop ·Сатиpa ЗИМА ЗАКИНЧИТЬСЯ ЧЕРЕЗ ДВА-ТРИ ТИЖНИ,0.9179235696792603
+20,41,meme_015209,data/raw/ukr/1tAMej72roTgRjHmdAkeJnVMkXIaQH-7R.jpeg,Z ЧТО Bbl Bce ХОЛОП да холоп! Это СЛОВО ругательное прошу ero KO MHe ne применять! ©Фельдкурат durdam in-ua,0.940253496170044
+20,41,meme_011555,data/raw/ukr/1Wc-TWJl9l5Il3Pid7FYrUrFKy1W_PE-q.jpeg,Z МинедолжнипозволитьнАто ресурсинашизахватить!,0.9385272264480591
+20,41,meme_007290,data/raw/ukr/14DfEdDhgdvGagKypqqVMPpozjFUoFM6k.jpeg,"В ЧУДНИЧАСИ ЖИВЕМО,КУМЕ ТОБТО MOZKAΛIB ПАЛИТИМОЖНА, АТРABYHИT GNI",0.9360716342926025
+20,41,meme_011011,data/raw/ukr/1T5SylXqU9P1ijJUvLNsEiPZOPuu1ER4Y.jpeg,что вобще в мире делается? Стабильности нет... - ©фельдкурат,0.9356139898300171
+20,41,meme_010438,data/raw/ukr/1P3c9S_MRoe-DmrOEhbcW4AnuZtFxIGS7.jpeg,ДРУЖИТЬ ТЕПЕРЬ С АМЕРИКОЙ БУДЕМ МИРОМ ВМЕСТЕ УПРАВЛЯТЬ,0.9353477954864502
+20,41,meme_007442,data/raw/ukr/15H_h0GAu2LYIV6X1tyDP4XOKL50nBIwH.jpeg,Украину создал Ленин!,0.9342849850654602
+20,41,meme_010055,data/raw/ukr/1MewFYxqldu3qjv_njOggF99Fy6ULpP-w.jpeg,"МОЖЕТ ПОРА УЖЕ ОБЪЯВИТЬ? НЕТ, ПОДОЖДЕМ ДО НОВОГО ГОДА! е ©Фельдкурат",0.9330756664276123
+20,41,meme_016000,data/raw/ukr/1yNAKOfqD7K-rC-y5zsEtYyuB3xMvXbdX.jpeg,"ОЛЕКСИЙ рОЛОБУЦЬКИЙ C Куме,а мильйон Так! Але це добре? 140 мильйонив ще краще!",0.9325577616691589
+20,41,meme_016182,data/raw/ukr/1zjGgENWb_mdr3N5gHAJvD9nlruUmnYxX.jpeg,На Скабеевой женюсь…,0.932501494884491
+20,41,meme_006597,data/raw/ukr/1-m8E0Ln-LHgV0PTi-FUHEu0hzqgj617q.jpeg,С КИТАЕМ ДРУЖИТЬ БУДЕМ АФРИКОЙ ВМЕСТЕ МИРОМ УПРАВЛЯТЬ,0.9313170909881592
+21,30,meme_007106,data/raw/ukr/139tE44tG003Til8c5Dodvx2Dt_3CHXu0.jpeg,"іМіГи Три росийські na килька ХВИЛИН вторглися в Естонію Sasha Mor ОHO ведь разное ЭТО HATO, Василий..",0.959022581577301
+21,30,meme_010629,data/raw/ukr/1QPPM1BuIjhG5JYm-s1Vhwch6XQ60czZg.jpeg,"- Скажите, а есть точно такой-же телевизор, но только без Путина? - Нет! - Будем искать!",0.9469826817512512
+21,30,meme_008311,data/raw/ukr/1B7fRbAZLU5mafXDob-uCXGOAmRv0mQXd.jpeg,"Как же хочется на международний Скучно ведь, уровень! Ехскажите пускай хоть Донні, Донни.. какой-то Газманов здОХнЄТ..",0.9466632604598999
+21,30,meme_009636,data/raw/ukr/1JwvKqvrkQROSfMntmLCQr0tshn6EJkyY.jpeg,УKPAИНА ПРОВОДИТ УКРАИНИЗАЦИЮ Не волнуйтесь. УКРАИНЫ! Мы вас вылечим. Алкоголики - это наш профиль!,0.9426369667053223
+21,30,meme_014294,data/raw/ukr/1nERWQLIK5welrGbfO0qj97I9pp8oXlMG.jpeg,-Компромисс по утраченным территориям? OHет! Авпрочем.,0.9356045126914978
+21,30,meme_010366,data/raw/ukr/1OgAAG7J1uyIOOIFU8FxoMYJ6YnvK9xJj.jpeg,"НУ КАК ВЫ ТАМ, ПОТОМКИ? УЖЕ ЛЕТАЕТЕ НА МАРС? С УКРАИНОЙ BOЮEТE? А ПРОТИВ КОГО?",0.934599757194519
+21,30,meme_015611,data/raw/ukr/1vjXOhSZMd5wA_qSTApMRkN75Bs-Jk9aW.jpeg,"27 ЖОВТНЯ ДЕНЬ УКРАЇНСЬКОЇ ННСЕМНОСТИ ТА МОВИ Sasha Mor росийська мова має в Україні особливий статус - ""ЗАЙВА""",0.9343435168266296
+21,30,meme_013017,data/raw/ukr/1f5R6V6GVLrdgxF4NsXD5YU_SKPgjhD74.jpeg,П'ята стаття HATO: na КОГО напали -той більше ne В HАТO!..) Ось тaka #*йня малята - AV. 0,0.9343308806419373
+21,30,meme_014474,data/raw/ukr/1oNAEtXHuVtpB18KyOmHZz9TQV7GJSzWt.jpeg,"ХЕЛЛОУ, ПОТОМКИ! ДОБИЛИ ИМПЕРИЮ ЗЛА? В КАКОЙ ЕЩЕ, БЛЯДЬ, ХОККЕЙ?",0.9338388442993164
+21,30,meme_015724,data/raw/ukr/1wXryNUuJsOn7Q-20msGz2DllRYGCTnlJ.jpeg,"Фоловуюча РАДБЕЗИ !!!! OOH Росия B буде терминове засидання скликати Pocieю дитячий ликарні ПО удару ПО ""Охмадит B Києві???",0.9285600781440735
+22,49,meme_008828,data/raw/ukr/1EWfg1lfxBvfV4dwlnNklDpB1j0qwrxtG.jpeg,КЛЕНИН ужевыспался. ЗаноситеПyтинa,0.9528536200523376
+22,49,meme_016026,data/raw/ukr/1yYEn82Jc4gmZlbzBaKmK9PJo-GdJLQfg.jpeg,Теперь весь Мир знает как расшифровывать РФ - РYCСКИЙ ФАШИЗМ.,0.9467928409576416
+22,49,meme_012827,data/raw/ukr/1dlUtcFCRGYgKshQrL1yak9v1RdueUbzf.jpeg,"оОлексійГолобуцький МАЛЬЧИК, ВОДОЧКИ НАМ ПРИНЕСИ. МЫ К КОБЗОНУ ЛЕТИМ",0.9458597302436829
+22,49,meme_008252,data/raw/ukr/1AhFZZocz2MKVw-isgRe9PFNQf0fkx6Uk.jpeg,"кидай КУРИТИ, БО В УКРАЇНЦЯ HE МОЖЕ БУТИ ЗАЛЕЖНОСТИ ТИЛЬКИ НЕзАлЕжНисТЬ",0.9455879926681519
+22,49,meme_006724,data/raw/ukr/10cRbchFIhetie4Db8vYT5thfMN-deROf.jpeg,Мы же с НАТО воюем! АУкраина причём?,0.9435269832611084
+22,49,meme_013094,data/raw/ukr/1fXmSUa3dWCh258Ln_c169rXr2Q8hgLJp.jpeg,ШО ви там? -нормально вce,0.9421146512031555
+22,49,meme_007094,data/raw/ukr/136E9Gn11UB4PltxGeLvchpmQ_SBoGi7g.jpeg,ЛЕHИH Я уже выспался! Заносите Путина!,0.9384248852729797
+22,49,meme_014564,data/raw/ukr/1p22hw2fov1d53tDPcs3_aB9vQ_bLSXoq.jpeg,Звісно Що *ивий. Ha ОТВЕТСТВЕННОМ заданii.,0.937027096748352
+22,49,meme_009544,data/raw/ukr/1JJQr2kZDRmXFiGq6lEgK5WzTJi132hE2.jpeg,Авдруг -Не дай Бог! OHTaM есть?,0.9359633922576904
+22,49,meme_014113,data/raw/ukr/1lwidx-EFeMMDi0Z7LSS-nNrVLousj3gX.jpeg,"В Турцию na переговоры полетим, вы же хотели? Хотел... Зачем я соврал, я же нехотел,зачем он спросил? Очень подозрительный ТИП.",0.9324862957000732
+23,24,meme_009980,data/raw/ukr/1M87K6IOlAkC8VyIf1c840Ph_x-ul0EO9.jpeg,РОСИЯНИН ДИВИТЬСЯ НА БЕЗПИЛОТНИК В ЯКОМУ Е ДЕСЯТЬ ЛИТРИВ БЕНЗИНУ,0.9441062211990356
+23,24,meme_010502,data/raw/ukr/1PdrpWCUvRPnAnlbqn9LViZxUmmragBRO.jpeg,"Как вы относитесь к войне в Гондоре? Я поддерживаю нашего правителя Саурона. Если он так решил,значит так нужно было.",0.9362927675247192
+23,24,meme_008743,data/raw/ukr/1E1t0KCw2CVitM228eeFPcuyMvyljmTzL.jpeg,"Я не дивлюся новини, бо якщо вони достатньо важливі,я дізнаюся я про них з мемив Sasha Mor",0.9353053569793701
+23,24,meme_013723,data/raw/ukr/1jRcH6SrkS1XamAaZm2I1A5KGEqtszE1s.jpeg,"Виразобличча, коли побачила графіки 1Ha завтра..",0.9293943643569946
+23,24,meme_014956,data/raw/ukr/1rdZjBhSCjTO-XQrYgM2cjtrQByFsOqU1.jpeg,Єслі у нас отопленія HEту прикинь — ЧТО TaM B Гейропед делаєтся! Навeрноe они там совсемуже замьорзли!,0.9286458492279053
+23,24,meme_014218,data/raw/ukr/1mgDsQr56XOBl32Xa5VMg4twHkRIjKsqQ.jpeg,"Коли кажуть, що ця зима буде дуууже важкою. Українці: відстань Король ночи, я на роботу запізнююсь",0.9240972995758057
+23,24,meme_010045,data/raw/ukr/1MZEhCrhauH6pHvFCOoqUb9PXmd47-iJM.jpeg,"Никогда бы не подумал, что буду гнить в тюрьме бок-о-бок с Z-блогером а как насчёт бок-о-бок с оппозиционером?",0.9227112531661987
+23,24,meme_010215,data/raw/ukr/1NZM8ADGnSPIFyxm1trTWe-kUIw7Kh5Fx.jpeg,Кацапи думають як за один день заховати всі НПз i порти: 34+10 (12+12) 17 22 БросокМангуста then if x=,0.9223610758781433
+23,24,meme_013591,data/raw/ukr/1iaPHF4IpNQ7F9UmdNN42KiB6VfgKJTqc.jpeg,"Как вы относитесь к войне в Гондоре? Не все так однозначно, всей правды мы не знаем... polit.reactor.cc",0.9209118485450745
+23,24,meme_015202,data/raw/ukr/1t6xNZCxclSHgF9CAYECpMjG76eeJC2ss.jpeg,"Осгіліат впав,милорде Д5P EPWA ПРИВАТНА MЕMAPHA",0.9204778671264648
+24,25,meme_015255,data/raw/ukr/1tTWsqbLxzLZrsFZI_IfANUGUvdwdF3Rh.jpeg,с росийськомовні ПОВИННі 6yти під владою poci Тоді аHглоMовні територ CWA niд 6yти Британєю мають,0.9565710425376892
+24,25,meme_012919,data/raw/ukr/1eVE_a0xgTASV5EPbidjErmn936zTQorB.jpeg,Жутель Нижегородской области приближающийся БУДИТ дрон: Ж Китель Белгородской области приближающийся БУДИТ дрон:,0.9507443904876709
+24,25,meme_012246,data/raw/ukr/1aAS5jKuFl4lOFx5BtKPZbQ2Wdve5fJ3G.jpeg,"Умеров дивиться на росийського перекладача, поки той перекладае йОГО фразу""козли"" на""казли""",0.9431652426719666
+24,25,meme_007781,data/raw/ukr/17Xq5QyeciQCLk0hbSuUnegobVzXUfPFG.jpeg,R ж просив 3НИЛИТИ пiлота непривертаючи уваги OCTAHHIH,0.940847635269165
+24,25,meme_013531,data/raw/ukr/1i7qoOEgBV9DVo6I7uuFh30LTVpQDPYfp.jpeg,СИТУАЦИЯ НА УКРАИНЕ Украинскиеучителя наурокахбиологии используютскелеты русскихсолдатвкачестве наглядногопособия net,0.9385942220687866
+24,25,meme_011328,data/raw/ukr/1VAmVFuV6HZ8948t2dsymKO9wjEWaSLTS.jpeg,"ЧлениекіпажуМі8,коли після приземленняпочулиукрайнськумову Пiлот Мі8",0.9371263980865479
+24,25,meme_011626,data/raw/ukr/1X1ObInaU5Q55IAUpUZe8IshfcMZ9AraV.jpeg,"Билорусь заявила про високу ймовірність збройної провокації з боку України курщина: aHi HE правацируют, aHi сразу заходят! INC",0.9324299097061157
+24,25,meme_010388,data/raw/ukr/1OpITX5e1utLIDNWelTKxl51fTykEstPO.jpeg,"КОЛИ ВСЕ ОСТОПИЗДИЛО, aЛE згадав, що ти УкРайнець I тРеБа Їбашити: MEMOMET APP",0.9314867258071899
+24,25,meme_015706,data/raw/ukr/1wOVLV9Wz2NY7x_ldZHBWuxgUiFSn5qmK.jpeg,"MOCKBA24 11:48 Политика Путин заявил, что не боится угроз искусственного интеллекта ти зачем угрожал дедушке? INO",0.925990104675293
+24,25,meme_014823,data/raw/ukr/1qpHrgNCRfEIGAFWgYDyHE51XeYufv2ts.jpeg,"КолиСбУ шукає у твоєму телефоні уліки, але3 змyшеHа продиратись кризь 60 мемiв: ТНСЯЧ",0.9245923757553101
+25,21,meme_012345,data/raw/ukr/1anoOsriQ48zlty48gt5ijIF8Bt8Ig6TK.jpeg,PСФСР Tbl ЗАПИСАЛСЯ ДОБРОВОЛЬЦЕМ,0.9407414793968201
+25,21,meme_008021,data/raw/ukr/198qcGrhJwlw4DnDeo_Y2rq_YM4N59UFK.jpeg,ОДИНА-МАТ ЗОBЕТ! QPN Gh BA CEYFO,0.9305719137191772
+25,21,meme_014871,data/raw/ukr/1r6XGyhEFIOGn808F9iz2XPh7chJ9FGbI.jpeg,ИДИ И СДОХНИ,0.9274627566337585
+25,21,meme_013008,data/raw/ukr/1f1v73-TovEDa2mrw52oUOQ44i4TcVuHg.jpeg,V КАРЛСОНА АЙФОН ПРОПАЛ! ТЫ НЕ БРАЛ?,0.9220474362373352
+25,21,meme_010736,data/raw/ukr/1R87oOG6AJ6RhWtoMaSuDPjyIAToQ82mp.jpeg,FAYE NEWS МЫ ТРЕБУЕМ ←,0.9214970469474792
+25,21,meme_008145,data/raw/ukr/1A1yn3mxwZyBxNaOIb8lgx11t-ME6k3dl.jpeg,ПYТИH УБИИЦА,0.9207209348678589
+25,21,meme_015570,data/raw/ukr/1vQ5lEuzkVFyvR7O553bohtd9D_YZBn5U.jpeg,NOXRYG ICKERIYA,0.9122050404548645
+25,21,meme_012336,data/raw/ukr/1akDeIDmje5Yt2qEhPGgb16un5HJlrqMQ.jpeg,ЖОПА ПРЕЗИДЕНТА 30BËT ВОЕННАЯ ПРИСЯГА HEПepBbй,0.9120832681655884
+25,21,meme_012347,data/raw/ukr/1aqtsUhSVkbuaNpdcEyRYDDANYv323pXt.jpeg,CONGRATULATIONS COMRADE YOU HAVE JUST VOLUNTEERED,0.9095684885978699
+25,21,meme_007031,data/raw/ukr/12aN3n0ptOTSQMjP6RQfDADb97KoKC7Vz.png,ХТОСЬ СКАЗАВ РЕЛЬСОВА ВИЙНА? Я ГОТОВА! f.me/military_kvartal,0.9029070734977722
+26,63,meme_011683,data/raw/ukr/1XVr1jo1gA7Mkalx_yT351a1bpBNeiJt6.jpeg,СЛЫШУ ZOV ОSVOБOЖДAТЬ AZOV О,0.9398776292800903
+26,63,meme_008068,data/raw/ukr/19VlTBlup3gncqi0Fo1nldMCaYkr5CNbB.jpeg,THIS IS FINe. VLADIMIR PUTIN RUSSIAN PRESIDENT,0.9388059377670288
+26,63,meme_015780,data/raw/ukr/1wycKk4rL4zWuhh76EpmJxexrT9CAx3vI.jpeg,НЕОЖИДАННО...,0.9365640878677368
+26,63,meme_013092,data/raw/ukr/1fWyGn4jzAL_jgcQPtVeUNNmaHGRmhTZu.jpeg,"МЫНЕ ОБОСРАЛИСЬ, МЫ ГЕРОИЧЕСКИ УВЕЛИЧИЛИ BЕС ШТАНОВ! EPA",0.9354202747344971
+26,63,meme_009129,data/raw/ukr/1GY-_hBVpM2h-vEOI3IZyFZn7DkSDyMdm.jpeg,ПРАВИЛО ОДНОГО РУКОСТИСКАННЯ XX,0.9297090768814087
+26,63,meme_007306,data/raw/ukr/14L_LrhNJ3EZYxw-e0fdCamx2YKvcu3Y3.jpeg,ҐЕНЕРАЛ АРМАҐЕДОН КОЛИ ЗАХОДИТЬ МАРШАЛ АПОКАЛИПСИС,0.9296827912330627
+26,63,meme_014907,data/raw/ukr/1rJ1xMD2uVIx39EAGLSQhDTWnM8anLMdf.jpeg,ТЕЛЕГРАМ КАНАЛ BATHOE BOЛOТО,0.9243282675743103
+26,63,meme_013994,data/raw/ukr/1l7IH1qkkCjp1ItifjSOfCmjLHxYVGoXd.jpeg,ФИ HbIX КАЯ,0.9233973026275635
+26,63,meme_010127,data/raw/ukr/1N3TWvBJVDu8Kf_G9mN2isVs0zXqheuBQ.jpeg,REFLE,0.9232564568519592
+26,63,meme_009881,data/raw/ukr/1LUN-31miiD3-lG_ZcH_nOGP0w5qvw-jw.jpeg,ХохлыыыыыыыыыыЫыыыыыыыЫы ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ,0.9202231168746948
+27,39,meme_014673,data/raw/ukr/1pjQEDvLuIUbYWsvDpOQ8BFzlBBQ_jKF4.jpeg,Я не доживу до перемоги *minutes later* ФАКТИ E3 YK OMG інтерв'ю БУДАНОВ Буданова 37:37 тамиїх,0.9511670470237732
+27,39,meme_014722,data/raw/ukr/1q51-Z-khJnvj-JPDnIrlwAYUEW4pdpKZ.jpeg,"Коли чуєте сигнал повитряной тривоги, згадайте,... BOOM AE .…., хто обміняв наші ракети на ра3 3 наших He обликованих надер.",0.9439191818237305
+27,39,meme_015631,data/raw/ukr/1vt-KUGXEjzcO7ZIc8fAL_cfLFSQwKzYU.png,"СБУ ФYP В нас нема Та і не кажи, така сама ротаций вже 2 мисяці хуйня CCO ДШВ Ha e ac s У вас є ротаци? Пiхота Що це за слово «ротация»?",0.9406912326812744
+27,39,meme_008092,data/raw/ukr/19gFOAo-o6LpIv0oYAB2V8rkSIfIj9LWQ.jpeg,"УКРАЇНСЬКИЙ net НАРОДНИЙ ГУМОР CWA: Білий дім та Пентагон ec: Hi, це найважливіші центри прийняття Брюссель ришень y CBiti Гаражі уБилий Церкві: васнамагалися Пекін: 3НИЛИТИ взагалі TO міжконтинентальною ми найвпливовіші балістичною ракетою?",0.9370811581611633
+27,39,meme_010505,data/raw/ukr/1PfppZPEeRF8lRf_9MLrYjbCAYnrX-fAv.jpeg,3a дней ПЯТЬ до открытия сезона K 6eperу Анапы прибило нефти ПЯТНО час назад Обновлено: 33 минуты назад купатись можна курить ne желательно INO,0.9228830337524414
+27,39,meme_008560,data/raw/ukr/1Cnssh8qkCX5W_PVHdcDydX8IujA7Qw80.jpeg,"МосковскийКомсомолец ...·8ч. MKRU Россиянка три года спала с мумией мужа, четверо детей молчали Россиянка три года спала с мумией мужа,. O17 2211 39 il 12,6K 0 ↑ Кабаева что ли? Q11 t227 1,4K 10,2K 0",0.9224063158035278
+27,39,meme_012234,data/raw/ukr/1a6-4nlLMrXWJ-8Qlkebw6RlPT7IzLbTP.jpeg,"Дівчата з машиною часу XX Я твоя онука Правда? Хлопці з машиноючасу Тримайте, пане президенте, це буде ваш найсмішніший жарт",0.9192192554473877
+27,39,meme_015428,data/raw/ukr/1u_ktZHHsJ1YaV9094qlrAQIK-2kkMIKK.jpeg,"Hy шо тaм, TO вже ні? НИ де 4ь чИ ще Ще ні Ніби так Ну то їбєшимо далі Курва, так .- знали! Їб шИМО ЯK востанне 3CY Sasha Mor",0.9183498620986938
+27,39,meme_010009,data/raw/ukr/1MKu8ZFMhc3Lx1Rh4lsbO_kPSziBg7OLC.jpeg,"Сину, чому у тебе червоні очи? Тато,я пробував курити Та не бреши, ти знову плакав бо читав 28 пунктів мирного 3 CША плану",0.9179636240005493
+27,39,meme_010498,data/raw/ukr/1PbrKEd2Q5yb1rqK7pe5lUMPHPDAL1DQy.jpeg,Воду с макорон не сливай. Яжопупомою ЕЁ ПОТОМ ЕЩЁ ДЕД ДОПЬЁТ! Ситуация с водой в оккупированном Донбассе.,0.9168033599853516
+28,59,meme_006801,data/raw/ukr/114LpXLFpBAepUtal9GdYoSMvPVpxws0r.jpeg,"Bin: Я зараз без трусиків Я: Номер бригади,бату, роти, розмир та килькисть?",0.9526772499084473
+28,59,meme_013258,data/raw/ukr/1gPRaNWOpvP8WxMvI6oq14CaJoXdvIW2L.jpeg,Алежне УХИЛЯНТОМ.. Тиж сам прохав називати тебе влижку брудними словами,0.9514397382736206
+28,59,meme_012218,data/raw/ukr/1a-2oIoxT6ph0GP32sQli6SrwwPpmsCWQ.jpeg,Знову про СВОЇХ net ШЛЮХ думає... Навищо АнджелинаДжолі поперлась B ТОЙ ТЦК? Sasha Mor,0.947064220905304
+28,59,meme_009825,data/raw/ukr/1LASASshbbQ9ZRENqyJ4W0HIsHc9DcMrk.jpeg,Тобі сподобалось? Дуже.… Давай ще раз глянемо видео атаки на аеродром Оленья,0.9470051527023315
+28,59,meme_013046,data/raw/ukr/1fGNwXWCh5bCV12dc5AN1pmAryhd8UEjZ.jpeg,"Мабуть, думае Цікаво, а завтра також прo якусь лярву в*буть по Бельбеку?",0.9445083141326904
+28,59,meme_011361,data/raw/ukr/1VKK57QMPS6oYM4jeAhNPL7-lOg6TEAlu.jpeg,"Я ТЕЖ X0ЧУ нисати родичам 3 POCЙ «ЧТ0 C Ебалом?», anE B MEHE їХ HEMaE",0.9423115253448486
+28,59,meme_008065,data/raw/ukr/19UzvnExMERDgQT2t00n9ZFj2f2fUGJdY.jpeg,Цікаво про шо він думає Єбать у нього з рота ВОНЯЛО,0.9406492710113525
+28,59,meme_008409,data/raw/ukr/1Bnkw2vdtnEpGhXKOvLI4FbN0rmogd6_L.jpeg,"Ти ж хочеш мати бронь,по догляду?!!! **",0.9372959136962891
+28,59,meme_007986,data/raw/ukr/18qlkKB9RLb7J0U35PGDKl1kXQC6gOXr0.jpeg,"Напевно, знову думає 4 про своїх баб ++ + -=",0.9329582452774048
+28,59,meme_009831,data/raw/ukr/1LCASsD-LdMSiOLFBdBB0W7ugV3siayi8.jpeg,Бог: *створює для людей неймовірно гарну планету* Люди: *будують на ній рашку* Бог:,0.9312680959701538
+29,27,meme_014399,data/raw/ukr/1nuTs4NHlSj2YAQmQDbmMrg6OBW3n342m.jpeg,Мы еще всерьез не отступали!!!,0.9644403457641602
+29,27,meme_012130,data/raw/ukr/1_Oy0gtH55EuF6ffH33BQxAqQSU4AmPzz.jpeg,Я хотел взять Kiev за три дня но я обосралсяя жертва оборта я хуйЛо,0.9583611488342285
+29,27,meme_011035,data/raw/ukr/1TERvrU3cL_HiOGxggM5VbhofAdlcEc8A.jpeg,Вы тоже догадались ЧТО Я Bpy всегда и везде?!,0.9552344679832458
+29,27,meme_015278,data/raw/ukr/1t_ssHELqgUqn6SDQgXKsvpmsnvUihq5I.jpeg,вциом: большинство россиян с нетерпением ждет новой встречи Путина и Берлускони,0.9509706497192383
+29,27,meme_007014,data/raw/ukr/12Wo99vPy0PdLp7pAoKTb9IQCWP8dSZTl.jpeg,Я Обосрался,0.9506686925888062
+29,27,meme_013153,data/raw/ukr/1fnKEqnzZAtpIzydsdYKsUeAC99UqxfCA.jpeg,СИДИМ ДОМ Путин оттягивает свой конец,0.9499953389167786
+29,27,meme_013238,data/raw/ukr/1gKTBzUaXwse7UIp5uIvu7azUoFCTQzSw.webp,Хочется движухи,0.9360383152961731
+29,27,meme_009756,data/raw/ukr/1Kkp8u4RSqxDYFk0Z0nIRUTqtP4ibhY5u.jpeg,"«Все в порядке», — все 12 Путиных вышли в эфир развеять нашумевшие слухи",0.9348850846290588
+29,27,meme_006809,data/raw/ukr/118igkBt48Fz4nJ-rIFgb5ZZFpKSDj9Ri.jpeg,"Меня Mama ne отпускает И *УB0Т болит, бы Tak TO R тебе дал неВды",0.9347290992736816
+29,27,meme_006591,data/raw/ukr/1-h3oc7tTnoXGs4XbNniG8X39CeOrUXYx.jpeg,"У меня работники кладбищ спрашивают. BoT CBO закончится, что мы делать будем?",0.9345798492431641
+30,64,meme_011724,data/raw/ukr/1XpBz5oIGa8ylOVZYKRpCi28WgO8vEHdS.jpeg,Всигда рад старацця! Благодарю за службу!,0.954321026802063
+30,64,meme_009460,data/raw/ukr/1IlxlKVnUbFW6AJ4IlB8FlVfIvNwxOXU3.jpeg,BCEPOCCИЙCKAA ЕДИНА ЕАИНАЯ POCCИA ЦЕНТРАЛЬНЫЙ ИС Кидаем ядерку Ha Льгов на Львов?,0.9501815438270569
+30,64,meme_006909,data/raw/ukr/11qnVr5is00HkMrRC-8Qnk1l2rkI_dqmV.jpeg,Ванюша! Дедушка идёт за тобой! © Kirill Kudryavtsev/AFP,0.949133574962616
+30,64,meme_008871,data/raw/ukr/1EnNLlKL2o2HfnypLilWunUf4ELv_smqj.jpeg,"ОЛЕКСЙ голобуцький В Москву на чём прилетел? На ""Орешнике 6ль!..",0.948477566242218
+30,64,meme_010370,data/raw/ukr/1OhG_wCqAzijDd2-Banp7Rj_uxqQnvzvl.jpeg,Потомки! Як ви там? Мы тут вместе с Россией воюем против Украины Европы и НАТО!,0.9465854167938232
+30,64,meme_014367,data/raw/ukr/1ngHPSmPlpAF8P2b4gFdcr99wBTbfDKgW.jpeg,Я так пересрав Чому уBN поїхали ne Що чемоданчики B Станбул? закинчились!,0.9455546140670776
+30,64,meme_009843,data/raw/ukr/1LEsOXDCv8oU5pkCdRS5gup7o5TvItnt9.jpeg,Мы только начали Хватитлизать путинскую жопу Это неуважение! MHOW,0.9438285827636719
+30,64,meme_015624,data/raw/ukr/1vo_nV1Wfs5R3o7JvJfLDreN627Cqq6bM.jpeg,"Жопагетович, чего молчишь? Это что... гойда? Она самая! TASS",0.9427185654640198
+30,64,meme_015487,data/raw/ukr/1usxtwoiQocFqR-JWZBs6rM2bQYS7JciT.jpeg,A BaM сeйчас покажу откуда na AypoBa готовилось нападение!,0.9418144226074219
+30,64,meme_013406,data/raw/ukr/1hNI7wRtN8Av16Ns4o2zlX3AOvd_StTBO.jpeg,"Скоро рікяк я завершив війну в Україні Скоро четвертий рік , як я взяв Київ за три дні",0.9387667179107666
+31,69,meme_009416,data/raw/ukr/1IRM-krj8blDU0fKodw5Ebms1mwgttzAe.png,YOU HANG UP NO YOU HANG UP OMG JFC!!,0.9416909217834473
+31,69,meme_013089,data/raw/ukr/1fVW9mp8-rgS9REMv_2ftI-2I56oKJlNb.jpeg,GAS HALO ZELENSKYY NEITHER DOES I DONT GET IT TRANSNISTRIA,0.9315475821495056
+31,69,meme_013662,data/raw/ukr/1j35TC-6h_cguxHq1ck5ICq4ITYzKMNZ8.jpeg,"SEE! EVERYBODY WANTS TO HAVE SEX WITH ME. THAT'S NOT WHAT ""FUCK PUTIN"" MEANS.",0.9297794103622437
+31,69,meme_010313,data/raw/ukr/1OKP5_Rb0P8sFFyHHbusrNqpdIRLFobEH.png,EMPLOVEE OF MONTH,0.9275335073471069
+31,69,meme_006832,data/raw/ukr/11Imj90JDWDv_u2YDjVqKv3C9vPJ3Ftah.jpeg,I'M GONNA GIVE YOU A ONE P POTATO TO FUCK OFF,0.9234875440597534
+31,69,meme_008512,data/raw/ukr/1CQ1vBSLdYI7u27_o0l2xyPZMGozDkVEn.jpeg,WHICH WAY DID THEY GO? HOW MANY WERE THERE? I MUST FIND THEM FOR I AM THEIR LEADER!!,0.9205171465873718
+31,69,meme_014873,data/raw/ukr/1r6geMOBI2aUSu3e9bTrtyz-gYoZKCgge.jpeg,VLAD.IDO NOT CARE WHAT ANYONE SAYS YOUR ASS TASTES GREAT AND IS LESS FILLING,0.9193817377090454
+31,69,meme_014362,data/raw/ukr/1nex76hMkNjuNcRoaYYAvSRkH3i7cAqo3.jpeg,LEADER OPPRESSOR,0.919326663017273
+31,69,meme_015219,data/raw/ukr/1tD_u52RSjVHziRSQ-v0RD8u_SewgpgY4.jpeg,HELP!I'M WINNING!,0.9168859720230103
+31,69,meme_013356,data/raw/ukr/1h4HvZB7b-QtsVAslp654sAlbH98C-S0C.jpeg,ONLY NO DREAMS MORE NOW TEARS,0.9164152145385742
+32,24,meme_009892,data/raw/ukr/1L_jnzJhzCk_51bQ_2cRcAYJySaBYSYNy.png,"Ладагранта Простите ошибочка, вашсын XNB",0.9435501098632812
+32,24,meme_011686,data/raw/ukr/1XXahq_MlKrkZyyk8m1XQZ-O_uoEHAnHh.jpeg,Я лише разок гляну шо там. клац Sasha Mor CYCПIЛIbHE Порядок. КУРСbК,0.9395110607147217
+32,24,meme_015846,data/raw/ukr/1xKcjKNN2UHzTwZ6hr8p4R_LGH-ajSG9D.jpeg,Бypяты OKAY шойгу Башкиры ВЫБИРАЕТ Тувинцы КОГО ПОСЛАТЬ NOT HA ВОЙНУ Russkie OKAY,0.9390069842338562
+32,24,meme_014767,data/raw/ukr/1qPvNOiTNZPh-NBdUrqBd3sLQYP5ShAFu.jpeg,ЗА ПАПУ ЗA MAMУ Заскорейшую смертьхуйла,0.9385671615600586
+32,24,meme_012009,data/raw/ukr/1ZVcAcOzgJrKgzigc3EkJtuu9C_oyAX2a.jpeg,"Поляк, коли над його територією литають росийські ракети Поляк, коли на його територію заїжджає украйнське 3epHo",0.9304267168045044
+32,24,meme_010743,data/raw/ukr/1RCkQ1ZYYe6ZS4SgS-yv7ooQBhgsjeY6G.png,ПОЛЕТЕЛИ KO MHE ЯБОЮСЬ HA КРЫШУ HECCb! У МЕНЯ TAM ПВО CТOИТ,0.9293062090873718
+32,24,meme_012682,data/raw/ukr/1csRX0vQwgSqwPkj1wJHi3Pu0-ITQyqg3.jpeg,"Дивитьсяна Fighterbomber ,402 Зараз вин зновуцескаже Вечного полета,братья",0.9255249500274658
+32,24,meme_009315,data/raw/ukr/1HfrMf7DpuMOLBnzxd0MdOvhuR6mHgvBf.jpeg,Путин: *Проводит лекцию по истории* Понасенков: * H ©,0.9239451885223389
+32,24,meme_010019,data/raw/ukr/1MOi-NOb-lKjs1Y0DAAPn6p2ZY6n9pUuZ.jpeg,omgggg hii!!! D ДТЕК свитло повертається,0.9235780239105225
+32,24,meme_011377,data/raw/ukr/1VSZE6HBWyYCLi5do50p2XRz6WI0amcZA.jpeg,"Включил мультик, решил отвлечься от реальности.Атут воТ эТо....",0.9215770959854126
+33,40,meme_013763,data/raw/ukr/1jeywCJt3_QBUjx-Gmrf6bvkEoGyoHGM1.jpeg,"Нудно Давай пограємо Sasha Mor Минусуємо В ""Линію хробачу т техніку! А у що? Дронив"" Скид!",0.948945164680481
+33,40,meme_012314,data/raw/ukr/1af-uD_LqWVvvhvB7GMfl0AoStxSI8Bpl.jpeg,"R ПРИНЁС BAM ПОВЕСТОЧКУ ДЛЯ ВАWЕГО МАЛЬЧИКА ПОВЕСТОЧКУ, ХУЕСТОЧКУ",0.9363206028938293
+33,40,meme_014190,data/raw/ukr/1mQk1ZITgJBi_2o23XILXUFBYKh1fu5Zf.jpeg,"ПЕТРИКУ, ЛЯГАЙ СПАТИ СКОРИШЕ, ПОКИ ТРАМП НЕПРОКИНУВСЯ! ЯКОГО ДДЬКА ТИ РУДИЙ?!",0.934360146522522
+33,40,meme_010937,data/raw/ukr/1S_A62-NsGWksq8J9SqaCSfAg5D_Sb3hm.jpeg,КОЛИ В ПОЛЬЩУ ВТОРГЛИСЯ РОСИЙСЬКИ ДРОНИ HATO HATO ОЛЕКСИЙ ФОЛОБУЦЬКИЙ C,0.9342663288116455
+33,40,meme_009717,data/raw/ukr/1KVfTeAsPbRxMQlq5o0LMIuHPMIPh2tYn.jpeg,За ! Шоб ви виздихали!!!,0.9340305328369141
+33,40,meme_008507,data/raw/ukr/1CP5LIfqoLyaZ2I76KwewsBGElW9iT9Kg.jpeg,"Sasha Mor Коли розумієш, що гроза.. але, все одно ППО ЗСУ! дякуєш",0.930523157119751
+33,40,meme_013201,data/raw/ukr/1g4RJ8FTLUJxO9XqwWVRM62lxIQqaguyy.jpeg,"ATAKA ДРОНИВ, РАКЕТ, ВИБУХИ КАШТАH УПАВНАДАХ",0.9300695657730103
+33,40,meme_006799,data/raw/ukr/113bVpkSAsyjErVVBcHl73Km9ItOHeuN3.jpeg,УКРАЇНЦІ 4BK BAГНEP АPMИA POCIЇ,0.9276814460754395
+33,40,meme_013134,data/raw/ukr/1fimsGFZGEWz0S5peFIvwfQmLSrRolHOW.jpeg,"Sasha Mor Старисть... Ранише ноги крутило ""на погоду"", а зараз ""на Шахедив""",0.927448034286499
+33,40,meme_013110,data/raw/ukr/1fagRZixi6wUBGqb25Tm96dGCLSPFRLMG.jpeg,"АЛІСО, ТАМ ЯКАСЬ ПОМИРАЛЬНА ЯМА МЕНІ ПІДХОДИТЫ!",0.9272281527519226
+34,56,meme_007066,data/raw/ukr/12r7Ye04Ga6Q4qDgnd0oHUH5DStk5zSFD.jpeg,CALL PUTIN KILLPUTIN,0.9377473592758179
+34,56,meme_008184,data/raw/ukr/1AGtbuWA7x5kBWbkid1wMUncGqZPPqyG_.jpeg,IWAS KIDNAPPED BY ALIENS 'WAS KIDNAPPED BY UKRAINIAN DRONES WITH CLAWS,0.9279963970184326
+34,56,meme_009543,data/raw/ukr/1JJE3UAZR9cTMUtp-BxjnJ0qh_2zwJEmG.jpeg,"Politics Orban Offered to Be 'Mouse' Helping Russian 'Lion' in Putin Cali PUTIN NO NEED, YOU'RE ORBAN ALREADY MY RAT I'LL BE YOUR MOUSE, MY LORD",0.9269757270812988
+34,56,meme_006959,data/raw/ukr/12Bi7yGRMX47KzP21RXKhTXV7YU9Tx4OQ.webp,THE BEACONSARE LIT UKRAINE CALLS FOR AID! THE WEST SENDS ITS THOUGHTS AND PRAYERS,0.9237452149391174
+34,56,meme_013064,data/raw/ukr/1fN-pXPEAXZhWyFPJkico0kEvlaNKhuCl.jpeg,"DON'T SHOOT, 'M TACO PROVE IT PUTIN GETS TWO MORE WEEKS, POOOOOK POK POK POK",0.9225990772247314
+34,56,meme_011083,data/raw/ukr/1TVtavYVnDrQm8Nuvf_l7D4xp9tANQNws.jpeg,MY NEED TOWORK NEED TOWORK KURSK UPDATES,0.922307014465332
+34,56,meme_009887,data/raw/ukr/1LY3MqUdOsc83yeiZQjYQ3FIdLo96Qp-A.jpeg,PANALIGHT YOU NEED UKRAINE TO SHOW MORE GRATITUDE,0.9148769974708557
+34,56,meme_009973,data/raw/ukr/1M59GtbVDuyRMmN3m1Lgo7jIuF03iFLXs.jpeg,"A HURRICANE HIT, GIVE US SURE BACK THE AID WE SENT AMERICA MAKE AGAI GREAT WHAT AM I SUPPOSED TO DO WITH A M777 HOWITZER?! AMERICA MAKE AGAD GREAT",0.9141495227813721
+34,56,meme_014175,data/raw/ukr/1mKyIdyiHs8YSvV5aJfgMxVWFEev1t8CW.webp,STOP OK,0.9128273725509644
+34,56,meme_009295,data/raw/ukr/1HZvBYr4UXn-3unGofdXz29pZKDOX79ZD.jpeg,PUTIN VIKTOR ORBAN,0.911739706993103
+35,43,meme_013782,data/raw/ukr/1jnW-k0UY2kvTj0aeekZLBuYO46rDY9dO.jpeg,RUSSIAN ARMY IN UKRAINE PUTIN'S COMMON ORDERS SENSE,0.9431518316268921
+35,43,meme_007586,data/raw/ukr/16F3cDeADwTSCPMTeW6yecxdIkiEMWjKp.jpeg,UKRAINE WESTERN WEAPONS UKRAINIAN WEAPONS,0.9349547624588013
+35,43,meme_015015,data/raw/ukr/1rseodyZXH03x1bMmhDFScP_7wtRr-hfD.jpeg,MAY 9 PARADE PUTIN RUSSIAN TROOPS IN UKRAINE RUSSIAN FLAGSHIP MOSKVA,0.9236326813697815
+35,43,meme_007856,data/raw/ukr/18-227bTSYZGhXQzXQsbeyyX1vjaUO-Qn.jpeg,UMF Russian propaganda and disinformation UMF Memes,0.9226181507110596
+35,43,meme_014608,data/raw/ukr/1pLliYsqo50rkwHASGCbIO-We6kpLkKLu.jpeg,RUSSIA RUSSIAN SHITTY PROPAGANDA ME,0.9222919940948486
+35,43,meme_010520,data/raw/ukr/1PmsVV5z-KEOlJtjQhsA5xT1m06AX8fzr.png,Putin: *prepares to invade Ukraine* Internet influencers: War bad. Putin:,0.9222031235694885
+35,43,meme_008132,data/raw/ukr/19zCTBroNkRSbgd9D4FK7ugzNRpSNyyYN.jpeg,RUSSIA Any agreement with Russia RUSSIA RUSSIA,0.9220094084739685
+35,43,meme_012586,data/raw/ukr/1cKA37JAOJa7vGM1WYnUX0giQ94hpbKuQ.jpeg,Russian media when the Russian army is losing :,0.9128292202949524
+35,43,meme_011502,data/raw/ukr/1WBV5Lks8y6PkKavQdpJuIGNYL4VIjfek.jpeg,RUSSIA Russia says... LIES.,0.9087312817573547
+35,43,meme_012929,data/raw/ukr/1eYR_C1L3DcCk2on0Qv4zQavMYFVt_gD1.jpeg,REPUBLICAN PARTY USmilitaryaid Not yet! REPUBLICAN PARTY,0.9077568054199219
+36,29,meme_011833,data/raw/ukr/1YQDA3K560WaieNfLfQPlZG3NOejDa3Y3.jpeg,"Russia Nooooo, Russia just We want wants to take wants to defend itself to take over Ukraine against aggressive NATO over Ukraine and destroy the and neo-Nazi Ukrainians. and destroy Ukrainian nation. They don't want to take over the Ukrainian Russians treat Ukraine. Ukrainians aren't in nation. We treat Ukrainians as danger. Russia has never Ukrainians as inferior people attacked anyone first inferior people",0.9268292188644409
+36,29,meme_014392,data/raw/ukr/1nrWNFXjBsur6da-1RWJm_U7nSDtZx-Uf.jpeg,"Stop sending weapons to Ukraine. Russia only knows how to fight with unarmed people. As you can see, they succeeded in Chechnya, Georgia and Syria. Trust us, we don't support Russia, we support peace. RUSSIASSUPPORTERS memesforces",0.9208124876022339
+36,29,meme_013018,data/raw/ukr/1f6dK_-uIo9_NsodvWOgXMPHpRGYJ8Xua.jpeg,VLZ6000-00 UKRAINE'S FUTURE WITH A DEMOCRATIC EUROPE RUSSIA'S FUTURE WITHOUT A DEMOCRATIC EUROPE,0.9168322086334229
+36,29,meme_011048,data/raw/ukr/1TJRWEpBytwRqiHE-97r960TR9f3S-1WI.jpeg,"Russia threatens Ukraine to drag Transnistria into the war RUSSIAN EXPECTATION REAL U UKRAINIAN OF UKRAINIAN REACTION REACTION Please don't do this, How much I'm so scared. longer to wait?",0.9138981699943542
+36,29,meme_013315,data/raw/ukr/1gnJaoYb5aLNspJb7InrcvDEsSnfhv4Kn.jpeg,"Combining Ukrainians, Russians and Belarusians into one is group offensive to Ukrainians. This is what Russian has been doing g for propaganda trying nation of centuries to create one Ukrainians, Russians and Belarusians. Ukrainians fighting not to are — be part of this group. 5",0.9110469818115234
+36,29,meme_006718,data/raw/ukr/10a9MrhVAM7b8JbYYgxsNZpDFhvlfLPVy.jpeg,"The main goal of Russia's war is not part of Ukrainian territory. The main goal of Russia's war is the genocide of the Ukrainian nation throughout Ukraine. And until the Russians destroy all Ukrainians, they won't stop. They don't need part of Ukrainián territory. UMF",0.9094269275665283
+36,29,meme_013062,data/raw/ukr/1fLpv31uy2wAfuDUyjg7uZoQyJkxeqMZY.jpeg,"You are a Russian ""peacemaker"" in Transnistria EXPECTATION We will join forces with the rest of the Russian soldiers from the Crimea and take Odesa in a day REALITY We need a fucking order",0.9008694291114807
+36,29,meme_015293,data/raw/ukr/1tjE9GY6LM0CJ6hbgjJQSCrwEXB6yiXwk.jpeg,Arrange fake negotiations by Help Ukraine sacrificing Ukraihian defeat and stop sovereignty after which Russian aggression Russia willstrengthen once and for all and start a more bloody war л WESTERN LEADERS,0.8972482085227966
+36,29,meme_013515,data/raw/ukr/1i1Zb_aK_XxxycIP0p6L8G-5g5TvT6Dv2.jpeg,I have many nukes and not afraid to use them! TAKE ME SERIOUSLY! TAKE HIM SERIOUSLY OR IT'S WW3!!!!!,0.8968074321746826
+36,29,meme_014060,data/raw/ukr/1lab6gUqAb3ZpMMemV5TyxEZEji17cgY0.jpeg,You're using democracy as cover for your imperialism! *not trying to take over any country and destroy any nation* They're so anti-imperialist. *trying to take over Ukraine and destroy the Ukrainian nation*,0.8869187831878662
