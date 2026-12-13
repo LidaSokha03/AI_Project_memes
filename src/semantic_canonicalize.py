@@ -13,7 +13,11 @@ canonical form:
      agglomerative clustering (cosine, average linkage, a strict distance threshold).
      Proper names and common nouns are clustered separately, so "медведь" (a bear)
      is never merged with "Медведєв" (Medvedev). A form counts as a proper name when most of
-     its occurrences start with a capital letter;
+     its occurrences start with a capital letter, or when it is one of the recognized public
+     figures (prompt v3 passes their names in lower case, and the model copies them).
+     Forms about different sides of the war are never merged either: a group is split by
+     whether its forms mention Ukraine, Russia or neither, so "українські військові"
+     (Ukrainian soldiers) stays apart from "російські військові" (Russian soldiers);
   4. the most frequent form of a group becomes its canonical name.
 
 Targets that only describe who is in the picture ("чоловік в костюмі" = a man in a
@@ -50,6 +54,7 @@ from sklearn.cluster import AgglomerativeClustering
 PROJECT_ROOT = Path.cwd()
 OUTPUT_PATH = PROJECT_ROOT / "data" / "processed" / "05_viewpoints_canonical.csv"
 ALIASES_PATH = PROJECT_ROOT / "data" / "processed" / "target_aliases.csv"
+FIGURES_PATH = PROJECT_ROOT / "data" / "reference" / "public_figures.csv"
 
 MODEL_NAME = "intfloat/multilingual-e5-base"
 # Cosine distance below which two forms are merged. e5 similarities are high for any
@@ -88,10 +93,27 @@ def normalize(text):
     return " ".join(text.split())
 
 
+def load_figure_names():
+    if not FIGURES_PATH.exists():
+        return set()
+    return {normalize(name) for name in pd.read_csv(FIGURES_PATH)["name_uk"]}
+
+
 def proper_flags(originals, normalized):
-    """A normalized form is a proper name if most of its occurrences start with a capital."""
+    """A normalized form is a proper name if most of its occurrences start with a capital,
+    or if it is the name of a recognized public figure."""
     starts_upper = originals.astype(str).str.strip().str[:1].str.isupper()
-    return starts_upper.groupby(normalized).mean() > 0.5
+    flags = starts_upper.groupby(normalized).mean() > 0.5
+    figures = load_figure_names()
+    return flags | flags.index.isin(figures)
+
+
+def war_side(form):
+    """Which side of the war a form mentions: Ukraine, Russia, both or neither."""
+    tokens = form.split()
+    ukraine = any(t.startswith("україн") for t in tokens)
+    russia = any(t.startswith(("рос", "русск", "рашис")) for t in tokens)
+    return ukraine, russia
 
 
 def is_name_token(token):
@@ -133,9 +155,13 @@ def cluster_forms(forms, counts, model, threshold):
                                      metric="cosine", linkage="average").fit_predict(embeddings)
     canonical = {}
     for label in np.unique(labels):
-        members = [f for f, l in zip(forms, labels) if l == label]
-        head = max(members, key=lambda f: (counts[f], -len(f)))
-        canonical.update({f: head for f in members})
+        cluster = [f for f, l in zip(forms, labels) if l == label]
+        # Average linkage can chain "російські військові" -> "військові" -> "українські
+        # військові" (Russian -> soldiers -> Ukrainian soldiers); never merge across sides.
+        for side in {war_side(f) for f in cluster}:
+            members = [f for f in cluster if war_side(f) == side]
+            head = max(members, key=lambda f: (counts[f], -len(f)))
+            canonical.update({f: head for f in members})
     return canonical
 
 

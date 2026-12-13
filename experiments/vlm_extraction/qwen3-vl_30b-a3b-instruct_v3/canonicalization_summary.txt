@@ -1,0 +1,39 @@
+Viewpoints: 2648, memes: 2384
+Thresholds (cosine distance): target 0.08, aspect 0.05
+Targets: 1062 raw -> 1018 normalized -> 755 canonical
+Top-10 / top-50 canonical targets cover 43% / 65% of viewpoints (raw: 36% / 56%)
+Canonical targets used by a single viewpoint: 572
+Generic targets (who is in the picture, not what the meme is about): 7% of viewpoints; memes with only generic targets: 165
+Aspects: 2398 raw -> 2062 canonical
+
+Top 30 specific canonical targets (viewpoints, number of merged forms):
+   376  путін  (4 forms)
+   297  російський військовий  (22 forms)
+    94  трамп  (4 forms)
+    89  зеленський  (4 forms)
+    58  україна  (1 forms)
+    55  росія  (4 forms)
+    46  українські військові  (12 forms)
+    45  українці  (7 forms)
+    36  російська пропаганда  (6 forms)
+    36  російська влада  (5 forms)
+    33  лукашенко  (2 forms)
+    31  пригожин  (7 forms)
+    28  росіяни  (13 forms)
+    26  буданов  (6 forms)
+    26  медведєв  (4 forms)
+    20  байден  (3 forms)
+    20  військові  (8 forms)
+    20  сша  (1 forms)
+    20  шойгу  (2 forms)
+    19  сі цзіньпін  (5 forms)
+    17  російські чиновники  (3 forms)
+    16  шольц  (4 forms)
+    16  російський військовий корабель  (11 forms)
+    14  залужний  (4 forms)
+    13  маск  (4 forms)
+    13  нато  (2 forms)
+    12  російський лідер  (4 forms)
+    12  лавров  (5 forms)
+    12  орбан  (3 forms)
+    12  гіркін  (2 forms)

@@ -1,0 +1,42 @@
+Model / prompt: qwen3-vl:30b-a3b-instruct / v3
+Memes: 2390, valid: 2384 (99.7%), failed: 6
+Failure reasons: request failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300) (6)
+Time per meme: median 6.4 s, mean 7.5 s (the first meme of each session includes model loading)
+Viewpoints per meme: mean 1.11; 1: 2204, 2: 111, 3: 57, 4: 9, 5: 3
+Memes with no viewpoints: 0
+Sentiment (share of viewpoints): negative 88%, neutral 8%, positive 4%
+Viewpoints: 2648, unique targets: 1037 (39% of viewpoints), top-10 targets cover 36%
+Top 30 targets:
+   359  путін
+   123  російський військовий
+   117  російські військові
+    74  зеленський
+    73  трамп
+    58  україна
+    53  росія
+    40  українці
+    33  лукашенко
+    30  російська пропаганда
+    28  українські військові
+    27  російська влада
+    25  пригожин
+    22  російська армія
+    21  дональд трамп
+    21  медведєв
+    20  сша
+    20  шойгу
+    18  чоловік
+    17  володимир путін
+    17  байден
+    17  буданов
+    15  росіяни
+    13  володимир зеленський
+    12  нато
+    11  російська агресія
+    11  шольц
+    10  сі цзіньпін
+    10  чоловік у костюмі
+    10  військові
+By dataset:
+  ukr: 2384 memes, 2648 viewpoints; sentiment negative 88%, neutral 8%, positive 4%
+    top targets: путін (359), російський військовий (123), російські військові (117), зеленський (74), трамп (73), україна (58), росія (53), українці (40), лукашенко (33), російська пропаганда (30)
