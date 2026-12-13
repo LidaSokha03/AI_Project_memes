@@ -17,6 +17,11 @@ Two steps, because the second needs a GPU:
   2. run (GPU, Kaggle notebook 05_narratives_kaggle.ipynb): send each job to the VLM via
      Ollama; results are appended after every cluster, so a stopped run resumes.
 
+Baseline without a model (CPU): the "narrative" of a cluster is the VLM key message of its
+most typical meme (the first representative, closest to the centroid). It is written in the
+same format as the VLM results, so the human evaluation treats both the same; it shows
+what the claims -> narratives generation adds over picking one meme's summary.
+
 Clusters are read from outputs/<approach>/:
   - MemeTT runs (viewpoint_assignments.csv exists): a cluster = a leaf; its members are the
     memes with a viewpoint in it, and the label (target / aspect / sentiment) and the most
@@ -30,6 +35,8 @@ Usage (from the project root):
     python src/generate_narratives.py prepare --approach image_only_ukr --sample 12
     # GPU step (normally in the Kaggle notebook)
     python src/generate_narratives.py run --jobs data/narratives/jobs_memett_ukr_v3.jsonl --model qwen3-vl:30b-a3b-instruct
+    # baseline: the key message of the most typical meme (CPU, seconds)
+    python src/generate_narratives.py baseline --jobs data/narratives/jobs_memett_ukr_v3.jsonl
 """
 
 from pathlib import Path
@@ -52,6 +59,8 @@ METADATA_PATH = PROJECT_ROOT / "data" / "processed" / "03_metadata_ocr.csv"
 FACES_PATH = PROJECT_ROOT / "data" / "processed" / "06_faces.csv"
 KEY_MESSAGE_IDS = PROJECT_ROOT / "outputs" / "comparison" / "key_message_ids.csv"
 KEY_MESSAGE_EMBEDDINGS = PROJECT_ROOT / "outputs" / "comparison" / "key_message_embeddings.npy"
+SEMANTIC_PATH = PROJECT_ROOT / "data" / "processed" / "04_semantic_v3_ukr.jsonl"   # key messages for the baseline
+BASELINE_NAME = "keymessage"
 OUTPUTS = PROJECT_ROOT / "outputs"
 JOBS_DIR = PROJECT_ROOT / "data" / "narratives"         # packed into the Kaggle bundle
 RESULTS_DIR = PROJECT_ROOT / "outputs" / "narratives"
@@ -70,28 +79,34 @@ RANDOM_STATE = 42
 # the prompt are Ukrainian too; everything else in the prompt is English.
 OUTPUT_LANGUAGE = "Ukrainian"
 TYPES = {"action", "attribute"}
+# Version of the narrative prompt, part of the result file name, so a new prompt never resumes
+# from the results of the old one. p1: first run; p2: no cause without an explainer, claims about
+# actors instead of pictures, surnames only, supporting memes listed one by one.
+PROMPT_VERSION = "p2"
 
 PROMPT = """You are analysing a cluster of internet memes from Ukrainian Telegram channels. The memes were grouped together because they seem to share a narrative. You see <<N>> representative memes of the cluster (images in this order), with their OCR text and the public figures recognized on them by a face-recognition model.
 
 <<MEMES>>
 <<LABEL>>
 Task, in two steps:
-1. Claims: write 1-3 claims. A claim is a concrete statement that the memes make: who or what is involved, what happens to them or what is said about them, whom it affects, in what context. A claim must be supported by at least two of the memes.
+1. Claims: write 1-3 claims. A claim is a concrete statement that the memes make about the real world (politics, the war, society): who or what is involved, what they do or what they are like, whom it affects, in what context. A claim must be supported by at least two of the memes. Fewer strong claims are better than three weak ones: write one claim if only one is supported.
 2. Narratives: turn every claim into one narrative of one of two types:
    - "action": Actor -> Action -> Target Actor -> Explainer. Use it when the claim describes what an actor does to another actor or entity. Example: actor "росія", action "руйнує", target actor "україна", explainer "атаками на енергетичну інфраструктуру"; narrative "Росія руйнує Україну атаками на енергетичну інфраструктуру."
    - "attribute": Actor -> Attribute -> Explainer. Use it when the claim gives the actor a characteristic, quality or condition. Example: actor "росія", attribute "занепадаюча держава", explainer "через тиск санкцій на економіку"; narrative "Росія є занепадаючою державою, бо санкції послаблюють її економіку."
-   The explainer may give the cause, the means, the purpose or the consequence, but only if the memes show it; otherwise leave it empty.
+   The explainer may give the cause, the means, the purpose or the consequence, but only if the memes show it; otherwise leave it empty. It must add new information, not repeat the action or attribute.
 
 Rules:
 - Keep the meaning of the memes. Do not add intentions, causes or blame that the memes do not show. If the memes are ambiguous, keep the narrative general rather than invent details.
-- Use the names of recognized public figures. Do not identify other people by their faces.
-- Write all values in <<LANGUAGE>>; "type" and "support" stay in English.
+- The narrative sentence contains a cause ("бо", "тому що", "через", "оскільки") only when the explainer is filled. With an empty explainer it is just actor + action + target actor, or actor + attribute. Example: "Росія руйнує Україну." / "Путін є слабким лідером."
+- Narratives are about the actors, not about the pictures. Do not describe what a meme shows or how someone looks ("зображений", "виглядає", "на мемі", "у костюмі"). If the memes mock someone's appearance, write what the mockery says about that person (for example that he is old and weak), or write fewer claims.
+- Use the names of recognized public figures, the surname only (Путін, not Володимир Путін). Do not identify other people by their faces.
+- Write all values in <<LANGUAGE>>; "type" stays in English.
 - The examples above only show the format. Do not reuse them unless the memes are really about that.
 
 Return ONLY one JSON object:
 {"shared_content": "one sentence: what these memes have in common",
  "claims": [{"claim": "...", "type": "action" or "attribute", "actor": "...", "action": "... (type action only, else empty)", "target_actor": "... (type action only, else empty)", "attribute": "... (type attribute only, else empty)", "explainer": "... or empty", "narrative": "the full narrative sentence"}],
- "support": "all", "most" or "some" (how many of the shown memes support the first narrative)}
+ "supporting_memes": [the numbers of the memes (1 to <<N>>) that support the first narrative; check every meme]}
 """
 
 
@@ -126,6 +141,10 @@ def load_clusters(approach):
 
 
 def key_message_space():
+    if not KEY_MESSAGE_EMBEDDINGS.exists():
+        # .npy files are not in git: on a fresh clone, build the space as compare_approaches.py does.
+        from compare_approaches import load_key_message_space
+        load_key_message_space()
     ids = pd.read_csv(KEY_MESSAGE_IDS)["meme_id"]
     embeddings = np.load(KEY_MESSAGE_EMBEDDINGS)
     return dict(zip(ids, range(len(ids)))), embeddings
@@ -209,7 +228,7 @@ def encode_image(path, max_side):
     return base64.b64encode(buffer.getvalue()).decode()
 
 
-def parse(text):
+def parse(text, n_memes):
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
     try:
         data = json.loads(text)
@@ -236,9 +255,12 @@ def parse(text):
         if missing:
             return None, f"claim is missing {missing}"
         claims.append(item)
-    support = str(data.get("support", "")).strip().lower()
+    # support: how many of the shown memes back the first narrative ("all", "most", "some").
+    numbers = data.get("supporting_memes")
+    numbers = {n for n in numbers if isinstance(n, int) and 1 <= n <= n_memes} if isinstance(numbers, list) else set()
+    support = ("all" if len(numbers) == n_memes else "most" if len(numbers) > n_memes / 2 else "some") if numbers else ""
     return {"shared_content": str(data.get("shared_content") or "").strip(), "claims": claims,
-            "support": support if support in {"all", "most", "some"} else ""}, None
+            "supporting_memes": sorted(numbers), "support": support}, None
 
 
 def run_job(job, model, max_side, timeout):
@@ -265,7 +287,7 @@ def run_job(job, model, max_side, timeout):
             record["error"] = f"request failed: {error}"
             break
         record["raw_response"] = raw
-        parsed, error = parse(raw)
+        parsed, error = parse(raw, len(job["memes"]))
         if error is None:
             record.update(ok=True, parsed=parsed, error=None)
             break
@@ -274,9 +296,10 @@ def run_job(job, model, max_side, timeout):
     return record
 
 
-def results_path(jobs_path, model):
+def results_path(jobs_path, model, version=PROMPT_VERSION):
     stem = Path(jobs_path).stem.removeprefix("jobs_")
-    return RESULTS_DIR / f"{stem}_{re.sub(r'[^A-Za-z0-9._-]+', '_', model)}.jsonl"
+    suffix = f"_{version}" if version else ""
+    return RESULTS_DIR / f"{stem}_{re.sub(r'[^A-Za-z0-9._-]+', '_', model)}{suffix}.jsonl"
 
 
 def run(args):
@@ -309,6 +332,39 @@ def run(args):
           + (f", median {seconds.median():.0f} s per cluster" if len(seconds) else ""))
 
 
+# ---------- baseline ----------
+
+def baseline(args):
+    """The key message of the most typical meme of every cluster, in the format of the VLM results."""
+    messages = {}
+    for line in open(args.semantic, encoding="utf-8"):
+        record = json.loads(line)
+        if record["ok"] and record["parsed"].get("key_message"):
+            messages[record["meme_id"]] = record["parsed"]["key_message"].strip()
+    jobs = [json.loads(line) for line in open(args.jobs, encoding="utf-8") if line.strip()]
+    path = results_path(args.jobs, BASELINE_NAME, version="")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    ok = 0
+    with path.open("w", encoding="utf-8") as file:
+        for job in jobs:
+            # Representatives are ordered by closeness to the centroid; the first one with a key message wins.
+            meme_id = next((m["meme_id"] for m in job["memes"] if m["meme_id"] in messages), None)
+            record = {"approach": job["approach"], "cluster_id": job["cluster_id"], "model": BASELINE_NAME,
+                      "ok": meme_id is not None, "memes": [m["meme_id"] for m in job["memes"]],
+                      "attempts": 0, "seconds": 0, "parsed": None,
+                      "error": None if meme_id else "no key message for the representative memes",
+                      "raw_response": None, "source_meme": meme_id}
+            if meme_id:
+                text = messages[meme_id]
+                # Not one of the two formulas: the type and its parts stay empty.
+                claim = {"claim": text, "type": "", "actor": "", "action": "", "target_actor": "",
+                         "attribute": "", "explainer": "", "narrative": text}
+                record["parsed"] = {"shared_content": text, "claims": [claim], "support": ""}
+                ok += 1
+            file.write(json.dumps(record, ensure_ascii=False) + "\n")
+    print(f"Baseline: {ok}/{len(jobs)} clusters with a key message -> {path}")
+
+
 def main():
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="step", required=True)
@@ -323,8 +379,11 @@ def main():
     r.add_argument("--max-side", type=int, default=MAX_IMAGE_SIDE)
     r.add_argument("--timeout", type=int, default=REQUEST_TIMEOUT)
     r.add_argument("--limit", type=int, default=0, help="stop after this many new clusters (a quick trial)")
+    b = sub.add_parser("baseline", help="narrative = key message of the most typical meme (CPU, no model)")
+    b.add_argument("--jobs", required=True)
+    b.add_argument("--semantic", default=SEMANTIC_PATH, help="VLM extraction .jsonl with the key messages")
     args = parser.parse_args()
-    prepare(args) if args.step == "prepare" else run(args)
+    {"prepare": prepare, "run": run, "baseline": baseline}[args.step](args)
 
 
 if __name__ == "__main__":
