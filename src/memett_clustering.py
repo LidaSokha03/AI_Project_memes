@@ -254,6 +254,8 @@ def main():
     parser.add_argument("--viewpoints", type=Path, default=VIEWPOINTS_PATH,
                         help="viewpoints table, e.g. data/processed/07_viewpoints_faces.csv (with face names)")
     parser.add_argument("--tag", default="", help="suffix of the output folder, e.g. faces -> outputs/memett_ukr_faces")
+    parser.add_argument("--ids", type=Path,
+                        help="csv with a meme_id column: cluster only these memes (e.g. the 300-meme sample)")
     parser.add_argument("--output-dir", type=Path, help="output folder (default: outputs/memett_<dataset>_<tag>)")
     parser.add_argument("--keep-generic", action="store_true",
                         help="ablation (task 8): keep generic targets (\"чоловік\", a man) as topics")
@@ -266,6 +268,8 @@ def main():
     metadata = pd.read_csv(METADATA_PATH)
     if args.dataset != "all":
         metadata = metadata[metadata["dataset"] == args.dataset].reset_index(drop=True)
+    if args.ids:
+        metadata = metadata[metadata["meme_id"].isin(pd.read_csv(args.ids)["meme_id"])].reset_index(drop=True)
     datasets = dict(zip(metadata["meme_id"], metadata["dataset"]))
     all_viewpoints = pd.read_csv(args.viewpoints)
     all_viewpoints = all_viewpoints[all_viewpoints["meme_id"].isin(datasets)]

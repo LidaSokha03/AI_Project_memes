@@ -122,7 +122,30 @@ def run_variant(name):
 
 
 def figure_names():
-    return [normalize(n) for n in pd.read_csv(FIGURES_PATH)["name_uk"]]
+    """Canonical names of the public figures: the Ukrainian surname, and the English surname
+    for runs with English output (the MemeTT baseline, task 9)."""
+    figures = pd.read_csv(FIGURES_PATH)
+    english = [normalize(n).split()[-1] for n in figures["name_en"]]
+    return list(dict.fromkeys([normalize(n) for n in figures["name_uk"]] + english))
+
+
+# English counterparts of the Ukrainian checks, for runs with English output (task 9).
+ENGLISH_GENERIC_HEADS = {"man", "men", "woman", "women", "person", "people", "guy", "girl", "boy",
+                         "child", "children", "kid", "character", "characters", "figure", "individual"}
+
+
+def side(target):
+    """Which side of the war a raw target mentions, in Ukrainian or English (see war_side)."""
+    form = normalize(target)
+    ukraine, russia = war_side(form)
+    tokens = form.split()
+    return (ukraine or any(t.startswith("ukrain") for t in tokens),
+            russia or any(t.startswith("russia") for t in tokens))
+
+
+def generic_topic(topic):
+    tokens = [t for t in topic.split() if t not in {"a", "an", "the"}]
+    return is_generic(topic) or (bool(tokens) and tokens[0] in ENGLISH_GENERIC_HEADS)
 
 
 def checks(folder, figures):
@@ -134,14 +157,14 @@ def checks(folder, figures):
 
     viewpoints = pd.read_csv(folder / "viewpoint_assignments.csv")
     viewpoints = viewpoints[viewpoints["cluster_id"].isin(narrative["cluster_id"])]
-    sides = viewpoints["target"].map(lambda t: war_side(normalize(t)))
+    sides = viewpoints["target"].map(side)
     ukraine = sides.map(lambda side: side == (True, False))
     russia = sides.map(lambda side: side == (False, True))
     sides = pd.DataFrame({"cluster_id": viewpoints["cluster_id"], "ukraine": ukraine, "russia": russia})
     per_cluster = sides.groupby("cluster_id")[["ukraine", "russia"]].any()
     mixed = int((per_cluster["ukraine"] & per_cluster["russia"]).sum())
 
-    generic = int(narrative["topic"].astype(str).map(is_generic).sum())
+    generic = int(narrative["topic"].astype(str).map(generic_topic).sum())
     named = narrative["topic"].astype(str).isin(figures)
     return {
         "n_topics": len(topics),

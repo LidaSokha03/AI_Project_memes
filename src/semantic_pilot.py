@@ -20,6 +20,9 @@ Usage (from the project root):
     # full Ukrainian run split over two Kaggle accounts (--n 0 = all memes)
     python src/semantic_pilot.py --model qwen3-vl:30b-a3b-instruct --prompt v3 --dataset ukr --n 0 --shard 1/2
     python src/semantic_pilot.py --model qwen3-vl:30b-a3b-instruct --prompt v3 --dataset ukr --n 0 --shard 2/2
+    # unadapted MemeTT baseline (task 9) on the 300-meme sample
+    python src/semantic_pilot.py --model qwen3-vl:30b-a3b-instruct --prompt memett \
+        --ids data/splits/memett_original_sample300_ids.csv
 """
 
 from pathlib import Path
@@ -172,7 +175,30 @@ Example 2:
 {"description": "Кіт у костюмі сидить за столом перед тарілкою пирога й дивиться в камеру з гордим виглядом.", "key_message": "Домашня випічка приносить радість і гордість.", "viewpoints": [{"target": "домашня випічка", "aspect": "результат власноруч приготованої страви", "opinion": "варта гордості більше, ніж куплена", "sentiment": "positive"}]}
 """
 
-PROMPTS = {"v1": PROMPT_V1, "v2": PROMPT_V2, "v3": PROMPT_V3}
+# Prompt "memett": the unadapted baseline (task 9), a reconstruction of the original MemeTT
+# extraction step (Peh, Hee et al., "Large Scale Narrative Analysis of Multimodal Memes", ICWSM).
+# The paper's exact prompt was not available to us, so this follows its description:
+# zero-shot multimodal aspect-based sentiment analysis that extracts
+# (target, aspect, opinion, sentiment) quadruples from the meme. What makes it "unadapted":
+# English instructions and English output, the image only (no OCR text), no recognized faces,
+# no Ukrainian context, no rules against generic targets or vague opinions, an empty list allowed.
+# No description or key message is asked for: MemeTT clusters only the quadruples.
+PROMPT_MEMETT = """You are given an internet meme. Perform aspect-based sentiment analysis on it.
+
+Extract every (target, aspect, opinion, sentiment) quadruple that the meme expresses:
+- "target": the entity the meme is about (a person, group, organization, product, event or concept).
+- "aspect": the attribute or facet of the target that the meme comments on.
+- "opinion": the opinion expressed about that aspect.
+- "sentiment": the polarity of the opinion, exactly one of "positive", "neutral", "negative".
+
+Return ONLY one JSON object of the form:
+{"viewpoints": [{"target": "...", "aspect": "...", "opinion": "...", "sentiment": "..."}]}
+Write all values in English. If the meme expresses no opinion, return {"viewpoints": []}.
+"""
+
+PROMPTS = {"v1": PROMPT_V1, "v2": PROMPT_V2, "v3": PROMPT_V3, "memett": PROMPT_MEMETT}
+# Prompts that ask only for the quadruples (no description or key message).
+QUADRUPLES_ONLY = {"memett"}
 PROMPT_TEMPLATE = PROMPT_V1  # kept so older commands that import this name still work
 
 
@@ -258,14 +284,17 @@ def parse_json(text):
     return None
 
 
-def validate(data):
+def validate(data, prompt_version="v2"):
     """Return (normalized_data, error). error is None when the structure is valid."""
     if not isinstance(data, dict):
         return None, "answer is not a JSON object"
 
-    for key in ("description", "key_message"):
-        if not isinstance(data.get(key), str) or not data[key].strip():
-            return None, f"missing or empty '{key}'"
+    if prompt_version in QUADRUPLES_ONLY:
+        data = {"description": "", "key_message": "", **data}
+    else:
+        for key in ("description", "key_message"):
+            if not isinstance(data.get(key), str) or not data[key].strip():
+                return None, f"missing or empty '{key}'"
 
     viewpoints = data.get("viewpoints")
     if not isinstance(viewpoints, list):
@@ -288,8 +317,8 @@ def validate(data):
         cleaned.append(item)
 
     return {
-        "description": data["description"].strip(),
-        "key_message": data["key_message"].strip(),
+        "description": str(data["description"]).strip(),
+        "key_message": str(data["key_message"]).strip(),
         "viewpoints": cleaned,
     }, None
 
@@ -323,7 +352,7 @@ def extract_one(model, row, max_side, timeout, prompt_version, figures=""):
             break
 
         record["raw_response"] = raw
-        parsed, error = validate(parse_json(raw))
+        parsed, error = validate(parse_json(raw), prompt_version)
         if error is None:
             record.update(ok=True, parsed=parsed, error=None)
             break

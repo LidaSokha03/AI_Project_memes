@@ -69,3 +69,4 @@ data/reference/gallery/
 # Ablation intermediates (rebuilt by src/ablation.py)
 outputs/ablation/_canonical/
 outputs/ablation/*/viewpoint_assignments.csv
+outputs/memett_original_sample300/_canonical/
