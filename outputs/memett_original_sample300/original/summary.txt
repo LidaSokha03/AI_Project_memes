@@ -1,0 +1,21 @@
+Memes: 300; with a specific (non-generic) viewpoint: 284
+Settings: {'min_target_memes': 5, 'attach_sim': 0.93, 'aspect_threshold': 0.15, 'tail_threshold': 0.0, 'min_leaf_memes': 3, 'dataset': 'ukr', 'viewpoints': PosixPath('outputs/memett_original_sample300/_canonical/05_viewpoints_raw.csv'), 'tag': '', 'ids': PosixPath('data/splits/memett_original_sample300_ids.csv'), 'output_dir': PosixPath('outputs/memett_original_sample300/original'), 'keep_generic': True}
+Topics (level 1): 11, covering 40% of specific viewpoints
+Leaves: 22 = 11 target narratives + 0 mixed-target + 11 residual
+Memes in a narrative cluster: 11%; in any cluster (incl. residual): 36%
+Memes in more than one cluster: 12
+Leaf size (memes): median 4, max 16
+Silhouette (cosine, viewpoint space, outliers excluded): -0.07449942827224731
+
+Largest narrative clusters (memes, ukr/rus):
+     4  (4/0)  nato / military actions / negative
+     4  (4/0)  zelenskyy / survival / mixed
+     4  (4/0)  russia / military strategy / negative
+     3  (3/0)  ukraine / diplomatic relations with Poland / negative
+     3  (3/0)  ukrainian people / resilience / positive
+     3  (3/0)  russia / invasion / negative
+     3  (3/0)  putin / appearance / negative
+     3  (3/0)  putin / military leadership / negative
+     3  (3/0)  ukrainian soldiers / military service / negative
+     3  (3/0)  putin / facial expression / mixed
+     3  (3/0)  putin / visit to Mariupol / negative

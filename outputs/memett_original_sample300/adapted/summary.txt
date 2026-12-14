@@ -1,0 +1,31 @@
+Memes: 300; with a specific (non-generic) viewpoint: 284
+Settings: {'min_target_memes': 5, 'attach_sim': 0.93, 'aspect_threshold': 0.15, 'tail_threshold': 0.0, 'min_leaf_memes': 3, 'dataset': 'ukr', 'viewpoints': PosixPath('data/processed/07_viewpoints_faces_v3.csv'), 'tag': '', 'ids': PosixPath('data/splits/memett_original_sample300_ids.csv'), 'output_dir': PosixPath('outputs/memett_original_sample300/adapted'), 'keep_generic': False}
+Topics (level 1): 8, covering 48% of specific viewpoints
+Leaves: 29 = 21 target narratives + 0 mixed-target + 8 residual
+Memes in a narrative cluster: 29%; in any cluster (incl. residual): 48%
+Memes in more than one cluster: 9
+Leaf size (memes): median 4, max 17
+Silhouette (cosine, viewpoint space, outliers excluded): -0.04850176349282265
+
+Largest narrative clusters (memes, ukr/rus):
+     9  (9/0)  російський військовий / реакція на знищення України / negative
+     8  (8/0)  російський військовий / військові дії та політика / negative
+     8  (8/0)  путін / відповідь на запит про використання ядерної зброї / negative
+     7  (7/0)  російський військовий / втрати в бою / negative
+     6  (6/0)  трамп / взаємодія з Путіним / negative
+     6  (6/0)  путін / дії та їх наслідки / negative
+     4  (4/0)  українські військові / військова ситуація / negative
+     4  (4/0)  російський військовий / спостереження за результатами війни через лупу / negative
+     4  (4/0)  росія / вважання своїми ворогами / negative
+     4  (4/0)  україна / готовність до наступу / negative
+     3  (3/0)  путін / взаємодія з Трампом / negative
+     3  (3/0)  російський військовий / затягування переговорів / mixed
+     3  (3/0)  українські військові / очікування на переговори / mixed
+     3  (3/0)  путін / вигляд на зображенні / negative
+     3  (3/0)  російський військовий / реакція на заклики вивести війська з КНДР / negative
+     3  (3/0)  зеленський / його роль у світі / mixed
+     3  (3/0)  російський військовий / використання дронів у війні / negative
+     3  (3/0)  путін / ситуація, коли він сидить на старій жінці / negative
+     3  (3/0)  трамп / заява про можливість закінчення війни за один день / negative
+     3  (3/0)  україна / реакція на війну / mixed
+     3  (3/0)  путін / реакція на війну / negative

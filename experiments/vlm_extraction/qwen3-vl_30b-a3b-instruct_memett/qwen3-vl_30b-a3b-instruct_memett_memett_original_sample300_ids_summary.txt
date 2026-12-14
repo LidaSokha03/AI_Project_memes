@@ -1,0 +1,38 @@
+Model / prompt: qwen3-vl:30b-a3b-instruct / memett
+Memes: 300, valid: 300 (100.0%), failed: 0
+Time per meme: median 2.6 s, mean 3.4 s (the first meme of each session includes model loading)
+Viewpoints per meme: mean 1.21; 0: 16, 1: 240, 2: 24, 3: 10, 4: 7, 5: 2, 7: 1
+Memes with no viewpoints: 16
+Sentiment (share of viewpoints): negative 56%, positive 22%, neutral 22%
+Viewpoints: 363, unique targets: 194 (53% of viewpoints), top-10 targets cover 35%
+Top 30 targets:
+    32  putin
+    17  ukraine
+    17  vladimir putin
+    16  russia
+     9  donald trump
+     9  trump
+     8  ukrainian soldiers
+     7  ukrainian people
+     6  ukrainians
+     6  ukrainian military
+     5  zelenskyy
+     5  nato
+     5  russian people
+     4  cat
+     4  russian military
+     4  man
+     3  dog
+     3  a man
+     3  viktor orban
+     3  woman
+     3  volodymyr zelenskyy
+     3  a person
+     3  95 quartal concert
+     2  angela merkel
+     2  chernobyl
+     2  ukrainian drones
+     2  joe biden
+     2  sergey shoigu
+     2  person
+     2  koli kida

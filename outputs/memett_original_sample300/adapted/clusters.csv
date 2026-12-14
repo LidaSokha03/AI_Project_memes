@@ -1,0 +1,301 @@
+meme_id,dataset,image_path,cluster_id,cluster_label,topic,is_residual,n_clusters_of_meme
+meme_016131,ukr,data/raw/ukr/1zH2OlFuONUmE6s-og50ehQ4_zO_mcUg1.jpeg,-1,,,False,0
+meme_013794,ukr,data/raw/ukr/1jsGu8Ufhkh4oB8dgRNlgzSKxRI5KGj9m.jpeg,-1,,,False,0
+meme_007208,ukr,data/raw/ukr/13kM_zcx9XzaFJWkunBER4GefVVVLjI0C.jpeg,15,зеленський / його роль у світі / mixed,зеленський,False,1
+meme_015334,ukr,data/raw/ukr/1u3OfTRNoTjvLIj6qgOlzvF64wAFtgwIY.jpeg,26,українці / other,українці,True,1
+meme_013673,ukr,data/raw/ukr/1j71Abjj8NNZyHHz5JfglMYoojOxxQHYY.jpeg,16,російський військовий / використання дронів у війні / negative,російський військовий,False,1
+meme_009337,ukr,data/raw/ukr/1HrnnlCARvZpS08Ra6Z4Ks67kaVWWx_Yd.jpeg,27,україна / other,україна,True,1
+meme_007927,ukr,data/raw/ukr/18RG6i6RV4vcC_dK1U2zRwRz0Lj5wSv76.jpeg,-1,,,False,0
+meme_014800,ukr,data/raw/ukr/1qg_gEBRBnZI-QE39RafaBeBrSRm4cVoI.jpeg,1,російський військовий / військові дії та політика / negative,російський військовий,False,2
+meme_013854,ukr,data/raw/ukr/1kCgvs6CFng9SiQJKwmLQ_cGqYH4lO8NC.jpeg,-1,,,False,0
+meme_015313,ukr,data/raw/ukr/1tvPsK3SkXqFTmlcQSLFxQi3p_gGctkGf.jpeg,-1,,,False,0
+meme_010399,ukr,data/raw/ukr/1Os7_mrRpz5Zc-Znm8rYXSabN_EJvHeeO.jpeg,11,російський військовий / затягування переговорів / mixed,російський військовий,False,1
+meme_007284,ukr,data/raw/ukr/14B8oTNowJMWwM9Svpk-2fqJHh75Zo1oT.jpeg,-1,,,False,0
+meme_014519,ukr,data/raw/ukr/1og_U285hlTtcHAHSWUwgMMb8qcSoPa0N.jpeg,-1,,,False,0
+meme_015238,ukr,data/raw/ukr/1tMOMVmuvLFbtJ2q6J_ws-ak3eaVUlWbA.jpeg,-1,,,False,0
+meme_010079,ukr,data/raw/ukr/1Mp5rhhILDOwdXhKv_bmgSEAEmfuvcXGZ.jpeg,-1,,,False,0
+meme_015895,ukr,data/raw/ukr/1xf7lGTnYFCTxLBpDrNvBjzO7icrt6VcO.jpeg,-1,,,False,0
+meme_014652,ukr,data/raw/ukr/1pcfEXkWPeTnQld_2ip5Xx6VEZfviyuz0.jpeg,-1,,,False,0
+meme_009125,ukr,data/raw/ukr/1GV5NbCgbW9LzEq0qBI7l3minJzeOOtAI.jpeg,27,україна / other,україна,True,1
+meme_013881,ukr,data/raw/ukr/1kOKdvH2aQrFZBXKOzLDxHrAWy58ax1QB.jpeg,-1,,,False,0
+meme_008049,ukr,data/raw/ukr/19P2Yc81k8AKvHatu8HVM-nKxCtE-Yibz.jpeg,-1,,,False,0
+meme_012005,ukr,data/raw/ukr/1ZVFa1nJmLXRrnjY2QBOG9fmglb9qhOKo.jpeg,-1,,,False,0
+meme_009849,ukr,data/raw/ukr/1LHOZd1gLUcek2bjIQkLdXmgrXgEzDAQs.jpeg,11,російський військовий / затягування переговорів / mixed,російський військовий,False,2
+meme_010591,ukr,data/raw/ukr/1QDHl8ThMyTCaalQUExffOM0vAsQJgeWz.jpeg,-1,,,False,0
+meme_011617,ukr,data/raw/ukr/1WyRiGBIxc32Fj0VftkrFyvbWBfpDBKNg.jpeg,0,російський військовий / реакція на знищення України / negative,російський військовий,False,1
+meme_011784,ukr,data/raw/ukr/1Y8t7uCuGcqsM3IkTNf8PJlvGHY62fbJr.jpeg,24,українські військові / other,українські військові,True,1
+meme_014524,ukr,data/raw/ukr/1ojM1I3K_jMra02jIEctz_Kc7r-JJt3RU.jpeg,-1,,,False,0
+meme_009218,ukr,data/raw/ukr/1H67wUpDqcMN4luyipxBD_RyCDzFFrlN1.jpeg,6,українські військові / військова ситуація / negative,українські військові,False,1
+meme_015317,ukr,data/raw/ukr/1txSFB1BLNUO5tJQis7WrXKO-0SWClXdb.jpeg,23,зеленський / other,зеленський,True,1
+meme_009361,ukr,data/raw/ukr/1I7IXUMd57OFRox7PSeLA-CiZwhcTACZx.jpeg,-1,,,False,0
+meme_012814,ukr,data/raw/ukr/1dh_J7IeZb1ptJP2B8QvJ3cPIZmbZ7lkr.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_009629,ukr,data/raw/ukr/1JtTljs_OKlUkVHR9uadmySrZ2VjdJJAS.jpeg,-1,,,False,0
+meme_010724,ukr,data/raw/ukr/1R3BbAN-fwUU-e-3ge7pt_kEjbsvX4nxF.jpeg,0,російський військовий / реакція на знищення України / negative,російський військовий,False,2
+meme_006974,ukr,data/raw/ukr/12Ka9iC45scuUHIAWXa8Z_UGuW5idLj3r.jpeg,23,зеленський / other,зеленський,True,1
+meme_008485,ukr,data/raw/ukr/1CEBiMSSwhzwfU-VsW4pSxPeKTAoOqzi5.jpeg,-1,,,False,0
+meme_008460,ukr,data/raw/ukr/1C6ZRrglm2C0UxxluklvOcH8qCb69xnLg.jpeg,-1,,,False,0
+meme_008311,ukr,data/raw/ukr/1B7fRbAZLU5mafXDob-uCXGOAmRv0mQXd.jpeg,-1,,,False,0
+meme_012055,ukr,data/raw/ukr/1Zq37GG_kZ3zhmkGZnpT_detc-tVZH_Aq.jpeg,1,російський військовий / військові дії та політика / negative,російський військовий,False,1
+meme_008360,ukr,data/raw/ukr/1BRs0xS2V5eGc3V0h8bi6UBwiJ_Feo5Sh.jpeg,2,путін / відповідь на запит про використання ядерної зброї / negative,путін,False,1
+meme_016102,ukr,data/raw/ukr/1z3krpOVGXA4M_bLYU4Ks7SWOh5CC8kor.png,3,російський військовий / втрати в бою / negative,російський військовий,False,1
+meme_007991,ukr,data/raw/ukr/18sqFZMwucBFMaIh_K6VJF-N0QuQtA-dg.jpeg,28,трамп / other,трамп,True,1
+meme_008441,ukr,data/raw/ukr/1C-314LsoOddljI5GBk6ecrcGr7Ha5Yin.jpeg,-1,,,False,0
+meme_013146,ukr,data/raw/ukr/1flkg6Q6Hb-6qCu47hgErreT9MQlL0iZ7.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_014466,ukr,data/raw/ukr/1oIU3_UZ6B3mJAap_o2sP0Tk6sguevZa7.jpeg,-1,,,False,0
+meme_015087,ukr,data/raw/ukr/1sHhbdRtam4FA2V3pE1FNox9IL0LXWLcp.jpeg,-1,,,False,0
+meme_009072,ukr,data/raw/ukr/1G6D7KacySnK5g7h4fl308npOXPc9c6LY.jpeg,10,путін / взаємодія з Трампом / negative,путін,False,1
+meme_008621,ukr,data/raw/ukr/1D9UGKMRGNk8CEOi9MLFh8gL0qP05pqGU.png,3,російський військовий / втрати в бою / negative,російський військовий,False,1
+meme_013220,ukr,data/raw/ukr/1gCEa7v5J5v15yIvg3Fxfx6ihyu2QEH_h.jpeg,-1,,,False,0
+meme_008065,ukr,data/raw/ukr/19UzvnExMERDgQT2t00n9ZFj2f2fUGJdY.jpeg,23,зеленський / other,зеленський,True,1
+meme_008501,ukr,data/raw/ukr/1CNKuPtuzeg3X3dRJC-edsM7-KbDdtbb7.jpeg,-1,,,False,0
+meme_010127,ukr,data/raw/ukr/1N3TWvBJVDu8Kf_G9mN2isVs0zXqheuBQ.jpeg,21,путін / other,путін,True,1
+meme_014608,ukr,data/raw/ukr/1pLliYsqo50rkwHASGCbIO-We6kpLkKLu.jpeg,-1,,,False,0
+meme_011057,ukr,data/raw/ukr/1TMZpXANLkvSfaccjV9bfyhfkCP59KKw4.jpeg,21,путін / other,путін,True,1
+meme_011527,ukr,data/raw/ukr/1WPt1je2CBZ-pyIw-H5TbkUVCWiOYr2bx.jpeg,-1,,,False,0
+meme_008283,ukr,data/raw/ukr/1AxiNCSe4clb0IyshW3qi5zhRQfpdkQLZ.jpeg,6,українські військові / військова ситуація / negative,українські військові,False,1
+meme_006622,ukr,data/raw/ukr/1-x5N10rooVdkWWYNlPi53i2LnI8o2nkt.jpeg,8,росія / вважання своїми ворогами / negative,росія,False,1
+meme_009391,ukr,data/raw/ukr/1IIz6U-EloednHzX4ajrLV6510ae-0tLf.jpeg,-1,,,False,0
+meme_012502,ukr,data/raw/ukr/1bmqwoyAILLKaJfKAyiEcn7fegq3lYyPe.jpeg,-1,,,False,0
+meme_009647,ukr,data/raw/ukr/1K2mlJaDy92ITdvKBoEEn60HA_CVTMwKF.jpeg,-1,,,False,0
+meme_011420,ukr,data/raw/ukr/1VjblTuvV4ddNT1pySxfRpnuJbHz330Ih.jpeg,-1,,,False,0
+meme_007174,ukr,data/raw/ukr/13_zddrPvtDa3QCG5sC1a4YV1tsTBkpzS.jpeg,4,трамп / взаємодія з Путіним / negative,трамп,False,2
+meme_013735,ukr,data/raw/ukr/1jWEJudD8x6V2YE1IBlvFtAbPTIJJsabF.jpeg,-1,,,False,0
+meme_008427,ukr,data/raw/ukr/1BuWlbbpqnVILz8wdXIKRQC-rc4DuqfcR.jpeg,9,україна / готовність до наступу / negative,україна,False,1
+meme_007039,ukr,data/raw/ukr/12divoplaMOsQ4FhyK0FoRHWOfvAGBEgf.jpeg,-1,,,False,0
+meme_007092,ukr,data/raw/ukr/1356UuVH3oca_2-TxUkSWYi9SvXRkCvYW.jpeg,-1,,,False,0
+meme_007820,ukr,data/raw/ukr/17lK5eDvJjAcEp9yFZt_SKSzVfmIbmzEp.jpeg,28,трамп / other,трамп,True,1
+meme_016073,ukr,data/raw/ukr/1yrgs3fVUo_GH__XEhW00dJwoywrK0LQH.jpeg,-1,,,False,0
+meme_014474,ukr,data/raw/ukr/1oNAEtXHuVtpB18KyOmHZz9TQV7GJSzWt.jpeg,1,російський військовий / військові дії та політика / negative,російський військовий,False,1
+meme_010723,ukr,data/raw/ukr/1R2ftZE6HxQu37bpyZi7Uhou4_Q8VpDsx.jpeg,1,російський військовий / військові дії та політика / negative,російський військовий,False,1
+meme_015485,ukr,data/raw/ukr/1usnBx-3UE64yw20lE4-n_-EnYCJCdxSa.jpeg,-1,,,False,0
+meme_009573,ukr,data/raw/ukr/1JWvjlZmurFBa6KCRCXP1LADIonurUkcP.jpeg,-1,,,False,0
+meme_014097,ukr,data/raw/ukr/1lqxNa7P6LTytX_8-TzYoG-mZIxROBvLI.jpeg,13,путін / вигляд на зображенні / negative,путін,False,1
+meme_009479,ukr,data/raw/ukr/1Isn3k4MnhpreS_mn4K_KekIBGVAL4pgQ.jpeg,8,росія / вважання своїми ворогами / negative,росія,False,1
+meme_013207,ukr,data/raw/ukr/1g6Or7qEDPqwxqlga_WPKghvC4vEidmsD.webp,23,зеленський / other,зеленський,True,1
+meme_014339,ukr,data/raw/ukr/1nWH8bKPQIbHgreWd53RGJxYvbaI620UA.jpeg,5,путін / дії та їх наслідки / negative,путін,False,1
+meme_013286,ukr,data/raw/ukr/1gZEJBEI49UUNdEpz08RU0faex7sdtUwz.jpeg,0,російський військовий / реакція на знищення України / negative,російський військовий,False,1
+meme_012906,ukr,data/raw/ukr/1eOseMU8_TfdRKz3MR1t_eHmEQ2Pa_8Gl.jpeg,21,путін / other,путін,True,1
+meme_011708,ukr,data/raw/ukr/1XiTPk3RlsXRilJlAI3K-agh17b6nTynz.webp,-1,,,False,0
+meme_015399,ukr,data/raw/ukr/1uT0EhI8_OHwsmz49xaz_TT6UZowJUk61.jpeg,-1,,,False,0
+meme_008749,ukr,data/raw/ukr/1E4TY_sHejf0A353K1JQoezhY6ZF9AzxJ.jpeg,-1,,,False,0
+meme_011924,ukr,data/raw/ukr/1Z0a8tc4ySse5p6llsxlCpiZOrkPcslBO.jpeg,0,російський військовий / реакція на знищення України / negative,російський військовий,False,1
+meme_011840,ukr,data/raw/ukr/1YRxeAZvJvtJhmem8ux5yL3dpoPhliPeo.jpeg,-1,,,False,0
+meme_008333,ukr,data/raw/ukr/1BEH1YQksokQR-6cFNlhp9tD-RK4MYlZL.png,13,путін / вигляд на зображенні / negative,путін,False,1
+meme_009352,ukr,data/raw/ukr/1I2XX0RYqOXyVtSl3CYEisT5vpTQEUm6i.jpeg,21,путін / other,путін,True,1
+meme_010200,ukr,data/raw/ukr/1NTXjkffQ4_hSNFmqH_dmwUG8SR_oX3k4.jpeg,2,путін / відповідь на запит про використання ядерної зброї / negative,путін,False,1
+meme_009460,ukr,data/raw/ukr/1IlxlKVnUbFW6AJ4IlB8FlVfIvNwxOXU3.jpeg,2,путін / відповідь на запит про використання ядерної зброї / negative,путін,False,1
+meme_008575,ukr,data/raw/ukr/1CtnifnZUmQrZlWJTf9WeJV3ns1zEpmfd.jpeg,-1,,,False,0
+meme_015365,ukr,data/raw/ukr/1uDOzZtkwLSw5ohJpqlvGiilQ5f8UiYV9.jpeg,15,зеленський / його роль у світі / mixed,зеленський,False,1
+meme_008234,ukr,data/raw/ukr/1A__Q0-2P-in6BMT68Otc_J1dPXAtTKN9.jpeg,-1,,,False,0
+meme_008595,ukr,data/raw/ukr/1Czxi5I7VNYTHZBbhG2i7adNnPHkhy_LN.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_012138,ukr,data/raw/ukr/1_S4_tlMSrQ9z7BRzFLyyPWYcl6QPoiAY.jpeg,-1,,,False,0
+meme_009027,ukr,data/raw/ukr/1FrHMazuX_SbsczXfRnJsPV_xWNTS7vhe.jpeg,-1,,,False,0
+meme_013436,ukr,data/raw/ukr/1h_TVw9FuUfm3Cxx0kK1EyyX5Jcwjgkqh.jpeg,23,зеленський / other,зеленський,True,1
+meme_006573,ukr,data/raw/ukr/1-WbdLkdqbP3e8IWUA9bI98QnoVGh-SM1.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_013108,ukr,data/raw/ukr/1faIASWTLQ13kwFR4nINghdTJKqit7EkB.jpeg,-1,,,False,0
+meme_008898,ukr,data/raw/ukr/1EzSB5iUEAohQ8EvxcPicygWqvjbQaAKV.jpeg,26,українці / other,українці,True,1
+meme_012231,ukr,data/raw/ukr/1a5S7wfZbKMQMH42VHSuBq_J0pNuxVHDx.jpeg,2,путін / відповідь на запит про використання ядерної зброї / negative,путін,False,1
+meme_016005,ukr,data/raw/ukr/1yPm7gpNpiP68eKYJAPGb2xqTINwj0-1O.jpeg,-1,,,False,0
+meme_013008,ukr,data/raw/ukr/1f1v73-TovEDa2mrw52oUOQ44i4TcVuHg.jpeg,-1,,,False,0
+meme_015352,ukr,data/raw/ukr/1u8Wfg0YHRKmSwnjsEaSpUJWrCmVI-pho.jpeg,-1,,,False,0
+meme_011668,ukr,data/raw/ukr/1XP0CCqzW8Wy7ESSo1tW1ZDwBxov3KyO9.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_009514,ukr,data/raw/ukr/1J4f-I3uqzPjF-o-Me0HnC3bxG6Vit_aQ.jpeg,19,україна / реакція на війну / mixed,україна,False,1
+meme_015560,ukr,data/raw/ukr/1vM80IHhN4FYWXGI2G-BXrO8n4V6Q67_c.jpeg,5,путін / дії та їх наслідки / negative,путін,False,1
+meme_007285,ukr,data/raw/ukr/14BeOX1ZVYM6kol5JOjm-cXeDAfrraj5R.jpeg,6,українські військові / військова ситуація / negative,українські військові,False,1
+meme_012923,ukr,data/raw/ukr/1eWIVVDVeypu7j_TF5KiVfQgAAVbKIwbh.jpeg,-1,,,False,0
+meme_009714,ukr,data/raw/ukr/1KU71Hc_QlhdMzVKW5ImiZqsdcECO-UEF.webp,-1,,,False,0
+meme_008702,ukr,data/raw/ukr/1DiiwpN0WJEXHSzuPHjRLU91Eg22VVMru.jpeg,-1,,,False,0
+meme_013595,ukr,data/raw/ukr/1ibpyPEScDJeJp4U7qSfGchyIcPp8V9DO.jpeg,-1,,,False,0
+meme_012421,ukr,data/raw/ukr/1bO7gSWlA-rp829Xxako1YuBv8ThmHIfJ.jpeg,12,українські військові / очікування на переговори / mixed,українські військові,False,2
+meme_014907,ukr,data/raw/ukr/1rJ1xMD2uVIx39EAGLSQhDTWnM8anLMdf.jpeg,21,путін / other,путін,True,1
+meme_012246,ukr,data/raw/ukr/1aAS5jKuFl4lOFx5BtKPZbQ2Wdve5fJ3G.jpeg,-1,,,False,0
+meme_008397,ukr,data/raw/ukr/1BgoHxeg9bwK2HP59B2M4vEeRWDZr1qYw.jpeg,27,україна / other,україна,True,1
+meme_006587,ukr,data/raw/ukr/1-dmswysqNt3VbmOBW0VMPRsoBecw3z3x.jpeg,21,путін / other,путін,True,1
+meme_013670,ukr,data/raw/ukr/1j6j948-Yz4AbmPnnSf9JzuTZJtauwVLG.jpeg,8,росія / вважання своїми ворогами / negative,росія,False,3
+meme_009085,ukr,data/raw/ukr/1GC1vHnAnb8G1x_XXLjCDz5ECXeiIR_gP.jpeg,-1,,,False,0
+meme_011413,ukr,data/raw/ukr/1VhO1vs3VC4dqCrVyvSbSXNZfj0BNreK0.jpeg,25,росія / other,росія,True,1
+meme_015832,ukr,data/raw/ukr/1xEphN3Egi1QgDQnFogMxK-g3xDuyiWgo.jpeg,-1,,,False,0
+meme_013647,ukr,data/raw/ukr/1iz3qckx0US2v5ma9EE360i4sH_hyNc9_.jpeg,-1,,,False,0
+meme_007043,ukr,data/raw/ukr/12fSGw2iEpMIXOFeCaAWYYOGNq_80E-sI.jpeg,-1,,,False,0
+meme_010063,ukr,data/raw/ukr/1MhZIIj31EFgFLfUlmPz3mfYFouLXmctK.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_012105,ukr,data/raw/ukr/1_EewRtOB6Sp_iTYD8LCNGweVVIUE2yp_.jpeg,25,росія / other,росія,True,1
+meme_013009,ukr,data/raw/ukr/1f26joGjDXKQj1NsUsw_Fcm2KcOuq9TR0.jpeg,-1,,,False,0
+meme_014722,ukr,data/raw/ukr/1q51-Z-khJnvj-JPDnIrlwAYUEW4pdpKZ.jpeg,2,путін / відповідь на запит про використання ядерної зброї / negative,путін,False,1
+meme_011946,ukr,data/raw/ukr/1ZAg4dOFlAqHxmG_B_34H0BEgc16BFkmW.jpeg,-1,,,False,0
+meme_012842,ukr,data/raw/ukr/1dtWzsEYvitPSMcOZk3kLd4JVUClmYC_v.jpeg,-1,,,False,0
+meme_015489,ukr,data/raw/ukr/1ut8FGjPZX7YegPiE4sT3ohENdV1ZxUnT.jpeg,-1,,,False,0
+meme_013323,ukr,data/raw/ukr/1grHp3E-DabKzszweuXLWylcFe_yoYN6l.jpeg,1,російський військовий / військові дії та політика / negative,російський військовий,False,1
+meme_014248,ukr,data/raw/ukr/1muesP-jy9fTY_BFU8_p-IL6wR7yLfbvi.jpeg,-1,,,False,0
+meme_014060,ukr,data/raw/ukr/1lab6gUqAb3ZpMMemV5TyxEZEji17cgY0.jpeg,25,росія / other,росія,True,1
+meme_012503,ukr,data/raw/ukr/1bn-ypA4mQE_AgYcPt681AMCq9brK7w4i.jpeg,4,трамп / взаємодія з Путіним / negative,трамп,False,1
+meme_007325,ukr,data/raw/ukr/14TP6jlYuxK4A9N-7Rr0CLWbXQ7C6LxGn.jpeg,24,українські військові / other,українські військові,True,1
+meme_007773,ukr,data/raw/ukr/17StSVLGHinxKBmkoux4FaN-QZ26mGfUd.jpeg,10,путін / взаємодія з Трампом / negative,путін,False,1
+meme_008890,ukr,data/raw/ukr/1EwVRWkFyr_-Xt_a_51ayBhAUkwMFD3bW.jpeg,0,російський військовий / реакція на знищення України / negative,російський військовий,False,1
+meme_013983,ukr,data/raw/ukr/1l10UUDWftINm_sobhqLrSYVL8oMpLwWm.jpeg,-1,,,False,0
+meme_014993,ukr,data/raw/ukr/1rn6qXNlr_W7s5xLmY2VzBGi8CwbM59GE.jpeg,24,українські військові / other,українські військові,True,1
+meme_010241,ukr,data/raw/ukr/1NlmPlYvDt4MiVYG0sD9w_5Hr_YSZHsr7.jpeg,20,путін / реакція на війну / negative,путін,False,1
+meme_010485,ukr,data/raw/ukr/1PUfN5POGLGo4BgUaSucJdJRK31n6JUrF.webp,-1,,,False,0
+meme_011210,ukr,data/raw/ukr/1UNSCjGP7QBNOsq9kvVFNCAa6MFrOjih7.png,20,путін / реакція на війну / negative,путін,False,1
+meme_015032,ukr,data/raw/ukr/1rzAigR3HgAZIX5-2fASIFu20nCsus_z2.jpeg,-1,,,False,0
+meme_010190,ukr,data/raw/ukr/1NRUeJOcusyu0AFOmKrjg7Ohmc56XT-hj.jpeg,-1,,,False,0
+meme_015617,ukr,data/raw/ukr/1vmAqML78ynPKh6vCDlE15D6gD5lZdQ79.jpeg,-1,,,False,0
+meme_012241,ukr,data/raw/ukr/1a9NeD5b41hbMZ96ohJOo_vEI5_5vXhmT.jpeg,-1,,,False,0
+meme_009175,ukr,data/raw/ukr/1GpI9qWAq67swCf-UkZoof02HH7h8Dzp-.jpeg,21,путін / other,путін,True,1
+meme_007255,ukr,data/raw/ukr/14-K5ecfC6VucADsQLyQjUmL7yto85ahb.jpeg,-1,,,False,0
+meme_012368,ukr,data/raw/ukr/1aznZox7btKQ4-0BgE4g_mRpf3Gcpw6WT.jpeg,-1,,,False,0
+meme_014650,ukr,data/raw/ukr/1pcWg3TdHOYFk4_R7VReCCekmx16S1sCx.jpeg,1,російський військовий / військові дії та політика / negative,російський військовий,False,1
+meme_006703,ukr,data/raw/ukr/10Tl__yZAORX0z-X701Tlp_7epdC8j7XG.jpeg,5,путін / дії та їх наслідки / negative,путін,False,2
+meme_014941,ukr,data/raw/ukr/1rVLNw3Mr1Nn74YpA7FZXbKFa51sn5jBg.jpeg,23,зеленський / other,зеленський,True,1
+meme_012698,ukr,data/raw/ukr/1cz9M7nUFbwxVimU3eoFTrVUe-eXJbKun.jpeg,-1,,,False,0
+meme_010611,ukr,data/raw/ukr/1QLdx1yDdBuJTxMg1bWZElqOs2hXc6BH6.jpeg,3,російський військовий / втрати в бою / negative,російський військовий,False,1
+meme_010664,ukr,data/raw/ukr/1QazB6eCpvJmZVyQkdSvM8OOUFB8QnIaN.jpeg,-1,,,False,0
+meme_009630,ukr,data/raw/ukr/1JuIXM30LKnCa7cmDuoMCMjQ9qfhZ6xfv.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_008782,ukr,data/raw/ukr/1EFmCPHpi0UjygNZJ0481T5ICOOGokX3v.jpeg,-1,,,False,0
+meme_009287,ukr,data/raw/ukr/1HXbFvyE9tglqWaJI69slOufSWsuUEeaR.jpeg,-1,,,False,0
+meme_009799,ukr,data/raw/ukr/1L1JFlkiZ52fZOv5PH7Cq-RYQfgzRrUu4.jpeg,-1,,,False,0
+meme_008693,ukr,data/raw/ukr/1Dgwz4kpQTzL5_sHjCS0tBn_I8N1Y0FxX.jpeg,-1,,,False,0
+meme_015680,ukr,data/raw/ukr/1wEpaCkgDle9Ln3nRkUmFATZWXI8OV43m.jpeg,-1,,,False,0
+meme_010402,ukr,data/raw/ukr/1OtT6qN6PnFcH7Sosa5zhu4wrSsr3-ztH.jpeg,-1,,,False,0
+meme_012584,ukr,data/raw/ukr/1cJ5OW46u1P6QVv8N7RNIzaBR_QjV_pPn.jpeg,-1,,,False,0
+meme_013960,ukr,data/raw/ukr/1kupeb2aJwqzeFtvoat9qmR25NdYT8WOi.jpeg,-1,,,False,0
+meme_011195,ukr,data/raw/ukr/1UG2_SRojooqX8v7GTij8Ex7ANboaM_lk.jpeg,-1,,,False,0
+meme_008067,ukr,data/raw/ukr/19ViGVeb7mgFnK-XrTQaedQuEzSKf9JHq.png,-1,,,False,0
+meme_012649,ukr,data/raw/ukr/1ceiY5BhoFAxLT6BUWCE3EyQE-p_ocNtg.jpeg,-1,,,False,0
+meme_011377,ukr,data/raw/ukr/1VSZE6HBWyYCLi5do50p2XRz6WI0amcZA.jpeg,-1,,,False,0
+meme_008291,ukr,data/raw/ukr/1B0xiOyt8HSHhD_EgzPy2AKcHPuXdQIkK.jpeg,21,путін / other,путін,True,1
+meme_014672,ukr,data/raw/ukr/1piiFGON6KpwKWvdidGupmW795xm_sGyB.jpeg,-1,,,False,0
+meme_009071,ukr,data/raw/ukr/1G5McC8e06GNOTosjsZHzvD22hszxr_Iv.jpeg,-1,,,False,0
+meme_010155,ukr,data/raw/ukr/1NFi_BxvDegW_YZ37Ujos03VxDjFUQY46.jpeg,-1,,,False,0
+meme_010580,ukr,data/raw/ukr/1Q9chaUq6uSL4N7L-F51DsqzFqypS3Nwc.jpeg,-1,,,False,0
+meme_012147,ukr,data/raw/ukr/1_VIAUu4TJT8leLuglg7Hcy1yFeNvKVSF.jpeg,-1,,,False,0
+meme_012185,ukr,data/raw/ukr/1_nsjiudZnQ6nh_SLbMZpHcJDUWH1oWB3.jpeg,14,російський військовий / реакція на заклики вивести війська з КНДР / negative,російський військовий,False,1
+meme_006940,ukr,data/raw/ukr/121zL427aY2I1i9m9SDQAdeB6hmGJnChn.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_015646,ukr,data/raw/ukr/1vwpcDzpre7nF7rr0bhIjW4i4gyUfLBEl.jpeg,-1,,,False,0
+meme_010291,ukr,data/raw/ukr/1O8ZQzltJL49_NSbCXrvnLqhJ_jkgYIKy.jpeg,1,російський військовий / військові дії та політика / negative,російський військовий,False,1
+meme_010498,ukr,data/raw/ukr/1PbrKEd2Q5yb1rqK7pe5lUMPHPDAL1DQy.jpeg,-1,,,False,0
+meme_013710,ukr,data/raw/ukr/1jPDbBt0REjj2KHLU_XpxlcOTtRUYaQnY.jpeg,-1,,,False,0
+meme_015879,ukr,data/raw/ukr/1xWtEl2-cxNhvZRvS3qeNb3M0Ng_osUkT.png,-1,,,False,0
+meme_009144,ukr,data/raw/ukr/1GeUq5O94wv1TGARfFoiqlo1kT-22Nygh.jpeg,9,україна / готовність до наступу / negative,україна,False,1
+meme_007601,ukr,data/raw/ukr/16KUdTGz61f7BsGtRbCtgMsczChnStQqi.jpeg,-1,,,False,0
+meme_011635,ukr,data/raw/ukr/1X81f_Uk9keEIAn_Ac23HlMgiDFl-pCtJ.jpeg,7,російський військовий / спостереження за результатами війни через лупу / negative,російський військовий,False,1
+meme_007763,ukr,data/raw/ukr/17OhR_1ExCnaslUnkQi1wPugO9lUdSHf_.jpeg,-1,,,False,0
+meme_007888,ukr,data/raw/ukr/18AgTz3SEoIksxiVS7Ceb9VvMKv_8JVSm.jpeg,-1,,,False,0
+meme_014195,ukr,data/raw/ukr/1mUt_gViXD_OYqBpCr-CQ-nXmJ2bGIgXp.jpeg,-1,,,False,0
+meme_009503,ukr,data/raw/ukr/1J1lHsQhML36P7WQj-93449-DKEO36uWk.jpeg,-1,,,False,0
+meme_007521,ukr,data/raw/ukr/15ljB6scEZfii9U7pDoeSns3-PE1zh4eH.jpeg,-1,,,False,0
+meme_012315,ukr,data/raw/ukr/1afFDuG_S2TAkg8ou2FtjTzIzi3BfY2iU.jpeg,1,російський військовий / військові дії та політика / negative,російський військовий,False,1
+meme_016088,ukr,data/raw/ukr/1yyDQCvJFtNsW8dziyo1CWOAMWq3Vph1B.jpeg,-1,,,False,0
+meme_014550,ukr,data/raw/ukr/1oue3FgdE3Pwk1I3PRRftAEtPnkk7XArR.jpeg,3,російський військовий / втрати в бою / negative,російський військовий,False,1
+meme_009543,ukr,data/raw/ukr/1JJE3UAZR9cTMUtp-BxjnJ0qh_2zwJEmG.jpeg,-1,,,False,0
+meme_008995,ukr,data/raw/ukr/1FbJ_tVRKB4oapRnP5lQXrD7TlnlXKVh3.jpeg,-1,,,False,0
+meme_011386,ukr,data/raw/ukr/1VWTu8DC3x5KM5RzClRtikfTkPkZ1J3kX.jpeg,8,росія / вважання своїми ворогами / negative,росія,False,1
+meme_012180,ukr,data/raw/ukr/1_lgRrX-DUzWDbx7Ps4jzuYon1CpGSRms.jpeg,-1,,,False,0
+meme_013199,ukr,data/raw/ukr/1g3wVAiVWckgWlV7ud_Ckr5IBHG1RAQN8.jpeg,-1,,,False,0
+meme_015800,ukr,data/raw/ukr/1x3xps0yVB54uGqynhIp5eYrAsX9TVm1f.jpeg,7,російський військовий / спостереження за результатами війни через лупу / negative,російський військовий,False,2
+meme_011290,ukr,data/raw/ukr/1UuqKW7i8EmW40zkj3_NWvebTgy-mwOcI.jpeg,14,російський військовий / реакція на заклики вивести війська з КНДР / negative,російський військовий,False,1
+meme_016187,ukr,data/raw/ukr/1zktl7KsLro5MnwTwg2ib5eCL3G2XXScg.jpeg,-1,,,False,0
+meme_014367,ukr,data/raw/ukr/1ngHPSmPlpAF8P2b4gFdcr99wBTbfDKgW.jpeg,21,путін / other,путін,True,1
+meme_015079,ukr,data/raw/ukr/1sFdYFRRZ4sxWfk7k_gaSUETeJssxkO8z.jpeg,16,російський військовий / використання дронів у війні / negative,російський військовий,False,1
+meme_014636,ukr,data/raw/ukr/1pZFdXeF-84wMq10Q0_CoXnsM3-4eTySS.jpeg,-1,,,False,0
+meme_015546,ukr,data/raw/ukr/1vHeajEgOdZOLiYTzZd4d18FMPgR1NiA2.png,-1,,,False,0
+meme_009963,ukr,data/raw/ukr/1M1DDpNMbLlz_OL9pP9eQec9iu6kWIVP_.jpeg,-1,,,False,0
+meme_012010,ukr,data/raw/ukr/1ZWLYuGMWrYs-V0La2agdtT5wW2MDHmkM.jpeg,-1,,,False,0
+meme_013355,ukr,data/raw/ukr/1h44Z4uFOHcs1C1dSXj72X_c_U4Fr-1iV.jpeg,7,російський військовий / спостереження за результатами війни через лупу / negative,російський військовий,False,1
+meme_013525,ukr,data/raw/ukr/1i5gNhkCg7aZAJ_XgNIUyh6R5rg77AwGO.jpeg,-1,,,False,0
+meme_009603,ukr,data/raw/ukr/1JiAW0MwdzTHEwwuM95PeTJ44QQJ6Fh0o.jpeg,26,українці / other,українці,True,1
+meme_009648,ukr,data/raw/ukr/1K37NCKkT1DonnA-lwDyFcv9OMEN_cUEC.jpeg,21,путін / other,путін,True,1
+meme_013599,ukr,data/raw/ukr/1idAPfqSeIT8p4ucsKgV1fFtziP4hYkgU.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_008615,ukr,data/raw/ukr/1D5Fo7S44ZlxhEtUHn6IXe75DwkNDj31t.jpeg,-1,,,False,0
+meme_010514,ukr,data/raw/ukr/1PiV3Kj3MXvS2dTJeL4qMl1ipPGuYKDof.jpeg,-1,,,False,0
+meme_015780,ukr,data/raw/ukr/1wycKk4rL4zWuhh76EpmJxexrT9CAx3vI.jpeg,17,"путін / ситуація, коли він сидить на старій жінці / negative",путін,False,1
+meme_009045,ukr,data/raw/ukr/1FxueUBEYd4bPswSh_ekwj8UzpDQy23wK.jpeg,-1,,,False,0
+meme_006889,ukr,data/raw/ukr/11jDpynevhE5th0KJI-j0CuBSsab6931E.jpeg,-1,,,False,0
+meme_013503,ukr,data/raw/ukr/1hzmMSWG-yL74KVxAxAaIe4pCcYbt_UHg.jpeg,-1,,,False,0
+meme_008951,ukr,data/raw/ukr/1FKdF8NGzmsXcB7B3rZrCTVYEhWQnFPdN.jpeg,-1,,,False,0
+meme_008525,ukr,data/raw/ukr/1CVxlmVTUJLIN2S45bb77TNM9q7s-qDLz.jpeg,-1,,,False,0
+meme_012300,ukr,data/raw/ukr/1a_Sr71nDi9n6XhKMjNqfk8DURNmAvVfx.jpeg,4,трамп / взаємодія з Путіним / negative,трамп,False,1
+meme_012565,ukr,data/raw/ukr/1cCIkLQjE0UZtLIB4bx_fozBN-yn7J0Dn.jpeg,-1,,,False,0
+meme_008987,ukr,data/raw/ukr/1FYwsFzANMkLmKWQjhhHMOT7UMUBTVpBo.jpeg,-1,,,False,0
+meme_014855,ukr,data/raw/ukr/1r18LTkKL-PnU93NfUf8qqEVOP-B_kqc5.jpeg,-1,,,False,0
+meme_014604,ukr,data/raw/ukr/1pJapBbzRoSeua40V6DOQlvfNUVB2JasV.jpeg,18,трамп / заява про можливість закінчення війни за один день / negative,трамп,False,1
+meme_010158,ukr,data/raw/ukr/1NGOjnREjDwBClqNzOfn4fPZo7Cl0mIFi.jpeg,-1,,,False,0
+meme_008162,ukr,data/raw/ukr/1A9JtBSTiajTbHqszllsc-Hl__Q_ELLDS.jpeg,21,путін / other,путін,True,1
+meme_007933,ukr,data/raw/ukr/18SspU5HE3y4AQqMP6uHFHPnJZO1zTRbq.jpeg,21,путін / other,путін,True,1
+meme_010663,ukr,data/raw/ukr/1QaZ-a1nz8_4VRHAWy50TJRFBvu3271PO.jpeg,0,російський військовий / реакція на знищення України / negative,російський військовий,False,2
+meme_013064,ukr,data/raw/ukr/1fN-pXPEAXZhWyFPJkico0kEvlaNKhuCl.jpeg,4,трамп / взаємодія з Путіним / negative,трамп,False,1
+meme_009738,ukr,data/raw/ukr/1Ke9rj_QhFHjgr_nZD2hIx14HAa_rAPQK.jpeg,-1,,,False,0
+meme_006913,ukr,data/raw/ukr/11ry9T1oR-EM_fi8giXl6539nSBQhRcHd.jpeg,27,україна / other,україна,True,1
+meme_015714,ukr,data/raw/ukr/1wSaB0Kh_YoI0qZm0EgjWSUKKtqnu6uL9.jpeg,-1,,,False,0
+meme_006995,ukr,data/raw/ukr/12QkknQ1y_6Do8GoQiKNQ1mdIUQb24sWY.jpeg,0,російський військовий / реакція на знищення України / negative,російський військовий,False,1
+meme_011449,ukr,data/raw/ukr/1VtDaMf6KPFi1QHdY4qKeQRgwOQbXyRU3.jpeg,-1,,,False,0
+meme_014780,ukr,data/raw/ukr/1qXnh0eKnZZiaOepUn4ebwADSAlpPFvDA.jpeg,19,україна / реакція на війну / mixed,україна,False,1
+meme_013886,ukr,data/raw/ukr/1kQzaf-cVDjRLCZk7OI1lJOjp9084g3kl.jpeg,-1,,,False,0
+meme_008154,ukr,data/raw/ukr/1A6ND350Yc4OgAIUiC-Yr5Cm8nn4A95Zq.jpeg,25,росія / other,росія,True,1
+meme_013434,ukr,data/raw/ukr/1hYqGYX_z1gFwKpEAN9aRdN5IZn-B3_WZ.jpeg,26,українці / other,українці,True,1
+meme_007884,ukr,data/raw/ukr/187mz_-6PYDq6npL3VY9WfQTUzQ9TvlNW.jpeg,-1,,,False,0
+meme_011964,ukr,data/raw/ukr/1ZFHKbUyqC1WLm03swT2DrN-i6mMniAmj.jpeg,9,україна / готовність до наступу / negative,україна,False,1
+meme_009605,ukr,data/raw/ukr/1JkIP5TpU3GguqA4NZTIvjOcV-0ffV0iF.jpeg,25,росія / other,росія,True,1
+meme_010884,ukr,data/raw/ukr/1S8Qkq1SHrOK2gBHJ5VeA_YIVF56VDnjW.jpeg,26,українці / other,українці,True,1
+meme_011053,ukr,data/raw/ukr/1TL7UUxCV9DnjrPpyF1ZnMKgrw3_ZrGHu.jpeg,5,путін / дії та їх наслідки / negative,путін,False,1
+meme_007035,ukr,data/raw/ukr/12c1tVrE5fIJFxiq7v_pZSHqeSNy_1xJ1.jpeg,-1,,,False,0
+meme_014037,ukr,data/raw/ukr/1lS-AhnBf0l0O8X8swANLGfXha1AIccWm.jpeg,-1,,,False,0
+meme_015586,ukr,data/raw/ukr/1vYHvLAXXfcqUfwxeWPD_Z68F-wVhXMX5.jpeg,4,трамп / взаємодія з Путіним / negative,трамп,False,1
+meme_009751,ukr,data/raw/ukr/1KjIlI4mlTrKXpNnMjB6kumaxV42LIqpj.jpeg,23,зеленський / other,зеленський,True,1
+meme_006947,ukr,data/raw/ukr/126FpI9oUR0VwM3vl2ymNJ8opFuah_Yup.jpeg,-1,,,False,0
+meme_011683,ukr,data/raw/ukr/1XVr1jo1gA7Mkalx_yT351a1bpBNeiJt6.jpeg,21,путін / other,путін,True,1
+meme_011501,ukr,data/raw/ukr/1WBFpt1i7auDMO8Q4K_DAf272u2U_Z-Ju.jpeg,-1,,,False,0
+meme_015846,ukr,data/raw/ukr/1xKcjKNN2UHzTwZ6hr8p4R_LGH-ajSG9D.jpeg,-1,,,False,0
+meme_016167,ukr,data/raw/ukr/1z_6LyRWOCDyG11v2WXAHRT4X5C5HXAdd.jpeg,-1,,,False,0
+meme_009922,ukr,data/raw/ukr/1LmyuBR2ZbDhniNQj1B948-FKTN77uEHz.jpeg,2,путін / відповідь на запит про використання ядерної зброї / negative,путін,False,1
+meme_010512,ukr,data/raw/ukr/1PhUevtLODyHbJXMEXSlgH5c1N1F350i-.jpeg,21,путін / other,путін,True,1
+meme_010799,ukr,data/raw/ukr/1Rbc_mgHZSMnvC-PDoP2CTC8Kj_yxXtfS.jpeg,18,трамп / заява про можливість закінчення війни за один день / negative,трамп,False,1
+meme_010001,ukr,data/raw/ukr/1MIcT91UXn0EdqXutnfMfHXDDxKVqL-ip.jpeg,16,російський військовий / використання дронів у війні / negative,російський військовий,False,1
+meme_009151,ukr,data/raw/ukr/1Ghk8_v-XNPkSfOaIpTwZ4zg796EJdQNX.jpeg,-1,,,False,0
+meme_013514,ukr,data/raw/ukr/1i1MZ5MoY95QC_5OfNKZSXk3sSNCniWR8.jpeg,24,українські військові / other,українські військові,True,1
+meme_007461,ukr,data/raw/ukr/15ODG32PBeWY03atiLmGU0yF6DNJ1Bi-j.jpeg,4,трамп / взаємодія з Путіним / negative,трамп,False,1
+meme_007524,ukr,data/raw/ukr/15obNb5fMG2JCA7IxGJiCsOm8Xf14abMW.jpeg,12,українські військові / очікування на переговори / mixed,українські військові,False,1
+meme_010348,ukr,data/raw/ukr/1OZp9TkGzRR8ZZ5oAP6fFpxVw_4VEMZtq.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_015590,ukr,data/raw/ukr/1vZQ365347Nkz73evOV82AWCi1pm-ofk_.jpeg,-1,,,False,0
+meme_009040,ukr,data/raw/ukr/1Fx-8CP7mYGYgHyfdYjRz2Sxya4yZ2Ezu.jpeg,18,трамп / заява про можливість закінчення війни за один день / negative,трамп,False,1
+meme_007780,ukr,data/raw/ukr/17XaoWvBCMUdWlJyYjg_Ru28Lcd1feiG4.jpeg,-1,,,False,0
+meme_010366,ukr,data/raw/ukr/1OgAAG7J1uyIOOIFU8FxoMYJ6YnvK9xJj.jpeg,0,російський військовий / реакція на знищення України / negative,російський військовий,False,1
+meme_012022,ukr,data/raw/ukr/1ZcyPzqU-4aYYAC4r2ZhilSPAKSZI53-g.jpeg,5,путін / дії та їх наслідки / negative,путін,False,1
+meme_012460,ukr,data/raw/ukr/1bWRGJSdhxh11CiYMFoTt1HrNy11mifmO.jpeg,-1,,,False,0
+meme_012062,ukr,data/raw/ukr/1ZtL3txsWmfW6Aw2c0m5W-Jfl4-1RnkqH.jpeg,7,російський військовий / спостереження за результатами війни через лупу / negative,російський військовий,False,1
+meme_007874,ukr,data/raw/ukr/1851QWcKQ5pR0NKk6ePu5kYuh-Btc76ru.jpeg,5,путін / дії та їх наслідки / negative,путін,False,1
+meme_007357,ukr,data/raw/ukr/14dkyuFP53RKZl9ckeb9IQZq0XwKotDGa.jpeg,-1,,,False,0
+meme_012695,ukr,data/raw/ukr/1cyIB8_lnxf-7_T8j-oIALFCNXVyskhrN.jpeg,-1,,,False,0
+meme_015403,ukr,data/raw/ukr/1uTxEK9waOamybHLStDTE6zNm3YJE1rvx.jpeg,-1,,,False,0
+meme_012423,ukr,data/raw/ukr/1bPaKJTARC1GygVmdfb5I2fNo8t3LTpWd.jpeg,14,російський військовий / реакція на заклики вивести війська з КНДР / negative,російський військовий,False,1
+meme_013337,ukr,data/raw/ukr/1gxNPtFQzTvCOhaGctTWYl3l3havBuWRP.jpeg,-1,,,False,0
+meme_008432,ukr,data/raw/ukr/1Bvty_u3ErGWwfehpjCRn-Fxyd075Cr1i.jpeg,21,путін / other,путін,True,1
+meme_007445,ukr,data/raw/ukr/15IEa15aqwoP3ufFPlfWk28JWvc7BWWCH.jpeg,25,росія / other,росія,True,1
+meme_011627,ukr,data/raw/ukr/1X1gZyMLc3TscSbMPVJz9yKJBuVMTMp4E.jpeg,2,путін / відповідь на запит про використання ядерної зброї / negative,путін,False,1
+meme_010039,ukr,data/raw/ukr/1MXUwBU23yENYLrtqVve2WIVvJjuIBITw.jpeg,3,російський військовий / втрати в бою / negative,російський військовий,False,1
+meme_015808,ukr,data/raw/ukr/1x6u_30I9lOrHnPy66K7dsNPY8OzNcQjt.jpeg,-1,,,False,0
+meme_011127,ukr,data/raw/ukr/1Tpbb18oQdREc9lp9j20YNLfKubfxXuU6.jpeg,24,українські військові / other,українські військові,True,1
+meme_013275,ukr,data/raw/ukr/1gVKiWBVwHBav4d3sFdJFshm-A-mBu8AW.jpeg,13,путін / вигляд на зображенні / negative,путін,False,1
+meme_009076,ukr,data/raw/ukr/1G7JgWvtQRP0xisCeATC1zkT4IsmoEe_x.jpeg,2,путін / відповідь на запит про використання ядерної зброї / negative,путін,False,1
+meme_008982,ukr,data/raw/ukr/1FXFQnBi6X2iT5UG3r74DwM5e6-h0H9eL.jpeg,17,"путін / ситуація, коли він сидить на старій жінці / negative",путін,False,1
+meme_014825,ukr,data/raw/ukr/1qpQNkSBchxMHv9GXGnaxOOx_0sJKHsuU.jpeg,-1,,,False,0
+meme_012878,ukr,data/raw/ukr/1eAJpR2nvmWfgU04m55vDZu8ynb5hZI0P.jpeg,-1,,,False,0
+meme_013450,ukr,data/raw/ukr/1hgztlCJWM-t_-6NvsCFV_yi2XsBzVs-n.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_015720,ukr,data/raw/ukr/1wWT5y0gMDmHwyNqEZrzigm1x1xdTdHbI.jpeg,9,україна / готовність до наступу / negative,україна,False,1
+meme_011161,ukr,data/raw/ukr/1U42C3RACfUGFLxs09e6XqsTISY2nY9Uc.jpeg,17,"путін / ситуація, коли він сидить на старій жінці / negative",путін,False,1
+meme_006516,ukr,data/raw/ukr/1-2KlwFvVP_It3H1jP30oMZ_eJV8VhyyL.jpeg,3,російський військовий / втрати в бою / negative,російський військовий,False,1
+meme_007713,ukr,data/raw/ukr/174hQZ-LM2rnpQxEZ-RlRsSOipqCM2IjA.png,-1,,,False,0
+meme_011005,ukr,data/raw/ukr/1T3_1FZ-nFRXzW720Rq6s0jSPGhMdiuvl.jpeg,-1,,,False,0
+meme_012124,ukr,data/raw/ukr/1_NpkoKnHUbISw5QNdZTxhVC7CaLPHlNv.jpeg,3,російський військовий / втрати в бою / negative,російський військовий,False,1
+meme_010157,ukr,data/raw/ukr/1NG49KnERbQESA5rojuBHLLc9jkEnUK_3.jpeg,0,російський військовий / реакція на знищення України / negative,російський військовий,False,1
+meme_009501,ukr,data/raw/ukr/1J0uA0CsgDDqWH8lR6MduwWggMZ6N0VOx.jpeg,6,українські військові / військова ситуація / negative,українські військові,False,1
+meme_010715,ukr,data/raw/ukr/1QylSqTxIKJ-Wk8sXgUTITFyh-hXyT7l9.jpeg,-1,,,False,0
+meme_006533,ukr,data/raw/ukr/1-GOceL5ONA6xy13oCrwp_0DvGB8EXFBF.jpeg,-1,,,False,0
+meme_008100,ukr,data/raw/ukr/19lMVNz-sNj_zRPOvxXY6HqH-TFqzP6EK.jpeg,-1,,,False,0
+meme_007293,ukr,data/raw/ukr/14FbNhd_0Z-j_KQk82FSUidyKRhZlp4Hy.jpeg,-1,,,False,0
+meme_008998,ukr,data/raw/ukr/1FcVNEhNeH3hvcPhOW88_0RYy8hZQgixq.jpeg,-1,,,False,0
+meme_014050,ukr,data/raw/ukr/1lXQwV3JvJA8wk8R8J3rM8s5XREhv2FS7.jpeg,21,путін / other,путін,True,1
+meme_015952,ukr,data/raw/ukr/1y2hDIfFhGFuopJmIYIKSV0UjCm7G_mdy.jpeg,22,російський військовий / other,російський військовий,True,1
+meme_013370,ukr,data/raw/ukr/1h8zhmbBtgdEwGRkYwa0g0eTbBi188_7H.jpeg,-1,,,False,0
+meme_013542,ukr,data/raw/ukr/1iG7z-ZxJzaUF4nAmlC2DDEEMHJ03a-Kw.jpeg,-1,,,False,0
+meme_015069,ukr,data/raw/ukr/1sCH94j0887uDSfb6V3v2Ssj-0PIdvsnI.jpeg,-1,,,False,0
+meme_007786,ukr,data/raw/ukr/17bGofmQU8jGtrIRorZgSfIgJu9nIaWBC.jpeg,-1,,,False,0
