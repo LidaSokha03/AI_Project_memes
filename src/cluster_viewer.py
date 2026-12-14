@@ -107,7 +107,9 @@ def narrative_block(name, record):
         explainer = f"<div class='expl'>explainer: {escape(claim['explainer'])}</div>" if claim["explainer"] else ""
         items.append(f"<li>{kind}{escape(claim['narrative'])}{explainer}</li>")
     shared = "" if baseline else f"<div class='shared'>{escape(parsed['shared_content'])}"
-    shared += f" (support: {escape(parsed['support'])})</div>" if shared and parsed["support"] else ("</div>" if shared else "")
+    supporting = parsed.get("supporting_memes")
+    support = parsed["support"] + (f", memes {', '.join(map(str, supporting))}" if supporting else "")
+    shared += f" (support: {escape(support)})</div>" if shared and parsed["support"] else ("</div>" if shared else "")
     return f"<div class='narr{' base' if baseline else ''}'><h3>{escape(title)}</h3>{shared}<ul>{''.join(items)}</ul></div>"
 
 
