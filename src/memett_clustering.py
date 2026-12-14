@@ -254,11 +254,14 @@ def main():
     parser.add_argument("--viewpoints", type=Path, default=VIEWPOINTS_PATH,
                         help="viewpoints table, e.g. data/processed/07_viewpoints_faces.csv (with face names)")
     parser.add_argument("--tag", default="", help="suffix of the output folder, e.g. faces -> outputs/memett_ukr_faces")
+    parser.add_argument("--output-dir", type=Path, help="output folder (default: outputs/memett_<dataset>_<tag>)")
+    parser.add_argument("--keep-generic", action="store_true",
+                        help="ablation (task 8): keep generic targets (\"чоловік\", a man) as topics")
     args = parser.parse_args()
 
     run_name = "memett" if args.dataset == "all" else f"memett_{args.dataset}"
     run_name += f"_{args.tag}" if args.tag else ""
-    output_dir = OUTPUT_DIR.with_name(run_name)
+    output_dir = args.output_dir or OUTPUT_DIR.with_name(run_name)
     output_dir.mkdir(parents=True, exist_ok=True)
     metadata = pd.read_csv(METADATA_PATH)
     if args.dataset != "all":
@@ -266,7 +269,10 @@ def main():
     datasets = dict(zip(metadata["meme_id"], metadata["dataset"]))
     all_viewpoints = pd.read_csv(args.viewpoints)
     all_viewpoints = all_viewpoints[all_viewpoints["meme_id"].isin(datasets)]
-    viewpoints = all_viewpoints[~all_viewpoints["target_is_generic"]].reset_index(drop=True)
+    keep = all_viewpoints["target_canonical"].notna()
+    if not args.keep_generic:
+        keep &= ~all_viewpoints["target_is_generic"]
+    viewpoints = all_viewpoints[keep].reset_index(drop=True)
     encode = Encoder(MODEL_NAME)
 
     viewpoints["topic"] = assign_topics(viewpoints, encode, args.min_target_memes, args.attach_sim)

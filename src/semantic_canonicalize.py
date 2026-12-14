@@ -145,7 +145,7 @@ def load_aliases():
     return {normalize(f): normalize(c) for f, c in zip(aliases["form"], aliases["canonical"])}
 
 
-def cluster_forms(forms, counts, model, threshold):
+def cluster_forms(forms, counts, model, threshold, split_sides=True):
     """Group near-identical forms; returns {form: canonical form}."""
     if len(forms) == 1:
         return {forms[0]: forms[0]}
@@ -158,18 +158,25 @@ def cluster_forms(forms, counts, model, threshold):
         cluster = [f for f, l in zip(forms, labels) if l == label]
         # Average linkage can chain "російські військові" -> "військові" -> "українські
         # військові" (Russian -> soldiers -> Ukrainian soldiers); never merge across sides.
-        for side in {war_side(f) for f in cluster}:
-            members = [f for f in cluster if war_side(f) == side]
+        side_of = war_side if split_sides else (lambda f: None)
+        for side in {side_of(f) for f in cluster}:
+            members = [f for f in cluster if side_of(f) == side]
             head = max(members, key=lambda f: (counts[f], -len(f)))
             canonical.update({f: head for f in members})
     return canonical
 
 
-def canonicalize(originals, model, threshold, use_names):
-    """Return (canonical form per row, is_proper per row)."""
+def canonicalize(originals, model, threshold, use_names, mode="full"):
+    """Return (canonical form per row, is_proper per row).
+
+    mode switches steps off for the ablation (task 8): "raw" keeps the normalized string,
+    "no-merge" skips the embedding merge (step 3), "no-side-split" merges across war sides.
+    """
     normalized = originals.map(normalize)
     counts = Counter(normalized)
     is_proper = proper_flags(originals, normalized)
+    if mode == "raw":
+        return normalized, normalized.map(lambda f: bool(is_proper.get(f, False)))
 
     pre = load_aliases() if use_names else {}
     if use_names:
@@ -178,11 +185,14 @@ def canonicalize(originals, model, threshold, use_names):
     step_counts = Counter(step)
     step_proper = step.map(lambda f: bool(is_proper.get(f, False)))
 
+    if mode == "no-merge":
+        return step, step_proper
     mapping = {}
     for proper in (True, False):
         forms = sorted(set(step[step_proper == proper]))
         if forms:
-            mapping.update(cluster_forms(forms, step_counts, model, threshold))
+            mapping.update(cluster_forms(forms, step_counts, model, threshold,
+                                         split_sides=mode != "no-side-split"))
     return step.map(mapping), step_proper
 
 
@@ -220,6 +230,9 @@ def main():
     parser.add_argument("--aspect-threshold", type=float, default=ASPECT_THRESHOLD)
     parser.add_argument("--output", type=Path, default=OUTPUT_PATH,
                         help="canonical viewpoint table, e.g. data/processed/05_viewpoints_canonical_v3.csv")
+    parser.add_argument("--mode", choices=["full", "no-side-split", "no-merge", "raw"], default="full",
+                        help="ablation (task 8): no-side-split = merge across war sides; no-merge = names "
+                             "only, no embedding merge; raw = normalized strings only")
     args = parser.parse_args()
 
     report_dir = Path(args.report_dir)
@@ -228,10 +241,10 @@ def main():
     model = SentenceTransformer(MODEL_NAME)
 
     table["target_canonical"], table["target_is_proper"] = canonicalize(
-        table["target"], model, args.target_threshold, use_names=True)
+        table["target"], model, args.target_threshold, use_names=args.mode != "raw", mode=args.mode)
     table["target_is_generic"] = table["target_canonical"].map(is_generic) & ~table["target_is_proper"]
     table["aspect_canonical"], _ = canonicalize(
-        table["aspect"], model, args.aspect_threshold, use_names=False)
+        table["aspect"], model, args.aspect_threshold, use_names=False, mode=args.mode)
 
     targets = group_table(table["target"], table["target_canonical"], table["target_is_proper"])
     aspects = group_table(table["aspect"], table["aspect_canonical"])
@@ -247,7 +260,8 @@ def main():
     specific = table[~table["target_is_generic"]]
     lines = [
         f"Viewpoints: {len(table)}, memes: {table['meme_id'].nunique()}",
-        f"Thresholds (cosine distance): target {args.target_threshold}, aspect {args.aspect_threshold}",
+        f"Mode: {args.mode}; thresholds (cosine distance): target {args.target_threshold}, "
+        f"aspect {args.aspect_threshold}",
         f"Targets: {table['target'].str.strip().nunique()} raw -> {raw_targets.nunique()} normalized "
         f"-> {table['target_canonical'].nunique()} canonical",
         f"Top-10 / top-50 canonical targets cover {coverage(table['target_canonical'], 10):.0%} / "

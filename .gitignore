@@ -65,3 +65,7 @@ colab_bundle.zip
 
 # Face gallery thumbnails from Wikimedia Commons (rebuilt by src/build_face_gallery.py)
 data/reference/gallery/
+
+# Ablation intermediates (rebuilt by src/ablation.py)
+outputs/ablation/_canonical/
+outputs/ablation/*/viewpoint_assignments.csv

@@ -1,0 +1,40 @@
+Memes: 2390; with a specific (non-generic) viewpoint: 2384
+Settings: {'min_target_memes': 5, 'attach_sim': 0.93, 'aspect_threshold': 0.15, 'tail_threshold': 0.0, 'min_leaf_memes': 3, 'dataset': 'ukr', 'viewpoints': PosixPath('outputs/ablation/_canonical/full/07_viewpoints_faces_roles.csv'), 'tag': '', 'output_dir': PosixPath('outputs/ablation/keep_generic'), 'keep_generic': True}
+Topics (level 1): 64, covering 70% of specific viewpoints
+Leaves: 323 = 259 target narratives + 0 mixed-target + 64 residual
+Memes in a narrative cluster: 50%; in any cluster (incl. residual): 70%
+Memes in more than one cluster: 139
+Leaf size (memes): median 4, max 58
+Silhouette (cosine, viewpoint space, outliers excluded): -0.04517155885696411
+
+Largest narrative clusters (memes, ukr/rus):
+    39  (39/0)  російський військовий / військові дії / negative
+    18  (18/0)  російський військовий / використання лазерної зброї / negative
+    18  (18/0)  путін / реакція на санкції / negative
+    17  (17/0)  путін / військова ситуація / negative
+    16  (16/0)  путін / вигляд та поведінка / negative
+    15  (15/0)  путін / відсутність військової ефективності / negative
+    15  (15/0)  путін / вигляд на зображенні / negative
+    14  (14/0)  російський військовий / вторгнення в Україну / negative
+    14  (14/0)  путін / вигляд та емоційний стан / negative
+    13  (13/0)  путін / війна в Україні / negative
+    13  (13/0)  трамп / дії щодо України / negative
+    12  (12/0)  путін / його політика та дії / negative
+    12  (12/0)  російський військовий / реакція на знищення України / negative
+    11  (11/0)  російський військовий / відданість та жертва за владу / negative
+    11  (11/0)  росія / дії відносно України / negative
+    11  (11/0)  путін / відчуття загрози від України / negative
+    10  (10/0)  російський військовий / реакція на ситуацію / negative
+    10  (10/0)  зеленський / жест, який він робить / negative
+    10  (10/0)  російський військовий / поведінка під час війни / negative
+    10  (10/0)  путін / відповідь на запитання про вторгнення в Україну / negative
+     9  (9/0)  російський військовий / вигляд та поведінка / negative
+     9  (9/0)  зеленський / дія і думки в неприємній ситуації з жінкою / negative
+     9  (9/0)  путін / заявлення про звільнення Азова / negative
+     9  (9/0)  путін / поведінка під час війни / negative
+     9  (9/0)  російський військовий / падіння літака / negative
+     8  (8/0)  російський військовий / поведінка та заявлення про мирне життя / negative
+     8  (8/0)  путін / виступ у прямому ефірі / negative
+     8  (8/0)  путін / реакція на вимогу Шольца збудувати газопровід / negative
+     8  (8/0)  російський військовий / використання дронів у війні / negative
+     8  (8/0)  росія / долю у наступному році / negative

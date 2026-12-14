@@ -104,6 +104,8 @@ def main():
     parser.add_argument("--output", type=Path, default=OUTPUT_PATH)
     parser.add_argument("--min-score", type=float, default=0.0,
                         help="use only faces matched with at least this score (default: all named faces)")
+    parser.add_argument("--no-roles", action="store_true",
+                        help="ablation (task 8): skip the second pass that replaces role words")
     args = parser.parse_args()
 
     viewpoints = pd.read_csv(args.viewpoints)
@@ -132,6 +134,8 @@ def main():
             viewpoints.loc[row, ["target_canonical", "target_is_proper", "target_is_generic", "target_source"]] = \
                 [match, True, False, "face"]
         for row in viewpoints.loc[rows].sort_values("viewpoint_index").index:
+            if args.no_roles:
+                break
             group = role_group(viewpoints.at[row, "target_canonical"])
             if group is None:
                 continue
