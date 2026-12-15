@@ -15,7 +15,7 @@ import pandas as pd
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from generate_narratives import load_clusters, results_path, RESULTS_DIR, JOBS_DIR  # noqa: E402
+from generate_narratives import results_path, RESULTS_DIR, JOBS_DIR  # noqa: E402
 
 
 PROJECT_ROOT = Path.cwd()
@@ -27,7 +27,6 @@ MODEL = "qwen3-vl:30b-a3b-instruct"
 ANNOTATORS = ["anna", "lidiia"]
 N_CLUSTERS = 12
 MIN_MEMES = 5
-MEMES_PER_CLUSTER = 5
 PAIRS_PER_APPROACH = 10
 OVERLAP = 0.2
 RANDOM_STATE = 42
@@ -82,16 +81,16 @@ def build(args):
             missing.append(f"{system}: {narratives_path.relative_to(PROJECT_ROOT)}")
             continue
         narratives = {r["cluster_id"]: r for r in read_jsonl(narratives_path) if r["ok"]}
-        members, _ = load_clusters(folder)
+        # The memes the VLM saw when it wrote the narrative (its 3-4 representative memes).
+        shown = {j["cluster_id"]: [m["meme_id"] for m in j["memes"]] for j in read_jsonl(jobs_path)}
         for cluster_id in evaluation_clusters(jobs_path):
             if cluster_id not in narratives:
                 print(f"  {system} cluster {cluster_id}: no narrative (the VLM failed), skipped")
                 continue
             parsed = narratives[cluster_id]["parsed"]
             texts = list(dict.fromkeys(c["narrative"].strip() for c in parsed["claims"] if c.get("narrative")))
-            pool = sorted(members.loc[members["cluster_id"] == cluster_id, "meme_id"].unique())
             item_id = short_id(system, cluster_id)
-            memes = random.Random(item_id).sample(pool, min(MEMES_PER_CLUSTER, len(pool)))
+            memes = shown[cluster_id]
             items.append({"item_id": item_id, "kind": "cluster", "system": system, "cluster_id": cluster_id,
                           "narratives": texts,
                           "memes": [{"meme_id": m, "src": embedded_image(PROJECT_ROOT / metadata[m])}
@@ -130,7 +129,7 @@ def build(args):
         path = EVAL_DIR / f"annotation_form_{annotator}.html"
         path.write_text(html, encoding="utf-8")
         n_clusters = sum(t["kind"] == "cluster" for t in tasks)
-        print(f"{annotator}: {n_clusters} clusters ({n_clusters * (MEMES_PER_CLUSTER + 2)} judgments) "
+        print(f"{annotator}: {n_clusters} clusters ({sum(len(t["memes"]) + 2 for t in tasks if t["kind"] == "cluster")} judgments) "
               f"+ {len(tasks) - n_clusters} pairs -> {path.relative_to(PROJECT_ROOT)}")
     print(f"Key: {KEY_PATH.relative_to(PROJECT_ROOT)}  ({len(items)} clusters, {len(pairs)} pairs, "
           f"{len({i['system'] for i in items})} approaches)")
@@ -213,7 +212,7 @@ details{margin:6px 0}
 <button onclick="download()">Download CSV</button>
 <small> Прогрес зберігається в цьому браузері. Наприкінці: Download CSV -> data/eval/annotations___WHO__.csv</small>
 <details><summary>Інструкція</summary>
-<p><b>Кластер</b>: наратив(и), які система написала для групи мемів, і 5 випадкових мемів з цієї групи.
+<p><b>Кластер</b>: наратив(и), які система написала для групи мемів, і меми з цієї групи, які бачила модель, коли писала наратив.
 Клік по картинці збільшує її.</p>
 <ul>
 <li><b>Релевантність</b> (кожен мем): чи підходить цей мем під наратив (хоча б один, якщо їх кілька)?
