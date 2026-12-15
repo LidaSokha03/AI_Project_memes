@@ -2,7 +2,9 @@
 
 from pathlib import Path
 import argparse
+import base64
 import hashlib
+import io
 import itertools
 import json
 import random
@@ -10,6 +12,7 @@ import sys
 
 import numpy as np
 import pandas as pd
+from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from generate_narratives import load_clusters, results_path, RESULTS_DIR, JOBS_DIR  # noqa: E402
@@ -28,6 +31,7 @@ MEMES_PER_CLUSTER = 5
 PAIRS_PER_APPROACH = 10
 OVERLAP = 0.2
 RANDOM_STATE = 42
+IMAGE_MAX_SIDE = 700  # embedded images are downscaled to this longer side
 
 MEMETT = "memett_ukr_v3"
 OTHER_APPROACHES = ["image_only_ukr", "text_only_ukr", "multimodal_ukr", "multimodal_mling_ukr",
@@ -51,6 +55,16 @@ def read_jsonl(path):
 
 def short_id(*parts):
     return hashlib.sha1(":".join(map(str, parts)).encode()).hexdigest()[:8]
+
+
+def embedded_image(path, max_side=IMAGE_MAX_SIDE):
+    """The image as a data URI, so the form works wherever it is opened (no relative paths)."""
+    with Image.open(path) as image:
+        image = image.convert("RGB")
+        image.thumbnail((max_side, max_side))
+        buffer = io.BytesIO()
+        image.save(buffer, format="JPEG", quality=80)
+    return "data:image/jpeg;base64," + base64.b64encode(buffer.getvalue()).decode("ascii")
 
 
 def evaluation_clusters(jobs_path):
@@ -80,7 +94,8 @@ def build(args):
             memes = random.Random(item_id).sample(pool, min(MEMES_PER_CLUSTER, len(pool)))
             items.append({"item_id": item_id, "kind": "cluster", "system": system, "cluster_id": cluster_id,
                           "narratives": texts,
-                          "memes": [{"meme_id": m, "src": "../../" + metadata[m]} for m in memes]})
+                          "memes": [{"meme_id": m, "src": embedded_image(PROJECT_ROOT / metadata[m])}
+                                    for m in memes]})
     if missing:
         print("No narratives yet for:\n  " + "\n  ".join(missing))
         if not args.allow_missing:
